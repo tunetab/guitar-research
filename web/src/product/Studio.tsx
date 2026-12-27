@@ -45,9 +45,9 @@ function StageRail({id,progress,go,close}:{id:string;progress:Progress;go:(id:st
   {close&&<div className="practice-drawer-head"><span className="micro" id="practice-menu-title">Режимы урока</span>
    <button type="button" onClick={close} aria-label="Закрыть меню">×</button></div>}
   <Link className="back-song" to="/" onClick={close}>← К композиции</Link>
-  {id!=='ear'&&<><span className="micro">ПРОГРЕСС УРОКА</span>
+  <><span className="micro">ПРОГРЕСС УРОКА</span>
    <div className="progress-track"><i style={{width:progress.done.length/productSections.length*100+'%'}}/></div>
-   <small>{progress.done.length} из {productSections.length} режимов</small></>}
+   <small>{progress.done.length} из {productSections.length} режимов</small></>
   <nav aria-label="Режимы урока">{productSections.map((s,i)=><button key={s.id}
    aria-current={id===s.id?'page':undefined} className={id===s.id?'current':''}
    onClick={()=>go(s.id)}><span>{progress.done.includes(s.id)?'✓':String(i+1).padStart(2,'0')}</span>{s.label}</button>)}</nav>
