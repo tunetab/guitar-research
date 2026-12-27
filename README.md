@@ -2,6 +2,8 @@
 
 A local research PoC for learning guitar through source backed musical analysis. The studio displays an offline Codex lesson, bounded GP3 evidence, the supplied recording and its measured waveform. No external model API is required.
 
+The current lesson uses the user-supplied drum backing. See [the drum-backed lesson](docs/drum-backing-lesson.md).
+
 The regenerated teaching scenario is documented in [Lesson Regeneration](docs/lesson-regeneration.md), with [independent pedagogical review](docs/lesson-pedagogical-review.md) and the [previous source snapshot](archive/lesson-v1/README.md).
 
 The five-section learning demo is described in [the product guide](docs/product-experience.md). See the [independent review](docs/product-review-five-sections.md) and [screenshots](docs/screenshots/five-sections/).

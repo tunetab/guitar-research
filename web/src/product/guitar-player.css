@@ -1,0 +1,22 @@
+.guitar-player{display:flex;flex-direction:column;gap:14px;min-width:0;background:#1a222b;border:1px solid #35424e;border-radius:16px;padding:clamp(14px,2.5vw,24px);color:#eaf0f4}
+.guitar-player-header,.guitar-status,.guitar-transport-main{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.guitar-player-header h3{margin:4px 0 0}
+.guitar-hint-toggle,.guitar-transport label{display:flex;align-items:center;gap:8px;font-size:.85rem;color:#c5d0da}
+.guitar-player input{accent-color:#65e5c3}
+.guitar-status{padding:9px 12px;border:1px solid #374650;border-radius:9px;background:#202c35;color:#aabdc8;font-size:.85rem}
+.guitar-status strong{color:#65e5c3}
+.guitar-tab{overflow:hidden;border:1px solid #3b4855;border-radius:10px;min-width:0;cursor:crosshair}
+.guitar-tab svg{display:block;user-select:none;overflow:hidden}
+.guitar-region-label,.guitar-position-label,.guitar-rest,.guitar-technique,.guitar-chord-labels{font-family:inherit;paint-order:stroke;stroke:#18212a;stroke-width:3px;stroke-linejoin:round}
+.guitar-region-label{fill:#c4d2df;font-size:12px;font-weight:650}
+.guitar-position-label{fill:#7ed7c5;font-size:11px}
+.guitar-rest,.guitar-technique{fill:#aebdc9;font-size:10px}
+.guitar-chord-labels{fill:#ebd69f;font-size:13px;font-weight:700}
+.guitar-coaching{padding:11px 13px;border-left:3px solid #5ccdb4;background:#202c35;color:#ced9e1;line-height:1.55;border-radius:5px}
+.guitar-transport{display:flex;flex-direction:column;gap:12px;padding:13px;border:1px solid #384652;border-radius:10px}
+.guitar-transport-main{justify-content:flex-start}
+.guitar-transport button{cursor:pointer;border:1px solid #53616b;border-radius:8px;background:#29353e;color:#e5edf2;padding:8px 13px}
+.guitar-transport button.small-action{color:#f4ae75}
+.guitar-transport button:disabled{opacity:.5;cursor:default}
+.guitar-seek input{flex:1;min-width:50px}
+.guitar-player>small{color:#a7b6c3;line-height:1.5}

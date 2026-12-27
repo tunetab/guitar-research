@@ -1,0 +1,46 @@
+name: guitar-lab
+
+services:
+  backend:
+    build: ./backend
+    environment:
+      GUITAR_LAB_RESEARCH_DIR: /workspace
+    volumes:
+      - type: bind
+        source: ${GUITAR_LAB_WORKSPACE:-./workspace/living-loving-maid}
+        target: /workspace
+        read_only: true
+        bind:
+          create_host_path: false
+    read_only: true
+    tmpfs:
+      - /tmp
+    mem_limit: 256m
+    cpus: 0.5
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    build: ./web
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "8085:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    mem_limit: 96m
+    cpus: 0.5
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/healthz"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

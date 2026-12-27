@@ -1,0 +1,21 @@
+.sequence-board{padding:1.2rem;border:1px solid #d5dad3;border-radius:16px;background:#fff;margin:1rem 0;color:#25382b}.sequence-board-toolbar{display:flex;justify-content:space-between;gap:1rem;align-items:center}.sequence-board h3{margin:.35rem 0}.sequence-board-toggles{display:flex;gap:1rem;flex-wrap:wrap;font-size:.85rem}.sequence-board-toggles label{display:flex;align-items:center;gap:.3rem}.sequence-board-advice,.sequence-next,.sequence-warning{font-size:.85rem;line-height:1.5}.sequence-board-scroll{overflow:auto;padding:.6rem 0;outline-offset:3px}.sequence-board-grid{display:grid;min-width:720px}.sequence-fret-number{text-align:center;font-size:.7rem;padding-bottom:.4rem;color:#68756c}.sequence-string-name{display:flex;align-items:center;font-size:.7rem;white-space:nowrap}.sequence-fret{height:2.6rem;position:relative;background:linear-gradient(transparent 48%,#89958b 49%,#89958b 52%,transparent 53%);border:0;border-right:1px solid #c8c9bd;border-radius:0;padding:0;color:#1c3425;opacity:1}.sequence-fret:disabled{opacity:1;cursor:default}.sequence-nut{border-right:4px solid #9a9e90}.sequence-marker{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:1.6rem;height:1.6rem;border-radius:50%;font-weight:750;font-size:.85rem}.sequence-hold .sequence-marker{background:#267147;color:#fff;box-shadow:0 0 0 3px #fff}.sequence-pick .sequence-marker{outline:3px solid #e48235;outline-offset:3px;background-color:#fff8e9}.sequence-hold.sequence-pick .sequence-marker{background:#267147}.sequence-retain-label{position:absolute;font-size:.7rem;bottom:-.05rem;right:.12rem;color:#267147;background:#fff}.sequence-current{font-weight:600;line-height:1.5}.sequence-next{padding:.5rem .7rem;border-left:3px solid #e48235;background:#fff8ed}.sequence-warning{color:#7a4e1f}.sequence-board small{display:block;color:#637168;line-height:1.5}@media(max-width:600px){.sequence-board-toolbar{align-items:flex-start;flex-direction:column}.sequence-board{padding:.8rem}}
+
+.sequence-suggested .sequence-marker{border:2px dashed #7b8f82;background:#f3f6f1;color:#55725d}.sequence-board button:focus-visible{outline:3px solid #925c24;outline-offset:1px}
+
+/* Match the player surface while keeping Hold and Pick independently legible. */
+.sequence-board{background:#202a33;border-color:#394650;color:#e5edf2}
+.sequence-board-advice,.sequence-board small,.sequence-board-toggles{color:#aebdc8}
+.sequence-fret{background:linear-gradient(transparent 48%,#87949b 49%,#87949b 52%,transparent 53%),#39332e;border-right-color:#807a70;color:#f2f5f5}
+.sequence-nut{border-right-color:#b4b1a5}
+.sequence-fret-number,.sequence-string-name{color:#b7c3cc}
+.sequence-hold .sequence-marker,.sequence-hold.sequence-pick .sequence-marker{background:#96d8b5;color:#142c21;box-shadow:none}
+.sequence-pick .sequence-marker{outline-color:#f4ae75;background:#26343d;color:#eef6f5}
+.sequence-retain-label{color:#a5e3c2;background:#39332e}
+.sequence-next{background:#29343c;border-left-color:#f4ae75;color:#e5edf2}
+.sequence-warning{color:#f4bf83}
+.sequence-suggested .sequence-marker{border-color:#9ab8a7;background:#263b32;color:#b1d9bf}
+.sequence-board button:focus-visible{outline-color:#f4ae75}
+.sequence-board-scroll .sequence-board-grid{min-width:0}
+.sequence-view-controls{display:flex;align-items:center;gap:10px;font-size:.8rem;color:#b7c3cc}
+.sequence-view-controls button{border:1px solid #53616b;border-radius:6px;padding:3px 9px;background:#29353e;color:#e5edf2}
+.sequence-view-controls button:disabled{opacity:.4}

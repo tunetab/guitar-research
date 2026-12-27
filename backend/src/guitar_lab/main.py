@@ -6,6 +6,9 @@ from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 
 from . import demo
+from .analysis.catalog import learning_catalog, learning_clip_path
+from .analysis.explore import explore_lesson
+from .analysis.fragment_audio import verified_clip_path
 from .models import (
     AgentEvent,
     AnalysisRun,
@@ -133,6 +136,58 @@ def learning_track() -> dict:
             if not t.get("percussion")
         ],
     }
+
+
+@app.get("/api/learning/catalog")
+def get_learning_catalog() -> dict:
+    return learning_catalog()
+
+
+@app.get("/api/learning/explore")
+def get_learning_explore() -> dict:
+    return explore_lesson()
+
+
+@app.get("/api/learning/track-audio")
+def get_learning_track_audio():
+    path = (research_root() / "sources" / "original.mp3").resolve()
+    if not path.is_relative_to(research_root().resolve()) or not path.is_file():
+        raise HTTPException(404, "Track audio unavailable")
+    return FileResponse(path, media_type="audio/mpeg", headers={"Cache-Control": "no-cache"})
+
+
+@app.get("/api/learning/original-clips/{fragment_id}")
+def get_verified_original_clip(fragment_id: str):
+    return FileResponse(verified_clip_path(fragment_id), media_type="audio/wav")
+
+
+@app.get("/api/learning/clips/{fragment_id}")
+def get_learning_clip(fragment_id: str):
+    return FileResponse(learning_clip_path(fragment_id), media_type="audio/wav")
+
+
+@app.get("/api/learning/backing-context")
+def learning_backing_context() -> dict:
+    root = research_root()
+    backing = read_json(root / "analysis" / "drum-backing.json")
+    track = read_json(root / "track.json")
+    return {
+        "id": track["id"],
+        "title": track["title"],
+        "artist": track["artist"],
+        "role": "drum_backing",
+        "duration_seconds": backing["duration_seconds"],
+        "waveform": backing["waveform"],
+        "tempo_candidates": backing["tempo_candidates"],
+    }
+
+
+@app.get("/api/learning/backing")
+def learning_backing():
+    path = (research_root() / "sources" / "drum-backing.mp3").resolve()
+    if not path.is_relative_to(research_root().resolve()) or not path.is_file():
+        raise HTTPException(404, "Drum backing not available")
+    return FileResponse(path, media_type="audio/mpeg")
 
 
 @app.get("/api/learning/audio")

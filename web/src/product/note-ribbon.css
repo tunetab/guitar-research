@@ -1,0 +1,24 @@
+.note-ribbon{border:1px solid #39424b;border-radius:16px;padding:20px;margin:18px 0;background:#171d24;color:#edf2f5}
+.ribbon-heading,.ribbon-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ribbon-heading{justify-content:space-between}
+.ribbon-heading h3{margin:5px 0 12px}
+.ribbon-count,.note-ribbon>small,.ribbon-event em{color:#aab8c5;font-size:.8rem}
+.ribbon-track{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px}
+.ribbon-event{flex:1 0 105px;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:110px;background:#232c35;color:#eef4f7;border:1px solid #43505c;border-radius:10px;padding:12px;text-align:left;cursor:pointer}
+.ribbon-event.current{border-color:#59dfc2;background:#203d39;box-shadow:inset 0 0 0 1px #59dfc2}
+.ribbon-event small{color:#9baebc}
+.ribbon-note{display:flex;flex-direction:column;gap:2px}
+.ribbon-note strong{font-size:1.35rem}
+.ribbon-note em{font-style:normal;white-space:nowrap}
+.ribbon-controls{margin:8px 0 12px}
+.ribbon-controls label{display:flex;align-items:center;gap:8px;font-size:.85rem}
+.ribbon-controls input{accent-color:#59dfc2}
+.ribbon-controls button:not(.small-action){border:1px solid #43505c;border-radius:8px;background:#232c35;color:inherit;padding:8px 12px}
+.ribbon-controls button:disabled{opacity:.45}
+.note-ribbon.performance .ribbon-event{min-height:125px}
+.ribbon-tab{display:grid;width:100%;font-family:ui-monospace,monospace;font-size:12px}
+.ribbon-tab>span{display:flex;align-items:center;height:15px;position:relative}
+.ribbon-tab>span:after{content:"";position:absolute;left:15px;right:0;top:50%;border-top:1px solid #71808e}
+.ribbon-tab i{font-style:normal;color:#aab8c5;width:15px}
+.ribbon-tab b{position:relative;z-index:1;margin:auto;background:#232c35;padding:0 3px;color:#e5f9f4}
+.ribbon-event.current .ribbon-tab b{background:#203d39}

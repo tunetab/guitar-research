@@ -109,7 +109,7 @@ export const productLesson = {
  */
 export type ProductSectionId = 'explore' | 'ear' | 'practice' | 'improvisation' | 'ai-jam';
 export const productSections: { id: ProductSectionId; label: string; kicker: string; title: string; description: string }[] = [
-  { id: 'explore', label: 'Explore', kicker: '01 / Исследуй', title: 'Пойми, что слышишь', description: 'Слушай, сравнивай звуки на грифе и связывай услышанное с музыкальными понятиями.' },
+  { id: 'explore', label: 'Explore', kicker: '01 / Исследуй', title: 'Пойми, что слышишь', description: 'Слушай гитарные партии, исследуй их роль и знакомься с программой занятия.' },
   { id: 'ear', label: 'Ear', kicker: '02 / Подбери', title: 'Сначала слух, затем ответ', description: 'Пропой опору, сравни звуки и постепенно сузь поиск на грифе.' },
   { id: 'practice', label: 'Practice', kicker: '03 / Сыграй', title: 'От звука к движению', description: 'Используй табулатуру для выбора акцентов, артикуляции и удобных переходов.' },
   { id: 'improvisation', label: 'Improvisation', kicker: '04 / Измени', title: 'Сохрани идею, найди свой ответ', description: 'Повтори звучащую модель, измени ритм или окончание и создай свой вариант.' },

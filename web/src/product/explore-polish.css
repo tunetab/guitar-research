@@ -1,0 +1,31 @@
+.explore-intro {margin:0 0 20px}
+.explore-intro h3 {margin:0 0 5px}
+.explore-intro p {margin:0;color:var(--dim);line-height:1.55}
+.explore-map,.explore-program {margin:0 0 20px;min-width:0}
+.explore-map>h3,.explore-program>h3 {margin:0 0 8px}
+.explore-map .map-legend {margin:6px 0 10px;display:flex;flex-wrap:wrap;gap:6px 14px}
+.explore-detail {margin-top:12px;padding:12px 0;border-top:1px solid var(--line2)}
+.explore-detail h3 {margin:3px 0;font-size:20px}
+.explore-detail p {margin:7px 0;color:var(--dim);line-height:1.5}
+.detail-role {font-size:11px;font-weight:650;color:var(--role-color);display:inline-flex;align-items:center;gap:6px}
+.detail-role:before {content:"";width:8px;height:8px;border-radius:50%;background:var(--role-color)}
+.detail-meta {font-size:13px;color:var(--dim)}
+.detail-link {display:inline-block;margin-top:8px;color:var(--coral);font-size:13px;text-decoration:none}
+.explore-program .curriculum-card {border:0;border-top:1px solid var(--line2);border-radius:0;padding:14px 0}
+.explore-program .curriculum-card h3 {margin:4px 0}
+.explore-program .curriculum-card p {margin:5px 0}
+.explore-program .curriculum-card ul {margin:6px 0}
+.explore-program .curriculum-links {margin-top:6px}
+.studio-player .player-inner .playback-controls {flex:1;min-width:120px;width:auto}
+.studio-player .player-inner .player-name {flex:0 1 235px;min-width:0}
+.studio-player .player-inner {gap:16px}
+@media(max-width:600px) {
+ .studio-player .player-inner {gap:6px;flex-wrap:wrap}
+ .studio-player .player-inner .player-name {flex:1 1 100%}
+}
+/* The disabled source has a tooltip; keep narrow curriculum cards compact. */
+.curriculum-card .fragment-source-note {display:none}
+.map-legend .neutral {--role-color:#575047}
+.map-legend .exact,.detail-role.exact {--role-color:#b77d52}
+.map-legend .signature,.detail-role.signature {--role-color:#9675b1}
+.map-legend .improv,.detail-role.improv {--role-color:#71936a}

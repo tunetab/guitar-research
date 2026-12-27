@@ -1,0 +1,373 @@
+{
+  "schema_version": "guitar-arrangement-1",
+  "score_sha256": "dc31a60ee57c6638e8bb544231d6195d04c67037566b4a7bb7307d54731adf99",
+  "patterns": [
+    {
+      "id": "g2-8adf76c6d492",
+      "label": "Рифф 1",
+      "part_id": "guitar-i",
+      "variation_of": null
+    },
+    {
+      "id": "g2-93c765a7a520",
+      "label": "Ритм 1",
+      "part_id": "guitar-i",
+      "variation_of": null
+    },
+    {
+      "id": "g2-8fe0baf1e68b",
+      "label": "Ритм 2",
+      "part_id": "guitar-i",
+      "variation_of": null
+    },
+    {
+      "id": "g2-5d7cb774b138",
+      "label": "Ритм 3",
+      "part_id": "guitar-i",
+      "variation_of": null
+    },
+    {
+      "id": "g2-a4e33136dbed",
+      "label": "Ритм 2 · вариация 1",
+      "part_id": "guitar-i",
+      "variation_of": "g2-8fe0baf1e68b"
+    },
+    {
+      "id": "g2-09ff206718a1",
+      "label": "Ритм 2 · вариация 2",
+      "part_id": "guitar-i",
+      "variation_of": "g2-8fe0baf1e68b"
+    },
+    {
+      "id": "g2-24da28b22f56",
+      "label": "Ритм 6",
+      "part_id": "guitar-i",
+      "variation_of": null
+    },
+    {
+      "id": "g3-5a36d860378e",
+      "label": "Фраза 1",
+      "part_id": "guitar-ii",
+      "variation_of": null
+    },
+    {
+      "id": "g3-57b3d223f746",
+      "label": "Фраза 2",
+      "part_id": "guitar-ii",
+      "variation_of": null
+    },
+    {
+      "id": "g3-aba886562306",
+      "label": "Фраза 1 · вариация 1",
+      "part_id": "guitar-ii",
+      "variation_of": "g3-5a36d860378e"
+    },
+    {
+      "id": "g3-6fa4e5837e75",
+      "label": "Фраза 4",
+      "part_id": "guitar-ii",
+      "variation_of": null
+    },
+    {
+      "id": "g3-bc7899b803df",
+      "label": "Фраза 2 · вариация 1",
+      "part_id": "guitar-ii",
+      "variation_of": "g3-57b3d223f746"
+    },
+    {
+      "id": "g3-b8a03ad72509",
+      "label": "Фраза 6",
+      "part_id": "guitar-ii",
+      "variation_of": null
+    },
+    {
+      "id": "g3-91abd395539d",
+      "label": "Фраза 7",
+      "part_id": "guitar-ii",
+      "variation_of": null
+    },
+    {
+      "id": "g3-18f508309cf9",
+      "label": "Фраза 1 · вариация 2",
+      "part_id": "guitar-ii",
+      "variation_of": "g3-5a36d860378e"
+    },
+    {
+      "id": "g3-9084dd487ee2",
+      "label": "Фраза 9",
+      "part_id": "guitar-ii",
+      "variation_of": null
+    }
+  ],
+  "parts": [
+    {
+      "id": "guitar-i",
+      "track_id": "2",
+      "title": "Ритм-гитара",
+      "occurrences": [
+        {
+          "start_tick": 0,
+          "end_tick": 11520,
+          "measure": 1,
+          "state": "pattern",
+          "pattern_id": "g2-8adf76c6d492"
+        },
+        {
+          "start_tick": 11520,
+          "end_tick": 23040,
+          "measure": 2,
+          "state": "pattern",
+          "pattern_id": "g2-93c765a7a520"
+        },
+        {
+          "start_tick": 23040,
+          "end_tick": 24000,
+          "measure": 3,
+          "state": "rest"
+        },
+        {
+          "start_tick": 24000,
+          "end_tick": 35520,
+          "measure": 4,
+          "state": "pattern",
+          "pattern_id": "g2-8fe0baf1e68b"
+        },
+        {
+          "start_tick": 35520,
+          "end_tick": 43200,
+          "measure": 5,
+          "state": "pattern",
+          "pattern_id": "g2-5d7cb774b138"
+        },
+        {
+          "start_tick": 43200,
+          "end_tick": 54720,
+          "measure": 6,
+          "state": "pattern",
+          "pattern_id": "g2-93c765a7a520"
+        },
+        {
+          "start_tick": 54720,
+          "end_tick": 55680,
+          "measure": 7,
+          "state": "rest"
+        },
+        {
+          "start_tick": 55680,
+          "end_tick": 67200,
+          "measure": 8,
+          "state": "pattern",
+          "pattern_id": "g2-8fe0baf1e68b"
+        },
+        {
+          "start_tick": 67200,
+          "end_tick": 78720,
+          "measure": 9,
+          "state": "pattern",
+          "pattern_id": "g2-8fe0baf1e68b"
+        },
+        {
+          "start_tick": 78720,
+          "end_tick": 90240,
+          "measure": 10,
+          "state": "pattern",
+          "pattern_id": "g2-93c765a7a520"
+        },
+        {
+          "start_tick": 90240,
+          "end_tick": 94080,
+          "measure": 11,
+          "state": "rest"
+        },
+        {
+          "start_tick": 94080,
+          "end_tick": 105600,
+          "measure": 12,
+          "state": "pattern",
+          "pattern_id": "g2-a4e33136dbed"
+        },
+        {
+          "start_tick": 105600,
+          "end_tick": 113280,
+          "measure": 13,
+          "state": "pattern",
+          "pattern_id": "g2-5d7cb774b138"
+        },
+        {
+          "start_tick": 113280,
+          "end_tick": 124800,
+          "measure": 14,
+          "state": "pattern",
+          "pattern_id": "g2-93c765a7a520"
+        },
+        {
+          "start_tick": 124800,
+          "end_tick": 125760,
+          "measure": 15,
+          "state": "rest"
+        },
+        {
+          "start_tick": 125760,
+          "end_tick": 137280,
+          "measure": 16,
+          "state": "pattern",
+          "pattern_id": "g2-09ff206718a1"
+        },
+        {
+          "start_tick": 137280,
+          "end_tick": 144960,
+          "measure": 17,
+          "state": "pattern",
+          "pattern_id": "g2-24da28b22f56"
+        },
+        {
+          "start_tick": 144960,
+          "end_tick": 145080,
+          "measure": 18,
+          "state": "rest"
+        },
+        {
+          "start_tick": 145080,
+          "end_tick": 145200,
+          "measure": 19,
+          "state": "rest"
+        }
+      ]
+    },
+    {
+      "id": "guitar-ii",
+      "track_id": "3",
+      "title": "Соло-гитара",
+      "occurrences": [
+        {
+          "start_tick": 0,
+          "end_tick": 11520,
+          "measure": 1,
+          "state": "pattern",
+          "pattern_id": "g3-5a36d860378e"
+        },
+        {
+          "start_tick": 11520,
+          "end_tick": 23040,
+          "measure": 2,
+          "state": "pattern",
+          "pattern_id": "g3-57b3d223f746"
+        },
+        {
+          "start_tick": 23040,
+          "end_tick": 24000,
+          "measure": 3,
+          "state": "rest"
+        },
+        {
+          "start_tick": 24000,
+          "end_tick": 35520,
+          "measure": 4,
+          "state": "pattern",
+          "pattern_id": "g3-aba886562306"
+        },
+        {
+          "start_tick": 35520,
+          "end_tick": 43200,
+          "measure": 5,
+          "state": "pattern",
+          "pattern_id": "g3-6fa4e5837e75"
+        },
+        {
+          "start_tick": 43200,
+          "end_tick": 54720,
+          "measure": 6,
+          "state": "pattern",
+          "pattern_id": "g3-bc7899b803df"
+        },
+        {
+          "start_tick": 54720,
+          "end_tick": 55680,
+          "measure": 7,
+          "state": "rest"
+        },
+        {
+          "start_tick": 55680,
+          "end_tick": 67200,
+          "measure": 8,
+          "state": "pattern",
+          "pattern_id": "g3-aba886562306"
+        },
+        {
+          "start_tick": 67200,
+          "end_tick": 78720,
+          "measure": 9,
+          "state": "pattern",
+          "pattern_id": "g3-aba886562306"
+        },
+        {
+          "start_tick": 78720,
+          "end_tick": 90240,
+          "measure": 10,
+          "state": "pattern",
+          "pattern_id": "g3-b8a03ad72509"
+        },
+        {
+          "start_tick": 90240,
+          "end_tick": 94080,
+          "measure": 11,
+          "state": "pattern",
+          "pattern_id": "g3-91abd395539d"
+        },
+        {
+          "start_tick": 94080,
+          "end_tick": 105600,
+          "measure": 12,
+          "state": "pattern",
+          "pattern_id": "g3-18f508309cf9"
+        },
+        {
+          "start_tick": 105600,
+          "end_tick": 113280,
+          "measure": 13,
+          "state": "pattern",
+          "pattern_id": "g3-6fa4e5837e75"
+        },
+        {
+          "start_tick": 113280,
+          "end_tick": 124800,
+          "measure": 14,
+          "state": "pattern",
+          "pattern_id": "g3-57b3d223f746"
+        },
+        {
+          "start_tick": 124800,
+          "end_tick": 125760,
+          "measure": 15,
+          "state": "rest"
+        },
+        {
+          "start_tick": 125760,
+          "end_tick": 137280,
+          "measure": 16,
+          "state": "pattern",
+          "pattern_id": "g3-aba886562306"
+        },
+        {
+          "start_tick": 137280,
+          "end_tick": 144960,
+          "measure": 17,
+          "state": "pattern",
+          "pattern_id": "g3-9084dd487ee2"
+        },
+        {
+          "start_tick": 144960,
+          "end_tick": 145080,
+          "measure": 18,
+          "state": "rest"
+        },
+        {
+          "start_tick": 145080,
+          "end_tick": 145200,
+          "measure": 19,
+          "state": "rest"
+        }
+      ]
+    }
+  ]
+}

@@ -14,6 +14,14 @@ the contents of `prompts/guitar-tutor.md` to the adapter. Use
 The default mode rejects this adapter before making a request. Select a budget and
 confirm provider pricing before enabling a paid experiment.
 
+The prompt combines musical research and teaching in one instruction. It
+separates evidence gathering, curriculum selection and Explore explanations.
+The current Lesson schema represents these explanations as blocks. It does
+not expose a dedicated composition-map or audio-rendering request contract.
+The tutor should report unavailable evidence and assets without inventing
+links or recording timestamps. The available tools provide summaries and
+bounded score views, with no external research or direct audio listening.
+
 The adapter uses Chat Completions function calls, JSON object output and
 `max_completion_tokens`. The Lesson schema is supplied in the system message.
 The runner validates the returned lesson, evidence and fragment bounds. Providers

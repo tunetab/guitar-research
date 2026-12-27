@@ -15,11 +15,12 @@ export function Player() {
   const loopRef=useRef(false);
   const bounds=useRef({start:0,end:0});
   useEffect(()=>{loopRef.current=loop;},[loop]);
+
   async function toggle() {
     const a=audio.current;
     if(!a)return;
     if(!a.paused){a.pause();return;}
-    try {await a.play();setError('');} catch {setError('Запись недоступна. Проверьте локальный источник в Research Lab.');}
+    try {await a.play();setError('');} catch {setError('Барабанная подложка недоступна. Проверьте локальный файл источника.');}
   }
   function changeLoop() {
     if(loop){setLoop(false);return;}
@@ -35,11 +36,11 @@ export function Player() {
     if(boundary==='start')setStart(value);else setEnd(value);
     setLoop(false);setError('');
   }
-  return <section className="studio-player" aria-label="Плеер записи">
-    <audio ref={audio} src="/api/learning/audio" preload="metadata"
+  return <section className="studio-player" aria-label="Плеер барабанной подложки">
+    <audio ref={audio} src="/api/learning/backing" preload="metadata"
       onLoadedMetadata={()=>{const d=audio.current?.duration??0;if(Number.isFinite(d)){setDuration(d);setEnd(String(Math.floor(d*10)/10));}}}
       onPlay={()=>setPlaying(true)} onPause={()=>setPlaying(false)} onEnded={()=>setPlaying(false)}
-      onError={()=>setError('Запись недоступна. Проверьте локальный источник в Research Lab.')}
+      onError={()=>setError('Барабанная подложка недоступна. Проверьте локальный файл источника.')}
       onTimeUpdate={()=>{const a=audio.current;if(!a)return;if(loopRef.current&&a.currentTime>=bounds.current.end){a.currentTime=bounds.current.start;}setTime(a.currentTime);}}/>
     {settings&&<div className="player-settings">
       <strong>Границы повтора</strong><span>Отметь начало и конец во время прослушивания или введи секунды.</span>
@@ -48,9 +49,9 @@ export function Player() {
     </div>}
     <div className="player-inner">
       <button className="play-round" onClick={()=>void toggle()} aria-label={playing?'Пауза':'Воспроизвести'}>{playing?'Ⅱ':'▶'}</button>
-      <div className="player-name"><strong>Living Loving Maid</strong><span>Led Zeppelin · запись</span></div>
+      <div className="player-name"><strong>Living Loving Maid</strong><span>Барабанная подложка</span></div>
       <span className="player-time">{clock(time)}</span>
-      <input className="seek" aria-label="Позиция записи" type="range" min="0" max={duration||1} step=".1" value={time} onChange={e=>{const t=Number(e.target.value);if(audio.current)audio.current.currentTime=t;setTime(t);}} style={{background:`linear-gradient(to right,#efa57c ${duration?time/duration*100:0}%,#354540 0%)`}}/>
+      <input className="seek" aria-label="Позиция подложки" type="range" min="0" max={duration||1} step=".1" value={time} onChange={e=>{const t=Number(e.target.value);if(audio.current)audio.current.currentTime=t;setTime(t);}} style={{background:`linear-gradient(to right,#efa57c ${duration?time/duration*100:0}%,#354540 0%)`}}/>
       <span className="player-time">{clock(duration)}</span>
       <label className="speed-control"><span className="sr-only">Скорость</span><select value={speed} onChange={e=>{const v=Number(e.target.value);setSpeed(v);if(audio.current)audio.current.playbackRate=v;}}>{[.5,.65,.75,.85,1,1.15].map(v=><option key={v} value={v}>{v}×</option>)}</select></label>
       <button className={'player-tool '+(loop?'on':'')} aria-pressed={loop} onClick={changeLoop} title="Повтор выбранного диапазона">↻ <span>Повтор</span></button>

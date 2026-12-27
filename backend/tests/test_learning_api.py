@@ -84,3 +84,36 @@ def test_learning_fragment_is_bounded_and_sanitized(tmp_path, monkeypatch):
     }
     for path in ("2/1/3", "2/0/1", "2/5/6", "9/1/1"):
         assert client.get(f"/api/learning/fragments/{path}").status_code == 400
+
+
+def test_drum_backing_uses_its_own_audio_and_analysis(tmp_path, monkeypatch):
+    monkeypatch.setenv("GUITAR_LAB_RESEARCH_DIR", str(tmp_path))
+    (tmp_path / "analysis").mkdir()
+    (tmp_path / "sources").mkdir()
+    (tmp_path / "sources" / "drum-backing.mp3").write_bytes(b"drum-audio")
+    (tmp_path / "sources" / "original.mp3").write_bytes(b"other-audio")
+    (tmp_path / "track.json").write_text(
+        json.dumps({"id": "test", "title": "Lesson", "artist": "Artist"})
+    )
+    (tmp_path / "analysis" / "drum-backing.json").write_text(
+        json.dumps({
+            "duration_seconds": 12,
+            "waveform": [0.1, 0.4],
+            "tempo_candidates": [{"bpm": 76, "relative_periodicity": 0.4}],
+        })
+    )
+    context = client.get("/api/learning/backing-context").json()
+    assert context["role"] == "drum_backing"
+    assert context["duration_seconds"] == 12
+    assert context["waveform"] == [0.1, 0.4]
+    assert "sources" not in context
+    response = client.get("/api/learning/backing", headers={"Range": "bytes=0-3"})
+    assert response.status_code == 206
+    assert response.content == b"drum"
+
+
+def test_missing_drum_backing_does_not_fall_back_to_original(tmp_path, monkeypatch):
+    monkeypatch.setenv("GUITAR_LAB_RESEARCH_DIR", str(tmp_path))
+    (tmp_path / "sources").mkdir()
+    (tmp_path / "sources" / "original.mp3").write_bytes(b"other-audio")
+    assert client.get("/api/learning/backing").status_code == 404
