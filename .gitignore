@@ -28,5 +28,8 @@ archive/workspace/**/*.patch
 # Research inputs explicitly versioned for reproducibility
 !workspace/living-loving-maid/sources/original.mp3
 !workspace/living-loving-maid/sources/guitar.gp3
-!workspace/generated/gimme-shelter/sources/original.mp3
-!workspace/generated/gimme-shelter/sources/score.gp3
+!workspace/gimme-shelter/sources/original.mp3
+!workspace/gimme-shelter/sources/score.gp3
+
+# Local score-derived research artifacts
+workspace/music-analysis/

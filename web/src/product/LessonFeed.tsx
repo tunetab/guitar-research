@@ -25,9 +25,7 @@ export function LessonFeed({started}:{current:string;started:boolean}){
  const [attempt,setAttempt]=useState(0);
  const rail=useRef<HTMLDivElement>(null);
  const [edges,setEdges]=useState({left:false,right:false});
- const publicDemo=import.meta.env.VITE_PUBLIC_DEMO==='true';
  useEffect(()=>{
-  if(publicDemo)return;
   const controller=new AbortController();
   fetch('/api/generated',{signal:controller.signal})
    .then(r=>{if(!r.ok)throw Error('catalog');return r.json() as Promise<GeneratedSummary[]>;})
@@ -37,7 +35,7 @@ export function LessonFeed({started}:{current:string;started:boolean}){
     setGenerated(items);setStatus('ready');
    }).catch(()=>{if(!controller.signal.aborted)setStatus('error');});
   return ()=>controller.abort();
- },[attempt,publicDemo]);
+ },[attempt]);
  const lessons=feedLessons(generated);
  useEffect(()=>{
   const el=rail.current;
@@ -73,8 +71,8 @@ export function LessonFeed({started}:{current:string;started:boolean}){
     </div>
    </article>)}
   </div>
-  {!publicDemo&&status==='loading'&&<p className="feed-status" role="status">Загружаем остальные уроки…</p>}
-  {!publicDemo&&status==='error'&&<p className="feed-status" role="status">Не удалось загрузить остальные уроки. <button type="button"
+  {status==='loading'&&<p className="feed-status" role="status">Загружаем остальные уроки…</p>}
+  {status==='error'&&<p className="feed-status" role="status">Не удалось загрузить остальные уроки. <button type="button"
    onClick={()=>{setStatus('loading');setAttempt(n=>n+1);}}>Повторить</button></p>}
  </section>;
 }

@@ -13,29 +13,46 @@ router = APIRouter(prefix="/api/generated")
 
 
 def generated_root():
-    return Path(os.environ.get("GUITAR_LAB_GENERATED_DIR", ROOT / "workspace/generated"))
+    return Path(os.environ.get("GUITAR_LAB_GENERATED_DIR", ROOT / "workspace"))
+
+
+def lesson_roots():
+    primary = generated_root()
+    if "GUITAR_LAB_GENERATED_DIR" in os.environ:
+        return [primary]
+    return [primary, ROOT / "workspace/generated"]
 
 
 def lesson_dir(lesson_id):
-    return generated_root() / safe_id(lesson_id)
+    lid = safe_id(lesson_id)
+    roots = lesson_roots()
+    for root in roots:
+        candidate = root / lid
+        if (candidate / "manifest.json").is_file():
+            return candidate
+    return roots[0] / lid
 
 
 @router.get("")
 def list_lessons():
-    base = generated_root()
     from .legacy import LEGACY_IDS, reviewed_lesson
 
     lessons = [
         {"id": lid, "metadata": reviewed_lesson()["lesson"]["metadata"]}
         for lid in sorted(LEGACY_IDS)
     ]
-    if base.is_dir():
+    seen = set(LEGACY_IDS)
+    for base in lesson_roots():
+        if not base.is_dir():
+            continue
         for path in sorted(base.iterdir()):
             manifest = path / "manifest.json"
-            if path.is_dir() and manifest.is_file():
-                data = read_json(manifest)
-                if data.get("status") == "completed":
-                    lessons.append({"id": path.name, "metadata": data["metadata"]})
+            if path.name in seen or not path.is_dir() or not manifest.is_file():
+                continue
+            data = read_json(manifest)
+            if data.get("status") == "completed":
+                lessons.append({"id": path.name, "metadata": data["metadata"]})
+                seen.add(path.name)
     return lessons
 
 
@@ -57,12 +74,17 @@ def get_lesson(lesson_id: str):
 
     previews = read_json(directory / "previews.json")
     analyses = read_json(directory / "musical-analysis.json")
-    mapping = score_map(score, lesson["coverage"],
-                        lesson["selection"]["fragments"] + lesson["workshop"])
+    mapping = score_map(
+        score, lesson["coverage"], lesson["selection"]["fragments"] + lesson["workshop"]
+    )
+    from .curated_view import apply_curated
+
+    explore = apply_curated(explore_view(lesson, score, mapping),
+                            directory / "curated-music-analysis.json")
     return {
         "lesson": lesson,
         "ear_ui": generated_ear(lesson, previews, analyses),
-        "explore_ui": explore_view(lesson, score, mapping),
+        "explore_ui": explore,
         "improv_ui": generated_improvisation(lesson, score, previews, analyses),
         "map": mapping,
         "previews": previews,
@@ -122,15 +144,28 @@ def get_score_preview(lesson_id: str, track_id: str, start_tick: int, end_tick: 
         raise HTTPException(400, "Invalid score range")
     first = next(i for i in range(len(starts) - 1) if starts[i + 1] > start_tick)
     last = next(i for i in range(len(starts) - 1) if starts[i + 1] >= end_tick)
-    raw = fragment_preview(score, {"id": f"score-{track_id}-{start_tick}-{end_tick}",
-        "title": "Партия", "role": "phrase", "track_id": track_id,
-        "start_measure": first + 1, "end_measure": last + 1}, accompaniment=False)
+    raw = fragment_preview(
+        score,
+        {
+            "id": f"score-{track_id}-{start_tick}-{end_tick}",
+            "title": "Партия",
+            "role": "phrase",
+            "track_id": track_id,
+            "start_measure": first + 1,
+            "end_measure": last + 1,
+        },
+        accompaniment=False,
+    )
     offset = start_tick - starts[first]
     length = end_tick - start_tick
     raw["events"] = [
-        {**e, "start_tick": e["start_tick"] - offset,
-         "duration_ticks": min(e["duration_ticks"], length - (e["start_tick"] - offset))}
-        for e in raw["events"] if offset <= e["start_tick"] < offset + length
+        {
+            **e,
+            "start_tick": e["start_tick"] - offset,
+            "duration_ticks": min(e["duration_ticks"], length - (e["start_tick"] - offset)),
+        }
+        for e in raw["events"]
+        if offset <= e["start_tick"] < offset + length
     ]
     raw["duration_ticks"] = length
     return raw

@@ -11,16 +11,23 @@ TPQ = 960
 NAMES = "C C# D D# E F F# G G# A A# B".split()
 
 
-def parse_score(path: Path) -> dict:
+def parse_score(path: Path, *, analysis_mode: bool = False) -> dict:
     score = guitarpro.parse(str(path))
     for track in score.tracks:
         for measure in track.measures:
             for voice in measure.voices:
                 for beat in voice.beats:
                     change = beat.effect.mixTableChange
-                    if change and change.tempo and change.tempo.value != score.tempo:
+                    if not analysis_mode and change and change.tempo and change.tempo.value != score.tempo:
                         raise ValueError("Tempo changes are not supported by generated previews")
-    visits = unfold_measures(score.measureHeaders)
+    repeat_warning = None
+    try:
+        visits = unfold_measures(score.measureHeaders)
+    except ValueError as exc:
+        if not analysis_mode:
+            raise
+        visits = []
+        repeat_warning = str(exc)
     BPM = score.tempo
 
     def name(midi):
@@ -124,7 +131,27 @@ def parse_score(path: Path) -> dict:
         }
         for h in score.measureHeaders
     ]
+    if analysis_mode:
+        for header, original in zip(headers, score.measureHeaders, strict=True):
+            header["marker"] = original.marker.title if original.marker else None
+        tempo_events = []
+        for track in score.tracks:
+            for measure in track.measures:
+                for voice in measure.voices:
+                    for beat in voice.beats:
+                        change = beat.effect.mixTableChange
+                        if change and change.tempo:
+                            tempo_events.append({
+                                "measure": measure.number,
+                                "tick_in_measure": beat.start - measure.start,
+                                "bpm": change.tempo.value,
+                                "track_id": str(track.number),
+                            })
+        extra = {"tempo_events": tempo_events, "repeat_warning": repeat_warning}
+    else:
+        extra = {}
     return {
+        **extra,
         "tempo": BPM,
         "ticks_per_quarter": TPQ,
         "headers": headers,
