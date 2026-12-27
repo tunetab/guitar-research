@@ -16,7 +16,7 @@ const orderedExercises=[...exercises.filter(e=>e.id.startsWith('gesture-')),...e
 
 type Progress={done:string[];current:string;fragment:string;exercise?:string};
 const storageKey='guitar-lab:learning:v2';
-function migrateSection(id:string){return id==='ai-jam'?'backing-track':id;}
+function migrateSection(id:string){return id==='backing-track'?'':id;}
 function read():Progress {
  try {const p=JSON.parse(localStorage.getItem(storageKey)||'{}') as Partial<Progress>;return {
   done:Array.isArray(p.done)?p.done.map(migrateSection).filter(x=>productSections.some(s=>s.id===x)&&(x!=='ear'||isEarComplete(readEarProgress(),fragmentIds))):[],
@@ -25,12 +25,12 @@ function read():Progress {
   exercise:exercises.some(e=>e.id===p.exercise)?p.exercise:orderedExercises[0].id,
  };} catch{return {done:[],current:'explore',fragment:'riff'};}
 }
-export function Header(){return <header className="studio-header"><Link to="/" className="studio-brand"><span className="brand-symbol">≋</span><span>Guitar Lab</span></Link><div className="header-right"><Link to="/learn/backing-track">Backing Track</Link>{import.meta.env.VITE_PUBLIC_DEMO!=='true'&&<Link to="/research" className="research-link">Research Lab ↗</Link>}</div></header>;}
+export function Header(){return <header className="studio-header"><Link to="/" className="studio-brand"><span className="brand-symbol">≋</span><span>Guitar Lab</span></Link><div className="header-right"><Link to="/learn/ai-jam">AI Jam</Link>{import.meta.env.VITE_PUBLIC_DEMO!=='true'&&<Link to="/research" className="research-link">Research Lab ↗</Link>}</div></header>;}
 function Landing({progress}:{progress:Progress}){
  return <main className="landing studio-width">
   <LessonFeed current={progress.current} started={progress.done.length>0}/>
   <section className="landing-skills"><div><span className="micro">ПЛАН ЗАНЯТИЯ</span><h2>Что будем тренировать</h2></div><div className="skill-list">{lesson.skills.map((s,i)=><div key={s}><span>0{i+1}</span>{s}</div>)}</div></section>
-  <div className="landing-bottom"><span>Гитарная мастерская</span><Link to="/learn/backing-track">Открыть Backing Track →</Link></div>
+  <div className="landing-bottom"><span>Гитарная мастерская</span></div>
  </main>;
 }
 export function StageRail({id,progress,go,close,available}:{id:string;progress:Progress;go:(id:string)=>void;close?:()=>void;available?:string[]}){
@@ -80,7 +80,7 @@ function Studio({progress,setProgress}:{progress:Progress;setProgress:(p:Progres
  const id=(universal?parts[3]:parts[2])||progress.current;
  const stagePath=(next:string)=>universal?'/lessons/living-loving-maid/'+next:'/learn/'+next;
  const index=productSections.findIndex(s=>s.id===id);
- if(id==='ai-jam')return <Navigate to="/learn/backing-track" replace/>;
+ if(id==='backing-track')return <Navigate to="/learn/practice" replace/>;
  if(index<0)return <Navigate to="/learn/explore" replace/>;
  const section=productSections[index];
  function go(next:string){setProgress({...progress,current:next});nav(stagePath(next));window.scrollTo(0,0);}
@@ -108,24 +108,25 @@ function Studio({progress,setProgress}:{progress:Progress;setProgress:(p:Progres
   <article className="stage-content">
   <div className="stage-breadcrumb"><Link to="/">Living Loving Maid</Link><span> / </span>Режим {index+1} из {productSections.length}</div>
   <div className={'stage-intro'+(id==='ear'?' ear-stage-intro':id==='improvisation'?' improv-stage-intro':'')}><span className="micro">{id==='ear'?'02 / EAR':section.kicker}</span>
-   <h1>{id==='ear'?'Научись слышать музыку':id==='improvisation'?'Сыграй композицию самостоятельно':section.title}</h1>
-   {id!=='ear'&&<p className="stage-goal">{id==='improvisation'?'Ты уже знаком с основными музыкальными фрагментами. Теперь попробуй подобрать оставшиеся партии на слух или придумать собственные, используя подсказки.':section.description}</p>}</div>
+   <h1>{section.title}</h1>
+   <p className="stage-goal">{section.description}</p></div>
   <div className={id==='explore'||id==='ear'?'light-lesson':''}>
   {id==='explore'?<ExploreMap openFragment={openFragment}/>:id==='ear'?
    <EarWorkspace selected={progress.fragment} select={select}
     onCompletion={all=>setProgress({...progress,done:all?[...new Set([...progress.done,'ear'])]:progress.done.filter(x=>x!=='ear')})}
     onPractice={fragment=>{setProgress({...progress,fragment,current:'practice'});nav(stagePath('practice'));window.scrollTo(0,0);}}/>:
-   id==='backing-track'?<BackingTrackWorkspace/>:id==='improvisation'?<ImprovisationWorkspace onPractice={fragment=>{
+   id==='ai-jam'?<section className="work-surface"><p>AI Jam находится в разработке. Музыкальный диалог пока недоступен.</p></section>:id==='improvisation'?<ImprovisationWorkspace onPractice={fragment=>{
     setProgress({...progress,fragment,current:'practice'});nav(stagePath('practice'));window.scrollTo(0,0);
    }}/>:<FragmentWorkspace section="practice" selected={progress.fragment} select={select}/>}
   </div>
+  {(id==='practice'||id==='improvisation')&&<details className="backing-tool"><summary>Backing Track · инструмент сопровождения</summary><BackingTrackWorkspace/></details>}
   {id==='explore'&&<div className="ready-line"><button className="start-button" onClick={complete}>Начать подбор на слух →</button></div>}
   {id!=='backing-track'&&id!=='explore'&&id!=='ear'&&<div className="ready-line"><div><span className="micro">КОГДА ГОТОВ</span><p>{id==='practice'?'Ты сыграл фразу дважды в удобном темпе, сохраняя атаки и паузы.':id==='improvisation'?'Ты связал знакомые блоки с новыми и можешь объяснить свои решения в гармонии и ритме.':'Ты сравнил свою попытку с примером и можешь назвать, что ещё нужно проверить.'}</p></div><button className="start-button" onClick={complete}>Отметить и дальше →</button></div>}
   {id!=='explore'&&id!=='ear'&&<div className="stage-nav"><button disabled={index===0} onClick={()=>go(productSections[index-1].id)}>← Назад</button>{index<productSections.length-1?<button onClick={()=>go(productSections[index+1].id)}>Следующий режим →</button>:<button onClick={()=>nav('/learn/finish')}>Итоги урока →</button>}</div>}
  </article></main></>;
 }
 function Finish({progress,reset}:{progress:Progress;reset:()=>void}){
- return <main className="studio-width finish-view"><span className="micro">ИТОГИ ЗАНЯТИЯ</span><h1>{progress.done.length===productSections.length?'Урок завершён':'Твой прогресс'}</h1><p>Отмечено {progress.done.length} из {productSections.length} режимов. Вернись к практике или продолжи импровизацию.</p><div className="skill-list">{pedagogyLesson.transferSkills.map(s=><div key={s}>✦ &nbsp;{s}</div>)}</div><div className="help-actions"><Link to="/learn/explore">Повторить занятие</Link><Link to="/learn/backing-track">Открыть Backing Track</Link><button onClick={reset}>Сбросить прогресс</button></div></main>;
+ return <main className="studio-width finish-view"><span className="micro">ИТОГИ ЗАНЯТИЯ</span><h1>{progress.done.length===productSections.length?'Урок завершён':'Твой прогресс'}</h1><p>Отмечено {progress.done.length} из {productSections.length} режимов. Вернись к практике или продолжи импровизацию.</p><div className="skill-list">{pedagogyLesson.transferSkills.map(s=><div key={s}>✦ &nbsp;{s}</div>)}</div><div className="help-actions"><Link to="/learn/explore">Повторить занятие</Link><Link to="/learn/ai-jam">AI Jam</Link><button onClick={reset}>Сбросить прогресс</button></div></main>;
 }
 export function LearningStudio(){
  const [progress,setP]=useState<Progress>(read);
@@ -133,5 +134,5 @@ export function LearningStudio(){
  function resetProgress(){try{localStorage.removeItem(earStorageKey);}catch{/* optional */}setProgress({done:[],current:'explore',fragment:'riff'});}
  const loc=useLocation();
  if(loc.pathname.startsWith('/runs/')||(loc.pathname.startsWith('/lessons/')&&!loc.pathname.startsWith('/lessons/living-loving-maid/')))return <Navigate to={'/research'+loc.pathname} replace/>;
- return <div className={'studio'+(loc.pathname==='/learn/practice'||loc.pathname==='/lessons/living-loving-maid/practice'?' practice-page':'')}><Header/>{loc.pathname==='/'?<Landing progress={progress}/>:loc.pathname==='/learn/finish'?<Finish progress={progress} reset={resetProgress}/>:loc.pathname==='/jam'?<Navigate to="/learn/backing-track" replace/>:<Studio progress={progress} setProgress={setProgress}/>} {!['/learn/ear','/learn/practice','/learn/backing-track','/learn/ai-jam'].includes(loc.pathname)&&<BottomPlayer/>}</div>;
+ return <div className={'studio'+(loc.pathname==='/learn/practice'||loc.pathname==='/lessons/living-loving-maid/practice'?' practice-page':'')}><Header/>{loc.pathname==='/'?<Landing progress={progress}/>:loc.pathname==='/learn/finish'?<Finish progress={progress} reset={resetProgress}/>:loc.pathname==='/jam'?<Navigate to="/learn/ai-jam" replace/>:<Studio progress={progress} setProgress={setProgress}/>} {!['/learn/ear','/learn/practice','/learn/backing-track','/learn/ai-jam'].includes(loc.pathname)&&<BottomPlayer/>}</div>;
 }

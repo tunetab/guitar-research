@@ -1,17 +1,18 @@
 import {useEffect,useMemo,useState} from 'react';
 import {Link,useParams,useNavigate} from 'react-router-dom';
 import {Header,StageRail} from './product/Studio';
+import {productSections} from './product/lesson';
 import {ExploreMap,type Explore} from './product/ExploreMap';
 import './product/light-lesson.css';
 import {buildFragmentLesson,type RawCatalogFragment} from './product/fragmentLesson';
 import {type MapSection,type Part,type Pattern} from './product/CompositionMap';
 import {PracticeStudio} from './product/PracticeStudio';
-import {EarWorkspace,type Loaded} from './product/EarWorkspace';
+import {EarWorkspace,earDirection,type Loaded} from './product/EarWorkspace';
 import {ImprovisationWorkspace,type ImprovisationData,type Tools} from './product/ImprovisationWorkspace';
 import {BackingTrackWorkspace} from './product/BackingTrackWorkspace';
 
 type Stage='explore'|'ear'|'practice'|'improvisation';
-type Screen=Stage|'backing-track';
+type Screen=Stage|'ai-jam'|'backing-track';
 type Activity={fragment_id:string;explanation:string;action:string;hints:string[]};
 type Fragment={id:string;title:string;track_id:string;start_measure:number;role:string};
 type Lesson={metadata:{title:string;artist:string};selection:{summary:string;fragments:Fragment[]};
@@ -19,8 +20,8 @@ type Lesson={metadata:{title:string;artist:string};selection:{summary:string;fra
  stages:Record<Stage,{introduction:string;activities:Activity[]}>};
 type ScoreMap={duration:number;axis:{measure:number;tick:number}[];parts:Part[];patterns:(Pattern&{fragment_id:string})[];sections:MapSection[]};
 type Data={explore_ui:Explore;improv_ui:ImprovisationData;map:ScoreMap;ear_ui?:{fragments:Loaded['lessons']};lesson:Lesson;previews:Record<string,RawCatalogFragment>;musical_analysis:Record<string,Tools>};
-const stages:Screen[]=['explore','ear','practice','improvisation','backing-track'];
-const labels:Record<Screen,string>={'backing-track':'Backing Track',explore:'Explore',ear:'Ear',practice:'Practice',improvisation:'Improvisation'};
+const stages:Screen[]=productSections.map(s=>s.id);
+const labels:Record<Screen,string>={...Object.fromEntries(productSections.map(s=>[s.id,s.label])) as Record<Exclude<Screen,'backing-track'>,string>,'backing-track':'Backing Track'};
 
 export function GeneratedLesson(){
  const params=useParams();
@@ -53,22 +54,23 @@ export function GeneratedLesson(){
       id:String(i),type:'LISTENING_FOCUS',title:'Подсказка '+(i+1),explanation:text,action:'Сравни с примером.'
      }))}]};
   });
-  return {lessons,scores,titles:Object.fromEntries(fragments.map(f=>[f.id,f.title])),
-   original:Object.fromEntries(fragments.map(f=>[f.id,false]))};
+  return {lessons,scores,directions:Object.fromEntries(fragments.map(f=>[f.id,earDirection(data.previews[f.id]?.role)])),titles:Object.fromEntries(fragments.map(f=>[f.id,data.explore_ui.fragments.find(x=>x.id===f.id)?.title??f.title])),
+   original:Object.fromEntries(fragments.map(f=>[f.id,!!data.explore_ui.fragments.find(x=>x.id===f.id)?.original_audio]))};
  },[data,scores]);
  if(error)return <main className="studio-width"><p role="alert">Урок недоступен.</p><Link to="/generated">К урокам</Link></main>;
  if(!data)return <p role="status">Загружаем урок…</p>;
  const lesson=data.lesson;
- function changeStage(next:Screen){setStage(next);if(params.lessonId)navigate('/lessons/'+encodeURIComponent(id??'')+'/'+next);if(next!=='improvisation'&&next!=='backing-track'&&!lesson.selection.fragments.some(f=>f.id===fragment))setFragment(lesson.selection.fragments[0]?.id??'');}
+ const section=productSections.find(s=>s.id===stage);
+ function changeStage(next:Screen){setStage(next);if(params.lessonId)navigate('/lessons/'+encodeURIComponent(id??'')+'/'+next);if(next!=='improvisation'&&next!=='backing-track'&&next!=='ai-jam'&&!lesson.selection.fragments.some(f=>f.id===fragment))setFragment(lesson.selection.fragments[0]?.id??'');}
  if(stage==='explore')return <div className="studio"><Header/>
   <main className="studio-width learning-layout">
    <StageRail id={stage} progress={{done:[],current:stage,fragment}} available={stages}
     go={next=>{if(stages.includes(next as Screen))changeStage(next as Screen);}}/>
    <article className="stage-content">
     <div className="stage-breadcrumb"><Link to="/">К композициям</Link><span> / </span>{lesson.metadata.title} · Режим 1 из 5</div>
-    <div className="stage-intro"><span className="micro">01 / Исследуй</span>
-     <h1>Пойми, что слышишь</h1>
-     <p className="stage-goal">Слушай гитарные партии и исследуй их роль в композиции.</p></div>
+    <div className="stage-intro"><span className="micro">{section?.kicker}</span>
+     <h1>{section?.title}</h1>
+     <p className="stage-goal">{section?.description}</p></div>
     <div className="light-lesson">
      <ExploreMap key={id} provided={data.explore_ui} providedScores={scores}
       learningIds={lesson.selection.fragments.map(f=>f.id)}
@@ -85,15 +87,18 @@ export function GeneratedLesson(){
   <article className="stage-content">
    <div className="stage-breadcrumb"><Link to="/">К композициям</Link><span> / </span>{lesson.metadata.title}</div>
    <div className="stage-intro"><span className="micro">{String(stages.indexOf(stage)+1).padStart(2,'0')} / {labels[stage]}</span>
-    <h1>{labels[stage]}</h1><p className="stage-goal">{lesson.metadata.title} · {lesson.metadata.artist}</p></div>
+    <h1>{section?.title??labels[stage]}</h1><p className="stage-goal">{section?.description??lesson.metadata.title+' · '+lesson.metadata.artist}</p></div>
    <div className={stage==='ear'||stage==='practice'?'light-lesson':''}>
-    {stage!=='backing-track'&&<p>{lesson.stages[stage].introduction}</p>}
+    {stage!=='backing-track'&&stage!=='ai-jam'&&stage!=='improvisation'&&lesson.stages[stage].introduction&&<p>{lesson.stages[stage].introduction}</p>}
    {stage==='ear'&&earData&&<EarWorkspace selected={fragment} select={setFragment} provided={earData}
    onCompletion={()=>{}} onPractice={fid=>{setFragment(fid);changeStage('practice');}}/>}
   {stage==='practice'&&scores[fragment]&&<PracticeStudio fragment={scores[fragment]}
    fragments={lesson.selection.fragments.map(f=>scores[f.id])} select={setFragment}/>}
   {stage==='improvisation'&&<ImprovisationWorkspace key={id} lessonId={id} provided={data.improv_ui} onPractice={fid=>{setFragment(fid);changeStage('practice');}}/>}
+  {stage==='ai-jam'&&<section className="work-surface"><p>AI Jam находится в разработке. Музыкальный диалог пока недоступен.</p></section>}
   {stage==='backing-track'&&<BackingTrackWorkspace onNavigate={changeStage}/>}
+  {(stage==='practice'||stage==='improvisation')&&<details className="backing-tool"><summary>Backing Track · инструмент сопровождения</summary>
+   <BackingTrackWorkspace onNavigate={changeStage}/></details>}
    </div>
    <div className="stage-nav">{stages.map(s=><button key={s} onClick={()=>changeStage(s)} disabled={stage===s}>{labels[s]} →</button>)}</div>
   </article>

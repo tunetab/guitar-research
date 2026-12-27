@@ -51,6 +51,7 @@ def get_lesson(lesson_id: str):
         raise HTTPException(409, "Lesson generation incomplete")
     lesson = read_json(directory / "lesson.json")
     score = read_json(directory / "analysis.json")["context"]["score"]
+    from .ear_view import generated_ear
     from .explore_view import explore_view
     from .improv_view import generated_improvisation
 
@@ -60,6 +61,7 @@ def get_lesson(lesson_id: str):
                         lesson["selection"]["fragments"] + lesson["workshop"])
     return {
         "lesson": lesson,
+        "ear_ui": generated_ear(lesson, previews, analyses),
         "explore_ui": explore_view(lesson, score, mapping),
         "improv_ui": generated_improvisation(lesson, score, previews, analyses),
         "map": mapping,

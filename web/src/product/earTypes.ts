@@ -25,7 +25,7 @@ export interface EarPart {
  id:string;title:string;start_tick:number;end_tick:number;instruction:string;hints:EarHint[];
 }
 export interface EarFragment {
- id:string;objective:string;instruction:string;self_assessment:string[];
+ id:string;direction?:'riff'|'rhythm'|'solo';objective:string;instruction:string;self_assessment:string[];
  tuning_midi:number[];duration_ticks:number;ticks_per_quarter:number;parts:EarPart[];
 }
 export interface EarProgress {

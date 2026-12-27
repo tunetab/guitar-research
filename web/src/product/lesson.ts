@@ -107,13 +107,13 @@ export const productLesson = {
 /** Shared curriculum: each section keeps the same selected source excerpt.
  * Excerpts use only the user-supplied score; timing below is pedagogical, never audio alignment.
  */
-export type ProductSectionId = 'explore' | 'ear' | 'practice' | 'improvisation' | 'backing-track';
+export type ProductSectionId = 'explore' | 'ear' | 'practice' | 'improvisation' | 'ai-jam';
 export const productSections: { id: ProductSectionId; label: string; kicker: string; title: string; description: string }[] = [
   { id: 'explore', label: 'Explore', kicker: '01 / Исследуй', title: 'Пойми, что слышишь', description: 'Слушай гитарные партии, исследуй их роль и знакомься с программой занятия.' },
   { id: 'ear', label: 'Ear', kicker: '02 / Подбери', title: 'Сначала слух, затем ответ', description: 'Пропой опору, сравни звуки и постепенно сузь поиск на грифе.' },
   { id: 'practice', label: 'Practice', kicker: '03 / Сыграй', title: 'От звука к движению', description: 'Используй табулатуру для выбора акцентов, артикуляции и удобных переходов.' },
-  { id: 'improvisation', label: 'Improvisation', kicker: '04 / Дострой', title: 'Дострой композицию', description: 'Освой оставшиеся участки на слух или создай свою партию в их гармоническом и ритмическом контексте.' },
-  { id: 'backing-track', label: 'Backing Track', kicker: '05 / Играй под минус', title: 'Играй под минусовку', description: 'Собери сопровождение без своей гитарной партии и сыграй под него изученный материал.' },
+  { id: 'improvisation', label: 'Improvisation', kicker: '04 / Измени', title: 'Сохрани идею, найди свой ответ', description: 'Повтори звучащую модель, измени ритм или окончание и создай свой вариант.' },
+  { id: 'ai-jam', label: 'AI Jam', kicker: '05 / Ответь', title: 'Музыкальный диалог с паузой', description: 'Повтори вопрос партнёра, измени одну деталь и сформулируй самостоятельный ответ.' },
 ];
 
 export interface SharedFragment {
