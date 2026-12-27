@@ -7,6 +7,7 @@ import {FragmentWorkspace, fragmentIds} from './FragmentWorkspace';
 import {BottomPlayer} from './BottomPlayer';
 import {ExploreMap} from './ExploreMap';
 import {EarWorkspace} from './EarWorkspace';
+import {PracticeLoader} from './PracticeLoader';
 import {earStorageKey,isEarComplete,readEarProgress} from './earTypes';
 const orderedExercises=[...exercises.filter(e=>e.id.startsWith('gesture-')),...exercises.filter(e=>!e.id.startsWith('gesture-'))];
 
@@ -52,6 +53,13 @@ function Studio({progress,setProgress}:{progress:Progress;setProgress:(p:Progres
   const current=mode==='EAR'?'ear':mode==='PRACTICE'?'practice':'improvisation';
   setProgress({...progress,fragment,current});window.scrollTo(0,0);
  }
+ if(id==='practice')return <main className="practice-shell">
+  <nav className="practice-shell-nav" aria-label="Режимы урока">
+   <Link to="/">← К композиции</Link>
+   {productSections.map(s=><button key={s.id} aria-current={s.id===id?'page':undefined} onClick={()=>go(s.id)}>{s.label}</button>)}
+  </nav>
+  <PracticeLoader selected={progress.fragment} select={select} onComplete={complete}/>
+ </main>;
  return <><main className="studio-width learning-layout"><aside className="stage-rail"><Link className="back-song" to="/">← К композиции</Link>
   {id!=='ear'&&<><span className="micro">ПРОГРЕСС УРОКА</span>
   <div className="progress-track"><i style={{width:progress.done.length/productSections.length*100+'%'}}/></div><small>{progress.done.length} из {productSections.length} режимов</small></>}
@@ -80,5 +88,5 @@ export function LearningStudio(){
  function resetProgress(){try{localStorage.removeItem(earStorageKey);}catch{/* optional */}setProgress({done:[],current:'explore',fragment:'riff'});}
  const loc=useLocation();
  if(loc.pathname.startsWith('/runs/')||loc.pathname.startsWith('/lessons/'))return <Navigate to={'/research'+loc.pathname} replace/>;
- return <div className="studio"><Header/>{loc.pathname==='/'?<Landing progress={progress}/>:loc.pathname==='/learn/finish'?<Finish progress={progress} reset={resetProgress}/>:loc.pathname==='/jam'?<Navigate to="/learn/ai-jam" replace/>:<Studio progress={progress} setProgress={setProgress}/>} {loc.pathname!=='/learn/ear'&&<BottomPlayer/>}</div>;
+ return <div className={'studio'+(loc.pathname==='/learn/practice'?' practice-page':'')}><Header/>{loc.pathname==='/'?<Landing progress={progress}/>:loc.pathname==='/learn/finish'?<Finish progress={progress} reset={resetProgress}/>:loc.pathname==='/jam'?<Navigate to="/learn/ai-jam" replace/>:<Studio progress={progress} setProgress={setProgress}/>} {loc.pathname!=='/learn/ear'&&loc.pathname!=='/learn/practice'&&<BottomPlayer/>}</div>;
 }

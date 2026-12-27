@@ -49,6 +49,13 @@ export interface GuitarScheduledEvent {tick:number; event:ScoreEvent; ticksPerQu
 export function hasGuitarBacking(fragment:ScoreFragment) {
  return (fragment.accompanimentEvents??[]).some(e=>e.notes.some(n=>!n.percussion));
 }
+/** Independent score-synchronized practice channels. No recording is inferred. */
+export function practiceAudioEvents(fragment:ScoreFragment,timeline:GuitarTimeline,guitar:boolean,backing:boolean):GuitarScheduledEvent[] {
+ return [
+  ...(guitar?guitarAudioEvents(fragment,'learning',timeline):[]),
+  ...(backing&&hasGuitarBacking(fragment)?guitarAudioEvents(fragment,'performance',timeline):[])
+ ].sort((a,b)=>a.tick-b.tick);
+}
 export function guitarAudioEvents(fragment:ScoreFragment,mode:GuitarMode,timeline:GuitarTimeline,second?:ScoreFragment):GuitarScheduledEvent[] {
  if(mode==='wait')return [];
  if(mode==='learning')return fragment.events.filter(e=>e.notes.length).map(event=>({tick:event.tick,event,ticksPerQuarter:fragment.ticksPerQuarter}));

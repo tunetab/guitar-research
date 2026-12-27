@@ -1,0 +1,17 @@
+.practice-page .studio-header {height:46px;padding:0 2%;background:#1b1916}
+.practice-page .studio-brand {font-size:19px}
+.practice-page .brand-symbol {width:30px;height:30px;border-radius:8px;font-size:24px}
+.practice-page .header-right {gap:14px;font-size:12px}
+.practice-page .research-link {padding:5px 10px}
+.practice-shell {width:min(1480px,96%);margin:0 auto;padding:7px 0 10px;min-width:0}
+.practice-shell-nav {display:flex;align-items:center;gap:8px;min-width:0;margin-bottom:8px;flex-wrap:wrap}
+.practice-shell-nav a,.practice-shell-nav button {font:inherit;font-size:12px;color:var(--dim);
+ border:0;background:transparent;padding:5px 9px;border-radius:6px;cursor:pointer}
+.practice-shell-nav a {margin-right:8px}
+.practice-shell-nav button[aria-current=page] {color:var(--coral);background:#35271f}
+@media(max-width:650px) {
+ .practice-shell {width:94%}
+ .practice-page .studio-header {height:46px}
+}
+/* The practice transport is in the workspace; no global player clearance is needed. */
+.studio.practice-page {padding-bottom:0}

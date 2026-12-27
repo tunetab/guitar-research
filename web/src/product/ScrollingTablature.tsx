@@ -14,9 +14,9 @@ export function ChordTimeline({labels,x}:{labels:ChordLabel[];x:(tick:number)=>n
 }
 
 /** All geometry is derived from the transport tick. The cursor stays fixed. */
-export function ScrollingTablature({fragment,secondFragment,timeline,position,seek,chords=[]}:{
+export function ScrollingTablature({fragment,secondFragment,timeline,position,seek,chords=[],compact=false}:{
  fragment:ScoreFragment; secondFragment?:ScoreFragment; timeline:GuitarTimeline; position:GuitarPosition;
- seek:(tick:number)=>void; chords?:ChordLabel[];
+ seek:(tick:number)=>void; chords?:ChordLabel[];compact?:boolean;
 }) {
  const container=useRef<HTMLDivElement>(null);
  const [width,setWidth]=useState(800);
@@ -32,6 +32,49 @@ export function ScrollingTablature({fragment,secondFragment,timeline,position,se
  const rows=['E','B','G','D','A','E'];
  const y=(s:number)=>48+(s-1)*25;
  const drawRegions=timeline.regions.filter(r=>x(r.endTick)>0&&x(r.startTick)<width);
+ if(compact) {
+  const gaps=fragment.events.slice(1).map((e,i)=>e.tick-fragment.events[i].tick).filter(n=>n>0);
+  const scale=Math.max(82/fragment.ticksPerQuarter,gaps.length?25/Math.min(...gaps):0),cursor=Math.min(180,width*.18);
+  const x=(tick:number)=>cursor+(tick-position.tick)*scale;
+  const y=(s:number)=>34+(s-1)*18;
+  const first=Math.max(0,Math.floor((position.tick-cursor/scale)/fragment.ticksPerQuarter));
+  const last=Math.min(Math.ceil(timeline.length/fragment.ticksPerQuarter),Math.ceil((position.tick+(width-cursor)/scale)/fragment.ticksPerQuarter));
+  const technique:Record<string,string>={bend:'b',slides:'/',hammer:'leg.',vibrato:'~',palmMute:'PM',ghostNote:'g',staccato:'·',harmonic:'◇'};
+  return <div className="guitar-tab practice-tab" ref={container}>
+   <svg width="100%" height="151" viewBox={`0 0 ${width} 151`} role="group" aria-label="Интерактивная табулатура"
+    onClick={e=>{const r=e.currentTarget.getBoundingClientRect();seek(position.tick+(e.clientX-r.left-cursor)/scale);}}>
+    <rect width={width} height="151" fill="#19222a"/>
+    {Array.from({length:Math.max(0,last-first+1)},(_,i)=>{
+     const beat=first+i,tick=beat*fragment.ticksPerQuarter,px=x(tick);
+     return <g key={beat}><line x1={px} x2={px} y1="18" y2="137" stroke={beat===0?'#a99a88':'#394650'} strokeWidth={beat===0?2:1}/>
+      <text x={px+4} y="14" fill="#aebbc4" fontSize="11">{`¼ ${beat+1}`}</text></g>;
+    })}
+    {rows.map((_,i)=><line key={i} x1="0" x2={width} y1={y(i+1)} y2={y(i+1)} stroke="#677781"/>)}
+    <line x1={cursor} x2={cursor} y1="18" y2="140" stroke="#f1a178" strokeWidth="2" opacity=".8"/>
+    {fragment.events.map((event,i)=>{
+     const px=x(event.tick);
+     if(px<-30||px>width+30)return null;
+     const active=position.eventIndex===i;
+     return <g key={i} tabIndex={0} role="button" aria-label={`Позиция ${i+1}`}
+      onClick={e=>{e.stopPropagation();seek(event.tick);}}
+      onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();seek(event.tick);}}}>
+      {!event.notes.length&&<text x={px+2} y="143" fill="#aebbc4" fontSize="10">пауза</text>}
+      {event.notes.filter(n=>!n.percussion).map((n,k)=>{
+       const marks=n.techniques.map(t=>technique[t]).filter(Boolean).join(' ');
+       return <g key={k}>
+        <line x1={px} x2={x(event.tick+(n.durationTicks??event.duration))} y1={y(n.string)} y2={y(n.string)} stroke={active?'#f1a178':'#677781'} strokeWidth="2"/>
+        <rect x={px-9} y={y(n.string)-8} width="18" height="16" rx="3" fill={active?'#f1a178':'#263440'} stroke={active?'#f1a178':'#60707d'}/>
+        <text x={px} y={y(n.string)+4} textAnchor="middle" fill={active?'#241b15':'#edf1f3'} fontSize="12" fontWeight="700">{n.dead?'×':n.fret}</text>
+        {marks&&<text x={px+10} y={y(n.string)-5} fill="#eac29a" fontSize="9">{marks}</text>}
+       </g>;
+      })}
+     </g>;
+    })}
+    <rect width="25" height="151" fill="#18212a"/>
+    {rows.map((name,i)=><text key={i} x="12" y={y(i+1)+4} textAnchor="middle" fill="#adb9c4" fontSize="11">{name}</text>)}
+   </svg>
+  </div>;
+ }
  return <div className="guitar-tab" ref={container}>
   <svg width="100%" height="222" viewBox={`0 0 ${width} 222`} role="img" aria-label="Движущаяся табулатура, шесть струн"
    onClick={e=>{const rect=e.currentTarget.getBoundingClientRect();seek(position.tick+(e.clientX-rect.left-cursor)/scale);}}>

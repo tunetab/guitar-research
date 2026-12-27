@@ -1,7 +1,7 @@
 import {describe,expect,it} from 'vitest';
 import {lessonFragments} from './lesson';
 import type {ScoreFragment} from './fragmentTypes';
-import {buildGuitarTimeline,guitarAudioEvents,locateGuitarPosition} from './guitarTimeline';
+import {buildGuitarTimeline,guitarAudioEvents,locateGuitarPosition,practiceAudioEvents,hasGuitarBacking} from './guitarTimeline';
 
 function score(id:string,unit=960):ScoreFragment {
  const note={string:1,fret:0,midi:64,note:'E4',techniques:[]};
@@ -15,6 +15,15 @@ function score(id:string,unit=960):ScoreFragment {
  measureStart:1,measureEnd:1,audioStart:null,audioEnd:null,evidence:'test'};
 }
 describe('guitar timeline',()=>{
+ it('mixes independent practice channels without including percussion',()=>{
+  const a=score('a'),timeline=buildGuitarTimeline(a,'learning');
+  expect(hasGuitarBacking(a)).toBe(true);
+  expect(practiceAudioEvents(a,timeline,false,false)).toHaveLength(0);
+  expect(practiceAudioEvents(a,timeline,true,false)[0].event.notes[0].midi).toBe(64);
+  expect(practiceAudioEvents(a,timeline,false,true)[0].event.notes[0].midi).toBe(59);
+  expect(practiceAudioEvents(a,timeline,true,true)).toHaveLength(2);
+  expect(hasGuitarBacking({...a,accompanimentEvents:[]})).toBe(false);
+ });
  it('switches guided and free regions using the second source at its own tick resolution',()=>{
   const a=score('a'),b=score('b',480),timeline=buildGuitarTimeline(a,'improv',b);
   expect(timeline.length).toBe(9600);

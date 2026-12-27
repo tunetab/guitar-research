@@ -2,7 +2,7 @@ import {useEffect, useMemo, useRef, useState} from 'react';
 import type {ScoreEvent, ScoreFragment} from './fragmentTypes';
 import {prepareScoreNotes,soundScoreNotes} from './scoreSound';
 import {clearPlayback,setPlayback} from './playback';
-import {buildGuitarTimeline, guitarAudioEvents, locateGuitarPosition, type GuitarMode} from './guitarTimeline';
+import {buildGuitarTimeline, guitarAudioEvents, hasGuitarBacking, locateGuitarPosition, practiceAudioEvents, type GuitarMode} from './guitarTimeline';
 
 function click(context:AudioContext,at:number,accent:boolean) {
  const osc=context.createOscillator(), gain=context.createGain();
@@ -14,13 +14,16 @@ function click(context:AudioContext,at:number,accent:boolean) {
  osc.start(at);osc.stop(at+.04);
 }
 interface Anchor {clock:number; tick:number; rate:number}
-export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second?:ScoreFragment) {
+export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second?:ScoreFragment,practiceMix=false) {
  const timeline=useMemo(()=>buildGuitarTimeline(fragment,mode,second),[fragment,mode,second]);
  const sounds=useMemo(()=>guitarAudioEvents(fragment,mode,timeline,second),[fragment,mode,timeline,second]);
  const [tick,setTick]=useState(0),[playing,setPlaying]=useState(false);
  const [tempo,setTempoState]=useState(fragment.bpm);
  const [loop,setLoop]=useState(mode==='improv'),[metronome,setMetronome]=useState(false);
  const [countIn,setCountIn]=useState(true),[error,setError]=useState(''),[countRemaining,setCountRemaining]=useState(0);
+ const [guitarOn,setGuitarState]=useState(true),[backingOn,setBackingState]=useState(false);
+ const mix=useRef({guitar:true,backing:false});
+ const hasBacking=hasGuitarBacking(fragment);
  const audio=useRef<AudioContext|null>(null), anchor=useRef<Anchor|null>(null);
  const tickRef=useRef(0), frame=useRef(0), timer=useRef<number|undefined>(undefined), generation=useRef(0);
  const actions=useRef<{toggle:()=>void;seek:(seconds:number)=>void}>({toggle:()=>{},seek:()=>{}});
@@ -53,7 +56,9 @@ export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second
   try {
    const c=new AudioContext();audio.current=c;await c.resume();
    if(generation.current!==token)return;
-   prepareScoreNotes(c,sounds.flatMap(e=>e.event.notes));
+   const scheduledSounds=practiceMix&&mode==='learning'
+    ? practiceAudioEvents(fragment,timeline,mix.current.guitar,mix.current.backing) : sounds;
+   prepareScoreNotes(c,scheduledSounds.flatMap(e=>e.event.notes));
    const rate=fragment.ticksPerQuarter*bpm/60;
    setPlayback({owner:audio,title:second&&mode==='improv'?`${fragment.title} / ${second.title}`:fragment.title,
     kind:mode==='improv'?'Импровизация · синтез GP3':'Гитарная фраза · синтез GP3',
@@ -64,7 +69,7 @@ export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second
    anchor.current={clock:start,tick:initial,rate};
    let scheduled=initial-.0001;
    // Re-enter sustained notes when resuming or seeking into a sounding event.
-   if(at>0)for(const e of sounds) {
+   if(at>0)for(const e of scheduledSounds) {
     if(e.tick>=at)continue;
     const sourceElapsed=(at-e.tick)*e.ticksPerQuarter/fragment.ticksPerQuarter;
     const notes=e.event.notes.filter(n=>!n.dead&&!n.percussion&&(n.durationTicks??e.event.duration)>sourceElapsed)
@@ -82,7 +87,7 @@ export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second
     const time=(t:number)=>Math.max(c.currentTime+.002,start+(t-initial)/rate);
     for(let cycle=firstCycle;cycle<=lastCycle;cycle++) {
      const base=cycle*timeline.length;
-     for(const e of sounds) {
+     for(const e of scheduledSounds) {
       const t=base+e.tick;
       if(t>lo&&t<=until) soundScoreNotes(c,e.event.notes,time(t),e.event.duration/e.ticksPerQuarter*60/bpm,60/bpm/e.ticksPerQuarter);
      }
@@ -126,7 +131,20 @@ export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second
   const at=displayed(current());setTempoState(value);
   if(playing)void launch(at,value,false);
  }
+ function changeMix(channel:'guitar'|'backing',value:boolean) {
+  const at=displayed(current());
+  mix.current={...mix.current,[channel]:value};
+  if(channel==='guitar')setGuitarState(value);else setBackingState(value);
+  if(playing)void launch(at,tempo,false);
+ }
  function step(direction:number) {
+  if(practiceMix) {
+   const attacks=fragment.events.filter(e=>e.notes.some(n=>!n.percussion));
+   const at=tickRef.current;
+   const target=direction>0?attacks.find(e=>e.tick>at+.001):[...attacks].reverse().find(e=>e.tick<at-.001);
+   if(target)seek(target.tick);else if(direction<0)seek(0);
+   return;
+  }
   const pos=locateGuitarPosition(fragment,timeline,tickRef.current,second);
   const target=Math.max(0,Math.min(fragment.events.length-1,pos.eventIndex+direction));
   if(fragment.events[target])seek(fragment.events[target].tick);
@@ -155,7 +173,9 @@ export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second
   } catch {clean();setError('Аудиовыход недоступен в этом браузере.');}
  }
  useEffect(()=>{
-  clean();put(0);setPlaying(false);setTempoState(fragment.bpm);setLoop(mode==='improv');setError('');
+  clean();put(0);setPlaying(false);
+  if(!practiceMix){setTempoState(fragment.bpm);setLoop(mode==='improv');}
+  setError('');
   return ()=>{clean();clearPlayback(audio);};
  // Reset transport when changing the score or mode.
  },[fragment.id,second?.id,mode]);
@@ -167,5 +187,7 @@ export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second
  const position=locateGuitarPosition(fragment,timeline,tick,second);
  return {timeline,position,timelineEventCount:fragment.events.length,tick,playing,tempo,loop,metronome,countIn,error,countRemaining,
   play:()=>{window.dispatchEvent(new CustomEvent('guitar-lab:play',{detail:audio}));play();},
-  pause,stop,seek,step,audition,auditionNote,setTempo,setLoop,setMetronome,setCountIn};
+  pause,stop,seek,step,audition,auditionNote,setTempo,setLoop,setMetronome,setCountIn,
+  guitarOn,backingOn:backingOn&&hasBacking,hasBacking,
+  setGuitarOn:(v:boolean)=>changeMix('guitar',v),setBackingOn:(v:boolean)=>changeMix('backing',v)};
 }
