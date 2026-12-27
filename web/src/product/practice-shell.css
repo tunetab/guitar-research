@@ -4,14 +4,53 @@
 .practice-page .header-right {gap:14px;font-size:12px}
 .practice-page .research-link {padding:5px 10px}
 .practice-shell {width:min(1480px,96%);margin:0 auto;padding:7px 0 10px;min-width:0}
-.practice-shell-nav {display:flex;align-items:center;gap:8px;min-width:0;margin-bottom:8px;flex-wrap:wrap}
-.practice-shell-nav a,.practice-shell-nav button {font:inherit;font-size:12px;color:var(--dim);
- border:0;background:transparent;padding:5px 9px;border-radius:6px;cursor:pointer}
-.practice-shell-nav a {margin-right:8px}
-.practice-shell-nav button[aria-current=page] {color:var(--coral);background:#35271f}
+.practice-menu-bar {display:flex;align-items:center;margin-bottom:8px}
+.practice-menu-trigger,.practice-drawer-head button {
+ display:inline-flex;align-items:center;gap:8px;color:var(--dim);background:#29251f;
+ border:1px solid #494036;border-radius:8px;font:inherit;font-size:13px;padding:6px 10px;cursor:pointer
+}
+.practice-menu-trigger svg {width:17px;height:17px}
+.practice-menu-trigger:hover,.practice-drawer-head button:hover {color:var(--coral);border-color:var(--coral)}
+.practice-menu-drawer {
+ position:fixed;inset:0 auto 0 0;margin:0;width:min(320px,86vw);max-width:86vw;
+ height:100vh;height:100dvh;max-height:100dvh;padding:22px;background:#211e1a;color:var(--ink);
+ border:0;border-right:1px solid #494036;box-shadow:8px 0 32px #0005;overflow:auto
+}
+.practice-menu-drawer::backdrop {background:#100e0bb3}
+.practice-menu-drawer .stage-rail {position:static;gap:10px;margin:0}
+.practice-menu-drawer .stage-rail .back-song {margin:8px 0 20px}
+.practice-menu-drawer .stage-rail nav {display:grid;overflow:visible;margin:14px 0 0}
+.practice-menu-drawer .stage-rail nav button {white-space:normal;padding:10px 12px}
+.practice-menu-drawer .stage-rail small,.practice-menu-drawer .stage-rail>.micro {display:block}
+.practice-drawer-head {display:flex;align-items:center;justify-content:space-between}
+.practice-drawer-head button {font-size:22px;line-height:1;padding:5px 9px}
 @media(max-width:650px) {
  .practice-shell {width:94%}
  .practice-page .studio-header {height:46px}
 }
-/* The practice transport is in the workspace; no global player clearance is needed. */
 .studio.practice-page {padding-bottom:0}
+.practice-stage-intro {max-width:900px;margin:12px 0 22px}
+.practice-stage-intro h1 {font-size:clamp(34px,4.4vw,69px)}
+.practice-stage-intro .stage-goal {margin:0}
+.practice-shell > .stage-breadcrumb {margin:10px 0 18px}
+.practice-menu-drawer[open] {animation:practice-drawer-in 240ms cubic-bezier(.2,.8,.2,1) both}
+.practice-menu-drawer[open]::backdrop {animation:practice-backdrop-in 240ms ease both}
+.practice-menu-drawer[open].is-closing {animation:practice-drawer-out 180ms ease-in both}
+.practice-menu-drawer[open].is-closing::backdrop {animation:practice-backdrop-out 180ms ease-in both}
+@keyframes practice-drawer-in {from {transform:translateX(-100%)} to {transform:translateX(0)}}
+@keyframes practice-drawer-out {from {transform:translateX(0)} to {transform:translateX(-100%)}}
+@keyframes practice-backdrop-in {from {background:#100e0b00} to {background:#100e0bb3}}
+@keyframes practice-backdrop-out {from {background:#100e0bb3} to {background:#100e0b00}}
+@media(prefers-reduced-motion:reduce) {
+ .practice-menu-drawer[open],.practice-menu-drawer[open]::backdrop,
+ .practice-menu-drawer[open].is-closing,.practice-menu-drawer[open].is-closing::backdrop {animation:none}
+}
+@media(prefers-reduced-motion:no-preference) {
+ .practice-shell {animation:practice-content-in 220ms ease-out both}
+ @keyframes practice-content-in {from {opacity:.55} to {opacity:1}}
+}
+/* Keep the step heading in the lesson typography while giving the score
+   and transport more room on shorter screens. */
+.practice-stage-intro h1 {font-size:clamp(34px,3.8vw,54px);margin:8px 0}
+.practice-stage-intro .stage-goal {font-size:clamp(16px,1.4vw,20px)}
+.practice-shell > .stage-breadcrumb {margin:8px 0 12px}

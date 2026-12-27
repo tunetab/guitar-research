@@ -1,4 +1,4 @@
-import {useState} from 'react';
+import {useEffect,useRef,useState} from 'react';
 import {Link, useNavigate, useLocation, Navigate} from 'react-router-dom';
 import {productLesson as lesson, productSections} from './lesson';
 import {Artwork} from './Artwork';
@@ -8,7 +8,9 @@ import {BottomPlayer} from './BottomPlayer';
 import {ExploreMap} from './ExploreMap';
 import {EarWorkspace} from './EarWorkspace';
 import {PracticeLoader} from './PracticeLoader';
+import {ImprovisationWorkspace} from './ImprovisationWorkspace';
 import {earStorageKey,isEarComplete,readEarProgress} from './earTypes';
+import './light-lesson.css';
 const orderedExercises=[...exercises.filter(e=>e.id.startsWith('gesture-')),...exercises.filter(e=>!e.id.startsWith('gesture-'))];
 
 type Progress={done:string[];current:string;fragment:string;exercise?:string};
@@ -36,6 +38,46 @@ function Landing({progress}:{progress:Progress}){
   <div className="landing-bottom"><span>Один урок · Пять режимов · Практика с гитарой</span><Link to="/learn/ai-jam">Открыть AI Jam →</Link></div>
  </main>;
 }
+function StageRail({id,progress,go,close}:{id:string;progress:Progress;go:(id:string)=>void;close?:()=>void}){
+ return <aside className="stage-rail">
+  {close&&<div className="practice-drawer-head"><span className="micro" id="practice-menu-title">Режимы урока</span>
+   <button type="button" onClick={close} aria-label="Закрыть меню">×</button></div>}
+  <Link className="back-song" to="/" onClick={close}>← К композиции</Link>
+  {id!=='ear'&&<><span className="micro">ПРОГРЕСС УРОКА</span>
+   <div className="progress-track"><i style={{width:progress.done.length/productSections.length*100+'%'}}/></div>
+   <small>{progress.done.length} из {productSections.length} режимов</small></>}
+  <nav aria-label="Режимы урока">{productSections.map((s,i)=><button key={s.id}
+   aria-current={id===s.id?'page':undefined} className={id===s.id?'current':''}
+   onClick={()=>go(s.id)}><span>{progress.done.includes(s.id)?'✓':String(i+1).padStart(2,'0')}</span>{s.label}</button>)}</nav>
+ </aside>;
+}
+function PracticeNavigation({progress,go}:{progress:Progress;go:(id:string)=>void}){
+ const dialog=useRef<HTMLDialogElement>(null);
+ const trigger=useRef<HTMLButtonElement>(null);
+ const timer=useRef<number|undefined>(undefined);
+ const [closing,setClosing]=useState(false);
+ useEffect(()=>()=>window.clearTimeout(timer.current),[]);
+ function close(after?:()=>void){
+  if(closing)return;
+  const finish=()=>{dialog.current?.close();after?.();};
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){finish();return;}
+  setClosing(true);
+  timer.current=window.setTimeout(finish,180);
+ }
+ return <div className="practice-menu-bar">
+  <button ref={trigger} type="button" className="practice-menu-trigger" aria-haspopup="dialog"
+   onClick={()=>{setClosing(false);dialog.current?.showModal();}}>
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+   Режимы урока
+  </button>
+  <dialog ref={dialog} className={'practice-menu-drawer'+(closing?' is-closing':'')} aria-labelledby="practice-menu-title"
+   onCancel={e=>{e.preventDefault();close();}}
+   onClose={()=>{window.clearTimeout(timer.current);setClosing(false);trigger.current?.focus();}}
+   onClick={e=>{if(e.target===e.currentTarget)close();}}>
+   <StageRail id="practice" progress={progress} go={next=>close(()=>go(next))} close={()=>close()}/>
+  </dialog>
+ </div>;
+}
 function Studio({progress,setProgress}:{progress:Progress;setProgress:(p:Progress)=>void}){
  const location=useLocation(),nav=useNavigate();
  const id=location.pathname.split('/')[2]||progress.current;
@@ -54,28 +96,32 @@ function Studio({progress,setProgress}:{progress:Progress;setProgress:(p:Progres
   setProgress({...progress,fragment,current});window.scrollTo(0,0);
  }
  if(id==='practice')return <main className="practice-shell">
-  <nav className="practice-shell-nav" aria-label="Режимы урока">
-   <Link to="/">← К композиции</Link>
-   {productSections.map(s=><button key={s.id} aria-current={s.id===id?'page':undefined} onClick={()=>go(s.id)}>{s.label}</button>)}
-  </nav>
-  <PracticeLoader selected={progress.fragment} select={select} onComplete={complete}/>
- </main>;
- return <><main className="studio-width learning-layout"><aside className="stage-rail"><Link className="back-song" to="/">← К композиции</Link>
-  {id!=='ear'&&<><span className="micro">ПРОГРЕСС УРОКА</span>
-  <div className="progress-track"><i style={{width:progress.done.length/productSections.length*100+'%'}}/></div><small>{progress.done.length} из {productSections.length} режимов</small></>}
-  <nav aria-label="Режимы урока">{productSections.map((s,i)=><button key={s.id} className={id===s.id?'current':''} onClick={()=>go(s.id)}><span>{progress.done.includes(s.id)?'✓':String(i+1).padStart(2,'0')}</span>{s.label}</button>)}</nav>
- </aside><article className="stage-content">
+  <PracticeNavigation progress={progress} go={go}/>
   <div className="stage-breadcrumb"><Link to="/">Living Loving Maid</Link><span> / </span>Режим {index+1} из {productSections.length}</div>
-  <div className={'stage-intro'+(id==='ear'?' ear-stage-intro':'')}><span className="micro">{id==='ear'?'02 / EAR':section.kicker}</span>
+  <div className="stage-intro practice-stage-intro"><span className="micro">{section.kicker}</span>
+   <h1>{section.title}</h1><p className="stage-goal">{section.description}</p></div>
+  <div className="light-lesson practice-lesson-surface">
+   <PracticeLoader selected={progress.fragment} select={select} onComplete={complete}/>
+  </div>
+ </main>;
+ return <><main className="studio-width learning-layout">
+  <StageRail id={id} progress={progress} go={go}/>
+  <article className="stage-content">
+  <div className="stage-breadcrumb"><Link to="/">Living Loving Maid</Link><span> / </span>Режим {index+1} из {productSections.length}</div>
+  <div className={'stage-intro'+(id==='ear'?' ear-stage-intro':id==='improvisation'?' improv-stage-intro':'')}><span className="micro">{id==='ear'?'02 / EAR':section.kicker}</span>
    <h1>{id==='ear'?'Научись слышать музыку':section.title}</h1>
    {id!=='ear'&&<p className="stage-goal">{section.description}</p>}</div>
+  <div className={id==='explore'||id==='ear'?'light-lesson':''}>
   {id==='explore'?<ExploreMap openFragment={openFragment}/>:id==='ear'?
    <EarWorkspace selected={progress.fragment} select={select}
     onCompletion={all=>setProgress({...progress,done:all?[...new Set([...progress.done,'ear'])]:progress.done.filter(x=>x!=='ear')})}
     onPractice={fragment=>{setProgress({...progress,fragment,current:'practice'});nav('/learn/practice');window.scrollTo(0,0);}}/>:
-   <FragmentWorkspace section={id as 'practice'|'improvisation'|'ai-jam'} selected={progress.fragment} select={select}/>}
+   id==='improvisation'?<ImprovisationWorkspace onPractice={fragment=>{
+    setProgress({...progress,fragment,current:'practice'});nav('/learn/practice');window.scrollTo(0,0);
+   }}/>:<FragmentWorkspace section={id as 'practice'|'ai-jam'} selected={progress.fragment} select={select}/>}
+  </div>
   {id==='explore'&&<div className="ready-line"><button className="start-button" onClick={complete}>Начать подбор на слух →</button></div>}
-  {id!=='ai-jam'&&id!=='explore'&&id!=='ear'&&<div className="ready-line"><div><span className="micro">КОГДА ГОТОВ</span><p>{id==='practice'?'Ты сыграл фразу дважды в удобном темпе, сохраняя атаки и паузы.':id==='improvisation'?'Ты можешь повторить свою вариацию и назвать изменённую деталь.':'Ты сравнил свою попытку с примером и можешь назвать, что ещё нужно проверить.'}</p></div><button className="start-button" onClick={complete}>Отметить и дальше →</button></div>}
+  {id!=='ai-jam'&&id!=='explore'&&id!=='ear'&&<div className="ready-line"><div><span className="micro">КОГДА ГОТОВ</span><p>{id==='practice'?'Ты сыграл фразу дважды в удобном темпе, сохраняя атаки и паузы.':id==='improvisation'?'Ты связал знакомые блоки с новыми и можешь объяснить свои решения в гармонии и ритме.':'Ты сравнил свою попытку с примером и можешь назвать, что ещё нужно проверить.'}</p></div><button className="start-button" onClick={complete}>Отметить и дальше →</button></div>}
   {id!=='explore'&&id!=='ear'&&<div className="stage-nav"><button disabled={index===0} onClick={()=>go(productSections[index-1].id)}>← Назад</button>{index<productSections.length-1&&<button onClick={()=>go(productSections[index+1].id)}>Следующий режим →</button>}</div>}
  </article></main></>;
 }

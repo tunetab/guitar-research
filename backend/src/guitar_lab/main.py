@@ -10,6 +10,7 @@ from .analysis.catalog import learning_catalog, learning_clip_path
 from .analysis.ear import ear_lesson
 from .analysis.explore import explore_lesson
 from .analysis.fragment_audio import verified_clip_path
+from .analysis.improvisation import improvisation_lesson
 from .models import (
     AgentEvent,
     AnalysisRun,
@@ -147,6 +148,11 @@ def get_learning_catalog() -> dict:
 @app.get("/api/learning/explore")
 def get_learning_explore() -> dict:
     return explore_lesson()
+
+
+@app.get("/api/learning/improvisation")
+def get_learning_improvisation() -> dict:
+    return improvisation_lesson()
 
 
 @app.get("/api/learning/ear")

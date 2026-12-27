@@ -57,3 +57,20 @@
  .practice-studio{flex:1;grid-template-rows:auto auto 1fr auto auto}
  .ps-hands{align-self:center}
 }
+/* Let the lesson grow naturally. Keep the notation, hand guidance and
+   transport readable at every viewport height. */
+.practice-studio {gap:14px;padding:16px clamp(12px,2vw,32px) 24px}
+.ps-head {flex-wrap:wrap;gap:12px}
+.ps-fragments {justify-content:flex-start}
+.ps-left svg {height:auto;min-height:130px;max-height:220px}
+.ps-hands {padding-top:14px}
+.ps-transport {padding-top:12px}
+.ps-foot {flex-wrap:wrap;line-height:1.5}
+@media(min-width:850px) {
+ .practice-studio {grid-template-rows:auto;flex:none}
+ .ps-hands {align-self:stretch}
+}
+@media(max-width:700px) {
+ .practice-studio {padding:12px 0 24px}
+ .ps-hands {grid-template-columns:1fr}
+}

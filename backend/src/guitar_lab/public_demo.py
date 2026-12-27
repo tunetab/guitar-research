@@ -6,6 +6,7 @@ from .main import (
     get_learning_catalog,
     get_learning_ear,
     get_learning_explore,
+    get_learning_improvisation,
     get_learning_track_audio,
     get_verified_original_clip,
     health,
@@ -14,6 +15,7 @@ from .main import (
 app = FastAPI(title="Guitar Lab demo", docs_url=None, redoc_url=None, openapi_url=None)
 app.add_api_route("/api/health", health, methods=["GET"])
 app.add_api_route("/api/learning/catalog", get_learning_catalog, methods=["GET"])
+app.add_api_route("/api/learning/improvisation", get_learning_improvisation, methods=["GET"])
 app.add_api_route("/api/learning/ear", get_learning_ear, methods=["GET"])
 app.add_api_route("/api/learning/explore", get_learning_explore, methods=["GET"])
 app.add_api_route("/api/learning/track-audio", get_learning_track_audio, methods=["GET", "HEAD"])

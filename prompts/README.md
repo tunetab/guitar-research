@@ -18,3 +18,11 @@
 - [ear-ux-redesign](specifications/ear-ux-redesign.md) — оригинал вложения.
 - [practice-ux-redesign](specifications/practice-ux-redesign.md) — оригинал вложения.
 - [ear-right-hand-and-local-fretboard](specifications/ear-right-hand-and-local-fretboard.md) — оригинал вложения.
+
+## Эксперименты Improvisation
+
+- [Разбор и вариации риффа](specifications/improvisation-riff-experiment.md) — исходное задание на эксперимент.
+- [Генератор артефактов](../research/experiments/generate_riff_experiment.py) — локальное извлечение событий, редактирование и синтез. Результаты сохраняются в `workspace/living-loving-maid/runs/improvisation-riff-experiment/`.
+- [Improvisation Mentor](improvisation-mentor.md) — инструкции наставника для подготовки творческих задач без сочинения партии за ученика.
+- [Творческая мастерская Improvisation](specifications/improvisation-workshop.md) — спецификация интерфейса и подготовки анализа.
+- [Самостоятельное освоение материала](specifications/improvisation-unlearned-material.md) — актуальная спецификация Improvisation с приоритетом непроработанных блоков.

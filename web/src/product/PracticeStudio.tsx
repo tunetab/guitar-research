@@ -47,7 +47,7 @@ export function PracticeStudio({fragment,fragments,select,onComplete}:{
  const duration=t.timeline.length/beat*60/t.tempo;
  const stamp=(s:number)=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
  return <section ref={root} className="practice-studio" aria-label="Студия практики">
-  <header className="ps-head"><div><span className="micro">PRACTICE</span><h1>Разучивание</h1></div>
+  <header className="ps-head"><span className="micro">Учебные фрагменты</span>
    <nav className="ps-fragments" aria-label="Учебные фрагменты">{fragments.map(f=><button key={f.id} aria-pressed={f.id===fragment.id} onClick={()=>select(f.id)}>{f.title}</button>)}</nav>
   </header>
   <div className="ps-tab"><div className="ps-caption"><strong>Табулатура <span className="ps-source">· Учебная гитарная дорожка</span></strong>

@@ -6,7 +6,7 @@ import {buildFragmentLesson, type RawCatalogFragment} from './fragmentLesson';
 import type {ScoreFragment} from './fragmentTypes';
 import {requestFullTrack} from './playback';
 
-type Section = 'ear'|'practice'|'improvisation'|'ai-jam';
+type Section = 'ear'|'practice'|'ai-jam';
 export const fragmentIds = ['riff','rhythm','solo-a','solo-b'];
 export function FullTrackPlayer(){
   return <section className="work-surface track-listen">
@@ -54,28 +54,6 @@ function PracticeWork({fragment}:{fragment:ScoreFragment}) {
     <details><summary>Проверить позиции по событиям</summary><p className="event-guide">{fragment.solution}</p></details>
   </section></>;
 }
-function ImprovWork({fragment,fragments}:{fragment:ScoreFragment;fragments:ScoreFragment[]}) {
-  const others=fragments.filter(f=>f.id!==fragment.id);
-  const sameTrack=others.filter(f=>f.trackId===fragment.trackId);
-  const choices=sameTrack.length?sameTrack:others;
-  const preferred=choices.find(f=>f.trackId===fragment.trackId)??choices[0];
-  const [secondId,setSecondId]=useState(preferred?.id??'');
-  const second=choices.find(f=>f.id===secondId)??preferred;
-  return <><label className="second-phrase">Вторая знакомая фраза
-    <select value={second?.id??''} onChange={e=>setSecondId(e.target.value)}>
-      {choices.map(f=><option key={f.id} value={f.id}>{f.title}</option>)}
-    </select>
-    </label>
-    <GuitarPracticePlayer key={fragment.id+'-'+(second?.id??'')} fragment={fragment} secondFragment={second} mode="improv"/>
-    <section className="work-surface"><span className="micro">ЗАДАЧА</span><h3>Измени окончание</h3>
-      <p><b>Первая фраза.</b> {fragment.improvisation.constraint}</p>
-      {second&&<p><b>Вторая фраза.</b> {second.improvisation.constraint}</p>}
-      <p>В каждом свободном участке используй высоты предшествующей фразы. Измени ритм или окончание и оставь паузу. Следи за курсором, музыка продолжается.</p>
-      {([fragment,second].filter((f):f is ScoreFragment=>!!f)).some(f=>!(f.accompanimentEvents??[]).some(e=>e.notes.length))&&
-        <p>Для участка без сопровождения используется учебный цикл другой выбранной фразы. Совпадение гармонии с записью не подтверждено.</p>}
-      <p><b>Проверка.</b> {fragment.improvisation.success}</p>
-    </section></>;
-}
 export function FragmentWorkspace({section,selected,select}:{section:Section;selected:string;select:(id:string)=>void}) {
   const [fragments,setFragments]=useState<ScoreFragment[]|null>(null);
   const [error,setError]=useState(false);
@@ -96,6 +74,5 @@ export function FragmentWorkspace({section,selected,select}:{section:Section;sel
     <div key={fragment.id+'-'+section}>
       {section==='ear'&&<EarWork fragment={fragment}/>}
       {section==='practice'&&<PracticeWork fragment={fragment}/>}
-      {section==='improvisation'&&<ImprovWork fragment={fragment} fragments={fragments}/>}
     </div></>;
 }
