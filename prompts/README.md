@@ -23,6 +23,8 @@
 
 - [Разбор и вариации риффа](specifications/improvisation-riff-experiment.md) — исходное задание на эксперимент.
 - [Генератор артефактов](../research/experiments/generate_riff_experiment.py) — локальное извлечение событий, редактирование и синтез. Результаты сохраняются в `workspace/living-loving-maid/runs/improvisation-riff-experiment/`.
-- [Improvisation Mentor](improvisation-mentor.md) — инструкции наставника для подготовки творческих задач без сочинения партии за ученика.
+- [Improvisation Mentor](improvisation-mentor.md) — актуальный системный промпт для экспериментального анализа. [Предыдущая версия](archive/improvisation-mentor-v1.md).
 - [Творческая мастерская Improvisation](specifications/improvisation-workshop.md) — спецификация интерфейса и подготовки анализа.
 - [Самостоятельное освоение материала](specifications/improvisation-unlearned-material.md) — актуальная спецификация Improvisation с приоритетом непроработанных блоков.
+
+Эксперимент с новым промптом — [полный разбор Living Loving Maid](../research/experiments/living-loving-maid-improvisation-mentor-v2.md). Результат ожидает педагогического ревью.

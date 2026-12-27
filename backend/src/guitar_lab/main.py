@@ -9,8 +9,10 @@ from . import demo
 from .analysis.catalog import learning_catalog, learning_clip_path
 from .analysis.ear import ear_lesson
 from .analysis.explore import explore_lesson
+from .analysis.explore_preview import explore_preview
 from .analysis.fragment_audio import verified_clip_path
 from .analysis.improvisation import improvisation_lesson
+from .analysis.improvisation_families import family_lesson, load_family_interpretation
 from .models import (
     AgentEvent,
     AnalysisRun,
@@ -150,9 +152,21 @@ def get_learning_explore() -> dict:
     return explore_lesson()
 
 
+@app.get("/api/learning/explore-preview")
+def get_explore_preview(track_id: str, start_tick: int, end_tick: int) -> dict:
+    return explore_preview(track_id, start_tick, end_tick)
+
+
 @app.get("/api/learning/improvisation")
 def get_learning_improvisation() -> dict:
-    return improvisation_lesson()
+    from .storage import ROOT, read_json, research_root
+
+    analysis = research_root() / "analysis"
+    result = family_lesson(
+        improvisation_lesson(), read_json(analysis / "improvisation-context.json"),
+        read_json(analysis / "fragment-catalog.json")
+    )
+    return load_family_interpretation(result, analysis, ROOT / "prompts/improvisation-mentor.md")
 
 
 @app.get("/api/learning/ear")

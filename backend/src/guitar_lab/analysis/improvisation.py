@@ -7,6 +7,7 @@ from collections import Counter
 from fastapi import HTTPException
 
 from ..storage import read_json, research_root
+from .improvisation_workshop import workshop_contract
 
 PITCH = "C C# D D# E F F# G G# A A# B".split()
 SCALES = {
@@ -355,6 +356,11 @@ def make_analysis(tracks, tid, pieces, tpq, tempo, kind, headers):
                 any("accent" in effect.lower() for effect in n["effects"]) for n in e["notes"]
             ),
             "muted": any(n["type"] == "dead" or "ghostNote" in n["effects"] for n in e["notes"]),
+            "palm_muted": any("palmMute" in n["effects"] for n in e["notes"]),
+            "palm_strings": [n["string"] for n in e["notes"] if "palmMute" in n["effects"]],
+            "open_strings": [n["string"] for n in e["notes"] if n["fret"] == 0],
+            "dead_strings": [n["string"] for n in e["notes"]
+                             if n["type"] == "dead" or "ghostNote" in n["effects"]],
         }
         for e in target_beats
     ]
@@ -550,6 +556,35 @@ def build_improvisation(context, catalog, explore=None, sync_status="unverified"
     }
 
 
+def prepared_improvisation(analysis):
+    """Use reviewed teaching text only while its source files still match."""
+    manifest = analysis / "improvisation-lesson-manifest.json"
+    snapshot = analysis / "improvisation-lesson.json"
+    required = (
+        "improvisation-context.json",
+        "fragment-catalog.json",
+        "sync-assessment.json",
+        "improvisation-lesson.json",
+    )
+    if not manifest.is_file() or not snapshot.is_file():
+        return None
+    try:
+        hashes = read_json(manifest)
+        for name in required:
+            path = analysis / name
+            actual = hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
+            if name not in hashes or hashes[name] != actual:
+                return None
+        lesson = read_json(snapshot)
+        if lesson.get("schema_version") == "improvisation-2" and isinstance(
+            lesson.get("blocks"), dict
+        ):
+            return lesson
+    except (OSError, ValueError, TypeError, HTTPException):
+        return None
+    return None
+
+
 def improvisation_lesson():
     root = research_root()
     path = root / "analysis" / "improvisation-context.json"
@@ -562,9 +597,12 @@ def improvisation_lesson():
         "score_sha256"
     ):
         raise HTTPException(503, "Партитура изменилась. Подготовьте контекст заново")
+    prepared = prepared_improvisation(root / "analysis")
+    if prepared is not None:
+        return workshop_contract(prepared, context)
     sync_path = root / "analysis" / "sync-assessment.json"
     sync = read_json(sync_path).get("status", "unverified") if sync_path.is_file() else "unverified"
     try:
-        return build_improvisation(context, catalog, sync_status=sync)
+        return workshop_contract(build_improvisation(context, catalog, sync_status=sync), context)
     except (ValueError, KeyError, IndexError, TypeError) as exc:
         raise HTTPException(503, "Контекст Improvisation не прошёл проверку") from exc

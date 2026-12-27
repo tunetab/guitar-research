@@ -17,6 +17,30 @@ type Explore = {
   curriculum:{exercises:{id:string;fragment_id:string;mode:string;required:boolean;order:number}[]};
 };
 
+function ScorePreview({start,end,track}:{start:number;end:number;track:string}) {
+ const selected=track;
+ const [score,setScore]=useState<ScoreFragment|null>(null);
+ const [error,setError]=useState(false);
+ const [loading,setLoading]=useState(true);
+ const [retry,setRetry]=useState(0);
+ useEffect(()=>{
+  const controller=new AbortController();
+  setLoading(true);
+  fetch('/api/learning/explore-preview?'+new URLSearchParams({
+   track_id:selected,start_tick:String(start),end_tick:String(end)
+  }),{signal:controller.signal})
+   .then(r=>{if(!r.ok)throw Error('preview');return r.json() as Promise<RawCatalogFragment>;})
+   .then(raw=>{if(!controller.signal.aborted){setScore(raw.events.length?buildFragmentLesson(raw):null);setError(false);setLoading(false);}})
+   .catch(()=>{if(!controller.signal.aborted){setError(true);setLoading(false);}});
+  return ()=>controller.abort();
+ },[selected,start,end,retry]);
+ return <div className="explore-score-preview">
+  {loading?<p role="status">Готовим синтез партии…</p>:error?<p role="status">Синтез недоступен. <button className="small-action" onClick={()=>{setError(false);setRetry(n=>n+1);}}>Повторить</button></p>:
+   score?<FragmentAudioPlayer key={score.id} fragment={score} originalAvailable={false} showSpeed/>:
+   <p role="status">Если в выбранной партии нет нот, синтезировать нечего. Попробуй другую гитару.</p>}
+ </div>;
+}
+
 export function roleLabel(role:string) {
   if (/improv|импров/i.test(role)) return 'Импровизация';
   if (/exact|точн/i.test(role)) return 'Точное исполнение';
@@ -84,16 +108,18 @@ export function ExploreMap({openFragment}:{openFragment:(id:string,mode:string)=
         recordingAvailable={data.recording?.available??false}/>
       <p className="map-notice">Шкала записи и такты независимы до проверки синхронизации.</p>
       <div className="map-detail explore-detail" aria-live="polite">
-        {section&&<><span className="micro">РАЗДЕЛ</span><h3>{section.title}</h3><p>{section.description}</p></>}
+        {section&&<><span className="micro">РАЗДЕЛ</span><h3>{section.title}</h3><p>{section.description}</p>
+          <ScorePreview key={section.id} start={section.start_tick} end={section.end_tick} track="2"/></>}
         {block&&part&&<><span className="micro">{part.title}</span>
           <h3>{pattern?.label??(block.state==='rest'?'Пауза':'Нет данных')}</h3>
           <p>{block.state==='rest'?'В этом участке партитуры у партии нет нотных атак.':
             block.state==='unknown'?'Данных о звучании партии на этом участке нет.':
             pattern?.variation_of?'Сравни этот рисунок с близким повторяющимся рисунком. Связь вариации оценена по сходству нот и ритма.':
             'Сравни атаки и паузы этого рисунка с другими вхождениями под тем же названием.'}</p>
+          <ScorePreview key={part.id+':'+block.start_tick} start={block.start_tick} end={block.end_tick} track={part.track_id??'2'}/>
           {related.length>0?<><p>Учебные фрагменты на этом участке</p>{related.map(f=>
             <a key={f.id} className="small-action" href={'#curriculum-'+f.id}>{f.title} ↓</a>)}</>:
-            block.state==='pattern'&&<p>Для этого участка отдельное упражнение и аудиопрослушивание пока не подготовлены.</p>}
+          block.state==='pattern'&&<p>Отдельное упражнение для этого участка не выбрано.</p>}
         </>}
         {fragment&&<>
           <span className={`detail-role ${roleClass(fragment.learning_role)}`}>{roleLabel(fragment.learning_role)}</span>

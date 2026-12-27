@@ -77,3 +77,100 @@
 .iw-map-block:focus-visible{outline:3px dashed #18252e;outline-offset:3px}
 .iw-map-block:hover{filter:brightness(.96)}
 .iw-map .iw-legend span:before{width:12px;height:12px}
+.iw-detail-anchor{min-width:0;scroll-margin-top:16px}
+.iw-coach,.iw-path,.iw-explanation{border-radius:12px;padding:16px 18px}
+.iw-coach{background:#e3efe7;border:1px solid #a9c5b2;border-left:5px solid #34734e}
+.iw-coach .micro{color:#286142}
+.iw-coach h3{margin:6px 0 8px;font-size:21px}
+.iw-coach ol{margin:0;padding-left:22px;display:grid;gap:7px;line-height:1.55}
+.iw-coach li::marker{font-weight:750;color:#286142}
+.iw-path{background:#edf3ee;border:1px solid #d0dfd4}
+.iw-explanation{border-left:3px solid #8a9e90;background:#f0f4f1}
+.iw-path p,.iw-explanation p{margin:5px 0 0}
+.iw-task .iw-explanation{order:0}
+.iw-task .iw-theory-section{order:5}
+.iw-task .iw-hints,.iw-plan details{border-top:1px solid #d5ded8;padding-top:12px}
+.iw-hints h3,.iw-coach h3{margin:0 0 6px}
+.iw-hints details,.iw-plan details{border-top:1px solid #d5ded8;padding:12px 0}
+.iw-hints summary,.iw-plan summary{cursor:pointer;font-weight:650}
+.iw-tool{display:grid;gap:8px;padding:8px 0;min-width:0}
+.iw-fretboard{display:grid;min-width:max-content;max-width:760px;background:#30382f;color:#eef3ec;padding:9px;border-radius:10px;gap:2px}
+.iw-string-row{display:contents}
+.iw-string-row>span{display:grid;place-items:center;font-size:12px}
+.iw-fret-cell{height:34px;background:linear-gradient(transparent 48%,#879589 48%,#879589 52%,transparent 52%);border:0;border-right:1px solid #89978a;display:grid;place-items:center;cursor:pointer}
+.iw-fret-cell:disabled{cursor:default}
+.iw-fret-cell i{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-style:normal;background:#789185;color:#fff}
+.iw-fret-cell.anchor i{background:#83d6a5;color:#103626}
+.iw-fret-cell.chord i{background:#a2c9eb;color:#15364e}
+.iw-fret-cell.source i{background:#e8c27d;color:#4b3316}
+.iw-fret-cell.active i,.iw-fret-cell:focus-visible i{outline:2px solid white;outline-offset:2px}
+.iw-chord-diagram{width:170px;max-width:100%;color:#304a3b}
+.iw-beats,.iw-plan-list{display:flex;flex-wrap:wrap;gap:7px}
+.iw-beats>div,.iw-plan-list button{display:grid;gap:3px;padding:8px 10px;border:1px solid #b9cbbf;border-radius:8px;background:#eef4ef;color:#263c30}
+.iw-beats .current{background:#285b46;color:white}
+.iw-beats .current small{color:white}
+.iw-plan-list button{text-align:left;cursor:pointer}
+.iw-task .iw-coach p{margin:4px 0}
+.iw-task .iw-hints details{order:initial}
+.iw-observations>div{border-top:1px solid #d5ded8;padding:12px 0}
+.iw-observations>div p{margin:5px 0}
+.iw-family-block{--family-hue:140;border:1px solid hsl(var(--family-hue) 40% 42%);border-left:5px solid hsl(var(--family-hue) 50% 35%);background:hsl(var(--family-hue) 50% 92%);color:#24362d;border-radius:9px;padding:8px 11px;text-align:left;display:grid;gap:3px;cursor:pointer}
+.iw-family-block small{color:#405348}
+.iw-family-block.is-rest{background:#e5e9e7;border-color:#69756f}
+.iw-family-block[aria-pressed=true]{outline:3px solid #243b31;outline-offset:2px}
+.iw-tab-scroll{overflow-x:auto;max-width:100%;margin:12px 0}
+.iw-tab{border-collapse:collapse;white-space:nowrap;color:#263c30}
+.iw-tab th,.iw-tab td{padding:0 6px;text-align:center;min-width:24px;height:24px}
+.iw-tab td{background:linear-gradient(transparent 48%,#8ca395 48%,#8ca395 52%,transparent 52%)}
+.iw-tab td b{background:#e3efe7;padding:0 3px}
+.iw-visit-label{display:inline-block;padding:4px 8px;margin:3px;background:#e6eee8;border-radius:5px;font-size:12px}
+.iw-task{grid-template-columns:minmax(0,1fr)}
+.iw-coach,.iw-tab-scroll{min-width:0}
+.iw-tab-scroll{width:100%}
+/* One scroll surface for the ruler and both aligned guitar lanes. */
+.iw-workspace,.improv-workspace,.iw-map,.iw-task{min-width:0}
+.iw-map.iw-arrangement,.iw-task,.iw-map.iw-plan{padding:clamp(12px,2vw,22px);border-radius:14px}
+.iw-arrangement h2,.iw-task h2,.iw-plan h2{font-size:clamp(20px,2.4vw,27px);margin:4px 0 8px}
+.iw-arrangement p{margin:4px 0 12px}
+.iw-arr-scroll{overflow-x:auto;overscroll-behavior-x:contain;border:1px solid #c8d3cd;border-radius:9px;background:#edf2ee}
+.iw-arr-canvas{position:relative;min-width:100%;isolation:isolate}
+.iw-arr-axis,.iw-arr-lane{height:36px;position:relative;border-bottom:1px solid #c6d1ca;box-sizing:border-box}
+.iw-arr-axis{height:29px;background:#e1e9e3}
+.iw-arr-lane:last-child{border-bottom:0}
+.iw-arr-label{position:sticky;left:0;display:flex;align-items:center;width:96px;height:100%;box-sizing:border-box;
+ padding:0 8px;background:#e1e9e3;border-right:1px solid #b7c6bb;z-index:3;font-size:12px;font-weight:650;color:#35473b}
+.iw-arr-bar{position:absolute;top:0;height:100%;border-left:1px solid #b7c6bb;padding:5px 3px;
+ box-sizing:border-box;font-size:11px;color:#42564a;overflow:hidden}
+.iw-arr-block{position:absolute;top:3px;height:29px;box-sizing:border-box;border:1px solid hsl(var(--family-hue) 40% 43%);
+ background:hsl(var(--family-hue) 48% 84%);color:#18362a;border-radius:4px;padding:0;
+ font-size:12px;font-weight:750;cursor:pointer;overflow:hidden;white-space:nowrap}
+.iw-arr-block i{display:inline-block;width:5px;height:5px;margin-left:3px;border-radius:50%;background:#25513b;vertical-align:middle}
+.iw-arr-block.is-rest{background:#d7ded9;border-color:#c3ccc6}
+.iw-arr-block.is-dim{opacity:.35}
+.iw-arr-block[aria-pressed=true]{outline:2px solid #172d22;outline-offset:-2px;box-shadow:inset 0 0 0 1px #fff}
+.iw-arr-block:focus-visible{outline:2px dashed #172d22;outline-offset:-2px}
+.iw-arr-selection{font-size:13px;color:#385143}
+.iw-family-legend{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.iw-family-legend button{display:flex;align-items:center;gap:5px;border:1px solid #c9d4cd;background:#f4f7f4;
+ color:#293d31;border-radius:6px;padding:4px 7px;font-size:11px;cursor:pointer}
+.iw-family-legend button b{display:grid;place-items:center;min-width:20px;height:20px;border-radius:4px;
+ background:hsl(var(--family-hue) 48% 84%);border:1px solid hsl(var(--family-hue) 40% 43%)}
+.iw-family-legend button[aria-pressed=true]{outline:2px solid #305744}
+.iw-family-legend small{color:#42574a;font-size:10px}
+.iw-player{min-width:0;padding:10px}
+.iw-score-scroll{overflow-x:auto;width:100%;min-width:0;border-radius:8px;background:#19222a}
+.iw-score-scroll svg{display:block;max-width:none;cursor:crosshair}
+.iw-preview-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.iw-preview-heading h3{margin:0;font-size:17px}
+.iw-arr-zoom{display:flex;justify-content:flex-end;gap:3px;margin:0 0 5px}
+.iw-arr-zoom button{font-size:11px;border:1px solid #bdcbc1;border-radius:4px;padding:3px 8px;background:#edf3ee;color:#304536;cursor:pointer}
+.iw-arr-zoom button[aria-pressed=true]{background:#305744;color:white}
+/* Cards wrap independently per guitar, preserving performance order. */
+.iw-card-map .iw-lane>div{display:flex;flex-wrap:wrap;gap:7px}
+.iw-card-map .iw-family-block{padding:8px 11px;gap:3px;min-width:105px;border-radius:8px}
+.iw-card-map .iw-family-block b{display:flex;align-items:center;gap:5px;font-size:14px}
+.iw-card-code{font-size:11px;border:1px solid currentColor;border-radius:4px;padding:1px 3px}
+.iw-card-meaning{font-size:11px;font-weight:600;color:#405348}
+.iw-card-map .iw-family-block.is-dim{opacity:.42}
+.iw-card-map .iw-family-block.is-rest{background:#e5e9e7;color:#424c56}
+.iw-card-map .iw-family-block:focus-visible{outline:3px dashed #243b31;outline-offset:3px}

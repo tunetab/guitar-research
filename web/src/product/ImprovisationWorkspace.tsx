@@ -2,40 +2,41 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {buildFragmentLesson,type RawCatalogFragment} from './fragmentLesson';
 import {useGuitarTransport} from './useGuitarTransport';
 import {PlaybackControls} from './PlaybackControls';
+import {RhythmCoach,type RhythmEvent} from './RhythmCoach';
+import {ScoreTabOverview} from './ScrollingTablature';
 import {soundScoreNotes} from './scoreSound';
 import './improvisation-workspace.css';
 
-type Coverage='selected'|'repeat'|'related'|'unlearned'|'rest';
 type Kind='riff'|'chords'|'melody'|'transition'|'phrase'|'rest';
 type Position={string:number;fret:number;midi:number;name:string;degree:string;role:string;source:boolean};
 type Scale={name:string;notes:string[];degrees:string[];coverage?:number;reason:string};
 type Board={scale:string;range:number[];positions:Position[]};
 type Harmony={start:number;end:number;chord:string|null;bass:string|null;notes:string[]};
-type Analysis={bars:{measure:number;start:number;end:number;meter:number[]}[];bass_motion:{tick:number;notes:string[]}[];duration_ticks:number;center:string|null;scales:Scale[];boards:Board[];
- harmony:Harmony[];shapes:{tick:number;strings:{string:number;fret:number}[];notes:string[]}[];
- rhythm:{tick:number;duration:number;attack:boolean;strings:number[];accent:boolean;muted:boolean;syncopation:boolean}[];
+type Analysis={tuning:number[];bars:{measure:number;start:number;end:number;meter:number[]}[];bass_motion:{tick:number;notes:string[]}[];duration_ticks:number;center:string|null;scales:Scale[];boards:Board[];
+ harmony:Harmony[];shapes:{tick:number;strings:{string:number;fret:number}[];positions:{string:number;fret:number;midi:number}[];notes:string[]}[];
+ rhythm:RhythmEvent[];
  preview:RawCatalogFragment;guidance:string;theory:string;techniques:string[];own:string};
-type Block={id:string;track_id:string;kind:Kind;coverage:Coverage;fragment_id:string|null;
- measures:number[];needs_study:boolean;analysis:Analysis|null};
-type Item={block_id:string;measures:number[];coverage:Coverage;repetitions:number;start_tick:number;end_tick:number};
-type Data={schema_version:string;tempo:number;ticks_per_quarter:number;alignment:string;
- lanes:{track_id:string;name:string;items:Item[]}[];blocks:Record<string,Block>;coverage_note:string};
-const coverageLabels:Record<Coverage,string>={selected:'Выбрано для занятий',repeat:'Повтор',related:'Вариант знакомого',unlearned:'Новый материал',rest:'Пауза'};
-const kindLabels:Record<Kind,string>={riff:'Рифф',chords:'Аккорды',melody:'Мелодия',transition:'Переход',phrase:'Фраза',rest:'Пауза'};
+type Tools=Omit<Analysis,'preview'>;
+type Teaching={explanation:string;action:string};
+type Component='positions'|'position'|'chords'|'rhythm'|'technique'|'theory'|'listening'|'creation';
+type Instruction={type:'practice';practice_id:string}|{type:'rest'}|
+ {type:'new';components:Component[]}|{type:'variation';components:Component[];tools:Tools & {base_rhythm:RhythmEvent[]}};
+type Material={instruction:Instruction;teaching?:Teaching;id:string;family_id:string;base_id:string|null;kind:Kind;covered:boolean;
+ practice_id:string|null;measures:number[];name:string;first_measure:number;occurrences:number;
+ audio:RawCatalogFragment|null;tab:RawCatalogFragment|null;focus?:{string:number;fret:number;midi:number}[];changes:{kind:string;tick:number;text:string}[]};
+type Family={teaching?:Teaching;id:string;name:string;base_id:string;members:string[];track_id:string;kind:Kind;tools:Tools|null};
+type Visit={material_id:string;family_id:string;measures:number[];start_tick:number;end_tick:number;
+ repeat:boolean;appearance:number;context_note?:string;audio_context_id?:string|null};
+type Data={schema_version:string;tempo:number;ticks_per_quarter:number;alignment:string;duration_ticks:number;
+ lanes:{track_id:string;name:string;items:Visit[]}[];materials:Record<string,Material>;
+ families:Record<string,Family>;audio_contexts:Record<string,RawCatalogFragment>;performance_bars:{measure:number;start:number;end:number;occurrence:number}[];counts:{families:number;bases:number;variations:number;repeated_visits:number}};
 const roles:Record<string,string>={anchor:'Опорный звук',chord:'Звук созвучия',source:'Звук исходной партии',additional:'Дополнительный звук'};
 const strings=['e','B','G','D','A','E'];
-function musicalCount(a:Analysis,tick:number,tpq:number){
- const bar=a.bars.find(b=>tick>=b.start&&tick<b.end);
- if(!bar)return 'конец';
- const part=(tick-bar.start)/(tpq*4/bar.meter[1]);
- const sub=Math.round((part%1)*4)%4;
- return `такт ${bar.measure}, ${Math.floor(part)+1}${sub?' '+['','е','и','а'][sub]:''}`;
-}
 function measures(ms:number[]){return ms.length===1?'Такт '+ms[0]: 'Такты '+ms[0]+'–'+ms[ms.length-1];}
 
-function Player({analysis:a}:{analysis:Analysis}) {
- const score=useMemo(()=>buildFragmentLesson(a.preview),[a]);
- const t=useGuitarTransport(score,'learning',undefined,true);
+function Player({preview,tab}:{preview:RawCatalogFragment;tab?:RawCatalogFragment|null}) {
+ const score=useMemo(()=>buildFragmentLesson(preview),[preview]);
+ const t=useGuitarTransport(score,'learning',undefined,true,true);
  const [mix,setMix]=useState<'guitar'|'full'|'backing'>('guitar');
  const seconds=60/t.tempo/score.ticksPerQuarter;
  function change(m:typeof mix){setMix(m);t.setGuitarOn(m!=='backing');t.setBackingOn(m!=='guitar');}
@@ -44,6 +45,8 @@ function Player({analysis:a}:{analysis:Analysis}) {
    {([['guitar','Гитара'],['full','Вместе с партиями'],['backing','Другие партии']] as const).map(([m,l])=>
     <button key={m} disabled={m!=='guitar'&&!t.hasBacking} aria-pressed={mix===m} onClick={()=>change(m)}>{l}</button>)}
   </div>
+  {tab&&<ScoreTabOverview fragment={score} position={t.position.tick} seek={t.seek}
+   bounds={tab.measure_bounds??[]}/>}
   <PlaybackControls playing={t.playing} position={t.position.tick*seconds} duration={t.timeline.length*seconds}
    onToggle={()=>t.playing?t.pause():t.play()} onSeek={s=>t.seek(s/seconds)}
    loop={t.loop} onLoop={()=>t.setLoop(!t.loop)} speed={t.tempo/score.bpm}
@@ -52,8 +55,9 @@ function Player({analysis:a}:{analysis:Analysis}) {
  </div>;
 }
 
-function BoardView({a}:{a:Analysis}) {
- const [scale,setScale]=useState(0),[region,setRegion]=useState(0),[label,setLabel]=useState<'notes'|'degrees'>('notes');
+function BoardView({a}:{a:Tools}) {
+ const [scale,setScale]=useState(0),[region,setRegion]=useState(0);
+ const [label,setLabel]=useState<'positions'|'notes'|'degrees'>('positions');
  const [selected,setSelected]=useState<Position|null>(null);
  const audio=useRef<AudioContext|null>(null);
  useEffect(()=>()=>{if(audio.current)void audio.current.close();},[]);
@@ -61,142 +65,219 @@ function BoardView({a}:{a:Analysis}) {
  const board=regions[region]??regions[0];
  async function play(p:Position){
   setSelected(p);
-  window.dispatchEvent(new CustomEvent('guitar-lab:play',{detail:audio}));
-  if(audio.current)void audio.current.close();
-  try{const c=new AudioContext();audio.current=c;await c.resume();soundScoreNotes(c,[p],c.currentTime+.02,.65);}catch{/* Audio unavailable */}
+  try{
+   const c=audio.current??new AudioContext();audio.current=c;await c.resume();
+   soundScoreNotes(c,[p],c.currentTime+.02,.65);
+  }catch{/* Audio unavailable */}
  }
  if(!board)return <p>Для этого участка нет подтверждённых высот.</p>;
  const [lo,hi]=board.range;
  const frets=Array.from({length:hi-lo+1},(_,i)=>lo+i);
  if(lo>0&&board.positions.some(p=>p.fret===0))frets.unshift(0);
- return <div>
+ return <div className="iw-tool">
+  <p>Нажми на кружок и сравни звук с партией. Начни с зелёной опоры, затем попробуй соседние позиции.</p>
   <div className="iw-fields"><label>Звукоряд <select value={scale} onChange={e=>{setScale(+e.target.value);setRegion(0);setSelected(null);}}>
    {a.scales.map((s,i)=><option key={s.name} value={i}>{s.name}</option>)}</select></label>
    {regions.length>1&&<label>Область <select value={region} onChange={e=>{setRegion(+e.target.value);setSelected(null);}}>
     {regions.map((b,i)=><option key={i} value={i}>{b.range[0]}–{b.range[1]} лад</option>)}</select></label>}
-   <div className="iw-segments">{(['notes','degrees'] as const).map(v=><button key={v} aria-pressed={label===v} onClick={()=>setLabel(v)}>{v==='notes'?'Ноты':'Ступени'}</button>)}</div>
+   <div className="iw-segments">{(['positions','notes','degrees'] as const).map(v=><button key={v} aria-pressed={label===v} onClick={()=>setLabel(v)}>{v==='positions'?'Лады':v==='notes'?'Ноты':'Ступени'}</button>)}</div>
   </div>
-  <p>Ступени: {a.scales[scale].degrees.join(' · ')}</p>
-  <p>{a.scales[scale].notes.join(' · ')}. {a.scales[scale].reason}
-   {a.scales[scale].coverage!==undefined&&` Совпадение с высотами партии: ${Math.round(a.scales[scale].coverage!*100)}%.`}</p>
-  <div className="iw-scroll"><div className="iw-board" style={{gridTemplateColumns:`35px repeat(${frets.length}, minmax(42px, 1fr))`}}>
-   <span/>{frets.map(f=><span className="iw-fret-num" key={f}>{f}</span>)}
-   {strings.map((s,i)=><div className="iw-board-row" key={i}><span>{i+1} {s}</span>{frets.map(f=>{
+  <div className="iw-scroll"><div className="iw-fretboard" style={{gridTemplateColumns:`42px repeat(${frets.length}, minmax(36px, 1fr))`}}>
+   <span/>{frets.map(f=><span className="iw-fret-num" key={f}>{f===0?'Откр.':f}</span>)}
+   {a.tuning.map((_,i)=><div className="iw-string-row" key={i}><span>{i+1} {["C","C♯","D","E♭","E","F","F♯","G","A♭","A","B♭","B"][a.tuning[i]%12]}</span>{frets.map(f=>{
     const p=board.positions.find(n=>n.string===i+1&&n.fret===f);
-    return <button key={f} disabled={!p} className={p?'iw-note '+p.role+(p.source?' from-score':''):''}
-     aria-label={p?`${p.name}, струна ${i+1}, лад ${f}`:`Струна ${i+1}, лад ${f}`}
-     onClick={()=>p&&void play(p)}>{p?(label==='notes'?p.name:p.degree):''}</button>;
+    return <button key={f} disabled={!p} className={'iw-fret-cell '+(p?.role??'')+(selected===p&&p?' active':'')}
+     aria-label={`Струна ${i+1}, лад ${f}${p?', '+roles[p.role]:''}`} onClick={()=>p&&void play(p)}>
+     {p?<i>{label==='notes'?p.name.replace(/-?\d+$/,''):label==='degrees'?p.degree:'•'}</i>:null}</button>;
    })}</div>)}
   </div></div>
   <div className="iw-legend">{Object.entries(roles).map(([k,v])=><span key={k} className={k}>{v}</span>)}</div>
-  <p role="status">{selected?`${selected.name} · ступень ${selected.degree} · ${roles[selected.role]} · струна ${selected.string}, лад ${selected.fret}`:'Нажми на звук, чтобы услышать его. Рамкой отмечены позиции исходной партии.'}</p>
+  <p role="status">{selected?`Струна ${selected.string}, ${selected.fret===0?'открытая':`лад ${selected.fret}`}. ${roles[selected.role]} — сравни с басом.`:'Выбери позицию, чтобы услышать её.'}</p>
+  <details><summary>О звукоряде</summary><p>{a.scales[scale].reason}</p></details>
  </div>;
 }
 
-function Rhythm({a,tpq}:{a:Analysis;tpq:number}) {
- const [page,setPage]=useState(0);
- const bar=a.bars[page]??a.bars[0];
- const [count,denominator]=bar.meter;
- const beat=tpq*4/denominator;
- const subdivisions=4;
- const slots=Array.from({length:Math.min(count*subdivisions,48)},(_,i)=>i);
- const width=bar.end-bar.start;
- function countAt(tick:number){
-  const b=a.bars.find(v=>tick>=v.start&&tick<v.end);
-  if(!b)return '';
-  const part=(tick-b.start)/(tpq*4/b.meter[1]);
-  const whole=Math.floor(part)+1, sub=Math.round((part%1)*4)%4;
-  return String(whole)+(sub?['',' е',' и',' а'][sub]:'');
+function ChordDiagram({a}:{a:Tools}) {
+ const [index,setIndex]=useState(0);
+ const audio=useRef<AudioContext|null>(null);
+ useEffect(()=>()=>{if(audio.current)void audio.current.close();},[]);
+ const shape=a.shapes[index];
+ async function play(){
+  if(!shape)return;
+  try{const c=audio.current??new AudioContext();audio.current=c;await c.resume();
+   soundScoreNotes(c,shape.positions,c.currentTime+.02,.85);
+  }catch{/* Audio unavailable */}
  }
- return <div>
-  <div className="iw-fields"><button disabled={!page} onClick={()=>setPage(page-1)}>←</button>
-   <span>Такт {bar.measure} · {count}/{denominator}</span>
-   <button disabled={page===a.bars.length-1} onClick={()=>setPage(page+1)}>→</button></div>
-  <div className="iw-rhythm-count" style={{gridTemplateColumns:`repeat(${slots.length},1fr)`}}>
-   {slots.map(i=><span key={i}>{i%4===0?i/4+1:['','е','и','а'][i%4]}</span>)}</div>
-  <div className="iw-rhythm-line" style={{backgroundSize:`${beat/width*100}% 100%`}}>
-   {a.rhythm.filter(e=>e.tick<bar.end&&e.tick+e.duration>bar.start).map((e,i)=><i key={i}
-    className={`${e.attack?'attack':'rest'} ${e.accent?'accent':''} ${e.muted?'muted':''}`}
-    style={{left:`${(Math.max(bar.start,e.tick)-bar.start)/width*100}%`,
-     width:`${(Math.min(bar.end,e.tick+e.duration)-Math.max(bar.start,e.tick))/width*100}%`}}
-    title={e.attack?`${countAt(e.tick)} · струны ${e.strings.join(', ')}${e.syncopation?' · возможная синкопа':''}`:'Пауза'}/>)}
-  </div>
-  <small>Полосы показывают длительности, яркие — акценты, серые — паузы, коричневые — приглушения.</small>
-  {a.rhythm.some(e=>e.syncopation)&&<p>Возможная синкопа: звук начинается между долями и продолжается через следующую долю без новой атаки.</p>}
-  <p>Рекомендация для медиатора: сначала сохрани счёт без нот. Затем сравни удары вниз и чередование вниз–вверх на ровных подразделениях.</p>
+ if(!shape)return null;
+ const fretted=shape.strings.map(n=>n.fret).filter(f=>f>0);
+ const first=fretted.length?Math.min(...fretted):1;
+ const last=Math.max(first+3,...fretted);
+ const rows=last-first+1;
+ return <div className="iw-tool"><div className="iw-fields"><label>Форма из партии <select value={index} onChange={e=>setIndex(+e.target.value)}>
+  {a.shapes.map((_,i)=><option key={i} value={i}>{i+1}</option>)}</select></label>
+  <button className="iw-link" onClick={()=>void play()}>▶ Послушать созвучие</button></div>
+  <svg className="iw-chord-diagram" viewBox={`0 0 170 ${58+rows*25}`} role="img" aria-label="Диаграмма формы аккорда">
+   {Array.from({length:6},(_,i)=><line key={i} x1={30+i*22} x2={30+i*22} y1="30" y2={30+rows*25} stroke="currentColor"/>)}
+   {Array.from({length:rows+1},(_,i)=><line key={i} x1="30" x2="140" y1={30+i*25} y2={30+i*25} stroke="currentColor" strokeWidth={i===0&&first===1?4:1}/>)}
+   {Array.from({length:rows},(_,i)=><text key={i} x="2" y={46+i*25} fontSize="11" fill="currentColor">{first+i}</text>)}
+   {Array.from({length:6},(_,i)=>{
+    const string=6-i,n=shape.strings.find(p=>p.string===string),x=30+i*22;
+    return <g key={i}>{!n||n.fret===0?<text x={x} y="21" textAnchor="middle" fill="currentColor">{n?'○':'×'}</text>:
+     <circle cx={x} cy={30+(n.fret-first+.5)*25} r="8" fill="#28744d"/>}
+     <text x={x} y={46+rows*25} textAnchor="middle" fontSize="11" fill="currentColor">{strings[string-1]}</text></g>;
+   })}
+  </svg>
+  <small>○ открытая струна · × не задействована. Пальцы выбирай по удобству; форма взята из GP3.</small>
  </div>;
 }
 
-function Study({block:b,tpq,onPractice}:{block:Block;tpq:number;onPractice:(id:string)=>void}) {
- const a=b.analysis!;
- const [shape,setShape]=useState(0);
- const [path,setPath]=useState<'learn'|'create'>('learn');
- const [more,setMore]=useState(false);
- const sh=a.shapes[shape];
- return <section className="iw-task" data-kind={b.kind}>
-  <span className="micro">НЕПРОРАБОТАННЫЙ БЛОК · {kindLabels[b.kind].toUpperCase()}</span>
-  <h2>{measures(b.measures)} · {kindLabels[b.kind]}</h2>
-  <p className="iw-lead">{a.guidance}</p>
-  {b.fragment_id&&<button className="iw-link" onClick={()=>onPractice(b.fragment_id!)}>Сравнить с выбранным фрагментом в Practice →</button>}
-  <Player analysis={a}/>
-  <div className="iw-segments"><button aria-pressed={path==='learn'} onClick={()=>setPath('learn')}>1 · Освоить исходный материал</button>
-   <button aria-pressed={path==='create'} onClick={()=>setPath('create')}>2 · Создать свой вариант</button></div>
-  <p>{path==='learn'?'Послушай гитару отдельно, затем вместе с другими партиями. Найди короткий мотив на слух и сравни с синтезом.':
-   a.own+' Измени окончание или ритм, затем послушай вариант рядом с исходной партией.'}</p>
-  <details className="iw-harm-section" open><summary>Гармония и опорные звуки</summary>
-   <p>{a.center?`Частая басовая опора — ${a.center}. Это гипотеза для проверки на слух.`:'Басовая опора не установлена.'}</p>
-   <div className="iw-harmony">{a.harmony.slice(0,more?undefined:8).map((h,i)=><div key={i}
-    style={{flexGrow:h.end-h.start}}><b>{h.chord??h.notes.join(' · ')}</b><small>{musicalCount(a,h.start,tpq)}{h.bass?' · бас '+h.bass:''}</small></div>)}</div>
-   {a.bass_motion.length>0&&<p>Движение баса: {a.bass_motion.flatMap(e=>e.notes).filter((n,i,arr)=>i===0||n!==arr[i-1]).slice(0,16).join(' → ')}. Названия созвучий — аналитические предположения по одновременно звучащим нотам.</p>}
-   {a.harmony.length>8&&<button className="iw-link" onClick={()=>setMore(!more)}>{more?'Свернуть':'Все смены звучания'}</button>}
-   {sh&&<div className="iw-shape"><label>Форма из партии <select value={shape} onChange={e=>setShape(+e.target.value)}>
-    {a.shapes.map((_,i)=><option key={i} value={i}>{i+1}</option>)}</select></label>
-    <div>{strings.map((s,i)=><span key={i}>{s}<b>{sh.strings.find(n=>n.string===i+1)?.fret??'·'}</b></span>)}</div>
-    <small>Лады звучащих струн; точка означает отсутствие ноты в этой форме. Для украшения сравни соседние звуки выбранного звукоряда, сохраняя общие ноты формы.</small></div>}
-  </details>
-  <details className="iw-tech-section"><summary>Исполнение и характер</summary>
-   <p>{b.kind==='chords'?'Сравни общий удар и раздельное извлечение струн формы.':
-    b.kind==='riff'?'Сравни одиночные атаки и созвучия, сохраняя ритмическую опору.':
-    'Пропой движение фразы, затем сравни короткие атаки и протяжённые звуки.'}</p>
-   <p>{a.techniques.length?'Пометки GP3: '+a.techniques.join(', ')+'. Проверяй их на слух.':'Специальные приёмы в событиях GP3 не отмечены.'}</p>
-  </details>
-  <details className="iw-board-section" open><summary>Звукоряд и гриф</summary><BoardView a={a}/></details>
-  <details className="iw-rhythm-section" open><summary>Ритм и длительности</summary><Rhythm a={a} tpq={tpq}/></details>
-  <details className="iw-theory-section"><summary>Немного теории</summary><p>{a.theory}</p><p>Сыграй опорный звук выбранного звукоряда, затем соседнюю ступень и вернись к опоре. Сравни звучание с басом на разных сменах гармонии.</p></details>
+function SelectedTools({a,components,tpq,tempo}:{a:Tools;components:Component[];tpq:number;tempo:number}) {
+ return <div className="iw-hints">
+  {components.includes('positions')&&!!a.boards.length&&<details><summary>Отправная точка и гриф</summary><BoardView a={a}/></details>}
+  {components.includes('chords')&&!!a.shapes.length&&<details><summary>Формы созвучий</summary><ChordDiagram a={a}/></details>}
+  {components.includes('rhythm')&&!!a.bars.length&&<details><summary>Ритм и бой</summary><RhythmCoach a={a} tpq={tpq} tempo={tempo}/></details>}
+  {components.includes('technique')&&!!a.techniques.length&&<details><summary>Приёмы исполнения</summary>
+   <p>Пометки GP3: {a.techniques.join(', ')}.</p></details>}
+  {components.includes('theory')&&<details><summary>Немного теории</summary><p>{a.theory}</p></details>}
+ </div>;
+}
+
+function MaterialCard({data,visit,onPractice,open,goVisit}:{data:Data;visit:Visit;onPractice:(id:string)=>void;open:(id:string)=>void;goVisit:(lane:number,index:number)=>void}) {
+ const m=data.materials[visit.material_id], family=data.families[m.family_id];
+ const base=data.materials[family.base_id], instruction=m.instruction;
+ const [source,setSource]=useState<'base'|'variation'>('base');
+ const [path,setPath]=useState<'ear'|'create'>('ear');
+ const variation=instruction.type==='variation';
+ const audio=variation&&source==='base'?(base.tab??base.audio):
+  (visit.audio_context_id?data.audio_contexts[visit.audio_context_id]:null)??(m.covered?m.tab:m.audio);
+ const tab=instruction.type==='practice'?m.tab:variation&&source==='base'?base.tab:null;
+ return <section className="iw-task" data-kind={m.kind}>
+  <span className="micro">{instruction.type==='rest'?'ПАУЗА':instruction.type==='practice'?'МАТЕРИАЛ PRACTICE':
+   variation?'ВАРИАЦИЯ':'НОВЫЙ МАТЕРИАЛ'}</span>
+  <h2>{m.name}</h2><p>{measures(visit.measures)}</p>
+  {visit.repeat&&<p>Здесь снова звучит {m.name}, впервые в такте {m.first_measure}.</p>}
+  {instruction.type==='rest'?<p>Здесь гитара молчит. Сохрани счёт до следующего входа.</p>:<>
+   {instruction.type==='practice'&&<div className="iw-preview-heading"><h3>Шпаргалка Practice</h3>
+    <button className="iw-link" onClick={()=>onPractice(instruction.practice_id)}>Повторить в Practice →</button></div>}
+   {variation&&<div className="iw-coach"><h3>Что изменилось</h3><p>Основа — {base.name}.</p>
+    <p>{m.teaching?.explanation??m.changes.map(c=>c.text).join(' ')}</p>
+    <button className="iw-link" onClick={()=>base.practice_id?onPractice(base.practice_id):open(base.id)}>
+     {base.practice_id?'Открыть основу в Practice →':'Разобрать основу в Improvisation →'}</button>
+   </div>}
+   {variation&&<div className="iw-segments">
+    <button aria-pressed={source==='base'} onClick={()=>setSource('base')}>Основа</button>
+    <button aria-pressed={source==='variation'} onClick={()=>setSource('variation')}>Вариация</button></div>}
+   {audio&&<Player key={audio.id+':'+source} preview={audio} tab={tab}/>}
+   {variation&&instruction.type==='variation'&&<>
+    {instruction.components.includes('position')&&<p>Сравни расположение знакомых звуков на грифе.</p>}
+    <SelectedTools a={instruction.tools} components={instruction.components.filter(c=>c!=='position')}
+     tpq={data.ticks_per_quarter} tempo={data.tempo}/>
+    {instruction.components.includes('position')&&!!instruction.tools.boards.length&&
+     <details><summary>Новое расположение</summary><BoardView a={instruction.tools}/></details>}
+    {instruction.components.includes('rhythm')&&!!instruction.tools.base_rhythm.length&&<details>
+     <summary>Ритм основы для сравнения</summary><RhythmCoach a={{...instruction.tools,rhythm:instruction.tools.base_rhythm}}
+      tpq={data.ticks_per_quarter} tempo={data.tempo}/></details>}
+    {m.teaching?.action&&<p>{m.teaching.action}</p>}
+   </>}
+   {instruction.type==='new'&&<>
+    <div className="iw-coach"><p>{family.teaching?.explanation??family.tools?.guidance}</p>
+     {family.teaching&&<p>{family.teaching.action}</p>}</div>
+    {family.tools&&<SelectedTools a={family.tools} components={instruction.components} tpq={data.ticks_per_quarter} tempo={data.tempo}/>}
+    {(instruction.components.includes('listening')||instruction.components.includes('creation'))&&<>
+     <div className="iw-segments">
+      {instruction.components.includes('listening')&&<button aria-pressed={path==='ear'} onClick={()=>setPath('ear')}>Подобрать на слух</button>}
+      {instruction.components.includes('creation')&&<button aria-pressed={path==='create'} onClick={()=>setPath('create')}>Своя партия</button>}</div>
+     <div className="iw-path"><p>{(path==='ear'&&instruction.components.includes('listening'))?
+      'Отбей пульс, пропой начало и найди первую ноту сравнением звуков на грифе.':
+      'Выбери опорный звук, попробуй свой короткий ответ и сравни его с басом.'}</p></div>
+    </>}
+   </>}
+  </>}
+  <div className="iw-hints"><h3>Места появления</h3>
+   {data.lanes.flatMap((l,li)=>l.items.map((v,i)=>v.material_id===m.id?
+    <button key={l.track_id+':'+i} className="iw-visit-label" onClick={()=>goVisit(li,i)}>{measures(v.measures)}</button>:null))}
+  </div>
+  {visit.context_note&&<p>{visit.context_note}</p>}
+ </section>;
+}
+
+function familyCodes(data:Data) {
+ const codes:Record<string,{code:string;hue:number}>={};
+ let i=0;
+ for(const f of Object.values(data.families)){
+  if(f.kind==='rest')continue;
+  const code=String.fromCharCode(65+i%26)+(i>=26?String(Math.floor(i/26)):'');
+  codes[f.id]={code,hue:[153,212,278,27,187,344,75,237][i%8]};i++;
+ }
+ return codes;
+}
+function Arrangement({data,current,select}:{data:Data;current:{lane:number;index:number};select:(l:number,i:number)=>void}) {
+ const codes=useMemo(()=>familyCodes(data),[data]);
+ function meaning(v:Visit){
+  const m=data.materials[v.material_id];
+  return m.kind==='rest'?'Гитара молчит':v.repeat?'Повтор':m.base_id?'Вариация':m.covered?'Знакомое · Practice':'Новый материал';
+ }
+ function kindName(kind:Kind){
+  return ({riff:'Рифф',chords:'Аккорды',melody:'Мелодия',transition:'Переход',phrase:'Фраза',rest:'Пауза'})[kind];
+ }
+ return <section className="iw-map iw-card-map"><span className="micro">ПОРЯДОК ИСПОЛНЕНИЯ</span>
+  <h2>Карта композиции</h2><p>Выбери карточку, чтобы изучить участок.</p>
+  {data.lanes.map((lane,li)=>{
+   const groups:{visit:Visit;index:number;count:number}[]=[];
+   lane.items.forEach((v,i)=>{
+    const last=groups[groups.length-1];
+    if(last&&last.visit.material_id===v.material_id&&lane.items[i-1].end_tick===v.start_tick)last.count++;
+    else groups.push({visit:v,index:i,count:1});
+   });
+   return <div className="iw-lane" key={lane.track_id}><h3>{lane.name}</h3>
+   <div>{groups.map(({visit:v,index:i,count})=>{
+    const m=data.materials[v.material_id], c=codes[v.family_id];
+    const variation=data.families[v.family_id].members.indexOf(m.id);
+    return <button key={i} className={'iw-family-block'+(m.kind==='rest'?' is-rest':'')}
+     style={{'--family-hue':c?.hue??150} as React.CSSProperties}
+     aria-pressed={current.lane===li&&current.index>=i&&current.index<i+count} onClick={()=>select(li,i)}>
+     <b>{c&&<span className="iw-card-code">{c.code}{variation>0?variation:''}</span>}{kindName(m.kind)}</b>
+     <small>Такт {v.measures[0]}{count>1?' · ×'+count:''}</small><span className="iw-card-meaning">{meaning(v)}</span>
+    </button>;
+   })}</div></div>;})}
  </section>;
 }
 
 export function ImprovisationWorkspace({onPractice}:{onPractice:(id:string)=>void}) {
  const [data,setData]=useState<Data|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0);
- const [selected,setSelected]=useState<string|null>(null);
+ const [selected,setSelected]=useState<{lane:number;index:number}|null>(()=>{
+  try{return JSON.parse(sessionStorage.getItem('guitar-lab:improv-selection')??'null');}catch{return null;}
+ });
+ const detail=useRef<HTMLDivElement>(null);
+ function select(lane:number,index:number){
+  setSelected({lane,index});
+  try{sessionStorage.setItem('guitar-lab:improv-selection',JSON.stringify({lane,index}));}catch{/* optional */}
+  requestAnimationFrame(()=>detail.current?.scrollIntoView({
+   behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}));
+ }
+ function open(id:string){
+  if(!data)return;
+  for(let l=0;l<data.lanes.length;l++){
+   const i=data.lanes[l].items.findIndex(v=>v.material_id===id);
+   if(i>=0){select(l,i);return;}
+  }
+ }
  useEffect(()=>{
   const c=new AbortController();
   fetch('/api/learning/improvisation',{signal:c.signal}).then(r=>{if(!r.ok)throw Error();return r.json() as Promise<Data>;})
-   .then(d=>{if(d.schema_version!=='improvisation-2')throw Error();setData(d);setError(false);})
+   .then(d=>{if(d.schema_version!=='improvisation-families-1')throw Error();setData(d);setError(false);})
    .catch(()=>{if(!c.signal.aborted)setError(true);});
   return ()=>c.abort();
  },[retry]);
  if(error)return <section className="work-surface" role="status"><p>Анализ Improvisation недоступен.</p>
   <button onClick={()=>{setError(false);setRetry(n=>n+1);}}>Повторить</button></section>;
  if(!data)return <p role="status">Загружаем музыкальную карту…</p>;
- const first=data.lanes.flatMap(l=>l.items).find(i=>data.blocks[i.block_id]?.needs_study);
- const b=data.blocks[selected??first?.block_id??''];
+ const current=selected&&data.lanes[selected.lane]?.items[selected.index]?selected:{lane:0,index:0};
+ const visit=data.lanes[current.lane]?.items[current.index];
  return <div className="improv-workspace">
-  <section className="iw-map"><span className="micro">КАРТА ПАРТИТУРЫ</span><h2>Что ещё изучить</h2>
-   <p>Блоки объединены по музыкальной роли. Выбери участок гитары, чтобы исследовать его или вернуться к знакомому материалу.</p>
-   <div className="iw-legend">{Object.entries(coverageLabels).map(([k,v])=><span key={k} className={k}>{v}</span>)}</div>
-   {data.lanes.map(l=><div className="iw-lane" key={l.track_id}><h3>{l.name}</h3>
-    <div>{l.items.map((item,i)=>{const block=data.blocks[item.block_id];return <button key={i}
-     className={'iw-map-block '+item.coverage} data-kind={block.kind} data-study={block.needs_study}
-     aria-pressed={b?.id===block.id} onClick={()=>setSelected(block.id)}>
-     <b>{kindLabels[block.kind]}</b><small>{measures(item.measures)}{item.repetitions>1?' · ×'+item.repetitions:''}</small>
-     <span className="iw-map-category">{coverageLabels[item.coverage]}</span>
-    </button>;})}</div></div>)}
-   <small>{data.coverage_note} Порядок соответствует развёрнутым повторам GP3. Время MP3 с тактами не синхронизировано.</small>
-  </section>
-  {b?.needs_study&&b.analysis?<Study key={b.id} block={b} tpq={data.ticks_per_quarter} onPractice={onPractice}/>:
-   b&&<section className="iw-task"><h2>{measures(b.measures)} · {kindLabels[b.kind]}</h2>
-    <p>{coverageLabels[b.coverage]}. {b.kind==='rest'?'Здесь партия молчит.':'Отдельное упражнение не требуется.'}</p>
-    {b.fragment_id&&<button className="iw-link" onClick={()=>onPractice(b.fragment_id!)}>Открыть Practice →</button>}</section>}
+  <Arrangement data={data} current={current} select={select}/>
+  <div ref={detail} className="iw-detail-anchor">{visit&&<MaterialCard key={current.lane+':'+current.index}
+   data={data} visit={visit} onPractice={onPractice} open={open} goVisit={select}/>}</div>
+
  </div>;
 }

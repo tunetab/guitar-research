@@ -14,13 +14,13 @@ function click(context:AudioContext,at:number,accent:boolean) {
  osc.start(at);osc.stop(at+.04);
 }
 interface Anchor {clock:number; tick:number; rate:number}
-export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second?:ScoreFragment,practiceMix=false) {
+export function useGuitarTransport(fragment:ScoreFragment,mode:GuitarMode,second?:ScoreFragment,practiceMix=false,skipCountIn=false) {
  const timeline=useMemo(()=>buildGuitarTimeline(fragment,mode,second),[fragment,mode,second]);
  const sounds=useMemo(()=>guitarAudioEvents(fragment,mode,timeline,second),[fragment,mode,timeline,second]);
  const [tick,setTick]=useState(0),[playing,setPlaying]=useState(false);
  const [tempo,setTempoState]=useState(fragment.bpm);
  const [loop,setLoop]=useState(mode==='improv'),[metronome,setMetronome]=useState(false);
- const [countIn,setCountIn]=useState(true),[error,setError]=useState(''),[countRemaining,setCountRemaining]=useState(0);
+ const [countIn,setCountIn]=useState(!skipCountIn),[error,setError]=useState(''),[countRemaining,setCountRemaining]=useState(0);
  const [guitarOn,setGuitarState]=useState(true),[backingOn,setBackingState]=useState(false);
  const mix=useRef({guitar:true,backing:false});
  const hasBacking=hasGuitarBacking(fragment);

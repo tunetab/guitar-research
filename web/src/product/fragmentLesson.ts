@@ -91,6 +91,7 @@ export interface RawCatalogFragment {
   events: { measure: number; voice: number; beat_index: number; start_tick: number; duration_ticks: number; string: number; fret: number; midi: number; type?: string; techniques: string[] }[];
   accompaniment?: {source_track_id: string; percussion: boolean; events: RawCatalogFragment['events']}[];
   audio_bounds?: {start_seconds: number; end_seconds: number} | null;
+  measure_bounds?: {measure:number;start:number;end:number}[];
 }
 /** Convert private GP3-derived catalog facts into the shared interactive lesson. */
 export function buildFragmentLesson(raw: RawCatalogFragment): ScoreFragment {

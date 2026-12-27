@@ -74,3 +74,36 @@ def test_does_not_mutate_context(lesson):
     before = json.dumps(context, sort_keys=True)
     build_improvisation(context, catalog)
     assert json.dumps(context, sort_keys=True) == before
+
+
+def test_prepared_lesson_rejects_changed_inputs(tmp_path):
+    import hashlib
+
+    from guitar_lab.analysis.improvisation import prepared_improvisation
+
+    files = {
+        "improvisation-context.json": "{}",
+        "fragment-catalog.json": "{}",
+        "sync-assessment.json": "{}",
+        "improvisation-lesson.json": '{"schema_version":"improvisation-2","blocks":{}}',
+    }
+    for name, content in files.items():
+        (tmp_path / name).write_text(content)
+    hashes = {name: hashlib.sha256(content.encode()).hexdigest() for name, content in files.items()}
+    (tmp_path / "improvisation-lesson-manifest.json").write_text(json.dumps(hashes))
+    assert prepared_improvisation(tmp_path)["schema_version"] == "improvisation-2"
+    (tmp_path / "fragment-catalog.json").write_text('{"changed":true}')
+    assert prepared_improvisation(tmp_path) is None
+
+
+def test_prepared_pedagogy_is_served(monkeypatch):
+    manifest = ROOT / "analysis/improvisation-lesson-manifest.json"
+    if not manifest.is_file():
+        pytest.skip("Reviewed local lesson is unavailable")
+    monkeypatch.setenv("GUITAR_LAB_RESEARCH_DIR", str(ROOT))
+    lesson = improvisation_lesson()
+    block = next(
+        b for b in lesson["blocks"].values() if b["track_id"] == "3" and b["measures"] == [2]
+    )
+    assert "7-й лад" in block["analysis"]["guidance"]
+    assert "ре-мажорное" in block["analysis"]["theory"]

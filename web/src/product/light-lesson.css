@@ -67,3 +67,77 @@
 .light-lesson .ps-source-info summary {color:#a54723}
 .light-lesson .practice-studio button:focus-visible,
 .light-lesson button:focus-visible,.light-lesson input:focus-visible {outline-color:#a54723}
+
+/* Shared white surfaces for Explore, Ear and Practice. Musical diagrams retain
+   their own dark canvases for contrast. */
+.light-lesson {
+ --ink:#23352e;--dim:#465b50;--faint:#52675b;--line2:#dce4df;
+ --coral:#a54723;--mint:#216b4c;
+ background:#fff;border-color:#dbe3de;box-shadow:0 2px 8px #26382c0a
+}
+.light-lesson .composition-label,.light-lesson .recording-controls {
+ background:#fff;color:var(--dim)
+}
+.light-lesson .composition-track:not(.composition-sections) {
+ background:#edf2ee;border-radius:5px
+}
+.light-lesson .composition-gridline {border-color:#d3ded6}
+.light-lesson .recording-rail {background:#d7e1da}
+.light-lesson .recording-rail i,.light-lesson .recording-progress::-webkit-slider-thumb {
+ background:#a54723
+}
+.light-lesson .recording-progress::-moz-range-thumb {background:#a54723}
+.light-lesson .recording-play {background:#a54723;color:#fff}
+.light-lesson .map-detail,.light-lesson .explore-detail,
+.light-lesson .explore-program .curriculum-card {border-color:var(--line2)}
+.light-lesson .map-caption,.light-lesson .map-section-labels button {
+ background:#f3f6f4;border-color:#cdd9d0;color:var(--ink)
+}
+.light-lesson .ear-lesson-player {
+ background:#fff;border-color:var(--line2);box-shadow:0 3px 12px #24362d12
+}
+.light-lesson .ear-directions button,.light-lesson .ear-lesson-fragments button,
+.light-lesson .ear-parts button,.light-lesson .ear-label-switch button,
+.light-lesson .ear-actions button,.light-lesson .practice-studio button,
+.light-lesson .practice-studio select {
+ background:#f3f6f4;border:1px solid #cdd9d0;color:var(--ink)
+}
+.light-lesson .ear-directions button[aria-current=page],
+.light-lesson .ear-lesson-fragments button[aria-current=step],
+.light-lesson .ear-parts button[aria-pressed=true],
+.light-lesson .ear-label-switch button[aria-pressed=true],
+.light-lesson .practice-studio button[aria-pressed=true] {
+ background:#dceee2;border-color:#47805c;color:#194a31
+}
+.light-lesson .practice-studio .ps-play {
+ background:#a54723;border-color:#a54723;color:#fff
+}
+.light-lesson .practice-studio input[type=range] {background:#d5dfd8}
+.light-lesson .practice-studio input[type=checkbox] {background:#f3f6f4;border-color:#809689}
+.light-lesson .practice-studio input[type=checkbox]:checked {background:#a9dcc5}
+.light-lesson .ear-hand-slot button,.light-lesson .ear-rhythm-grid>button {
+ background:#f3f6f4;border-color:#cdd9d0;color:#315540
+}
+.light-lesson .ear-hand-slot button[aria-pressed=true],
+.light-lesson .ear-rhythm-grid>button[aria-pressed=true] {
+ background:#dceee2;border-color:#47805c;color:#194a31
+}
+.light-lesson .ear-hand-string {border-color:#d5dfd8;color:var(--dim)}
+.light-lesson .ear-hand-string.sounding {background:#e0efe3;color:#23543a}
+.light-lesson .ear-hand-string.open {background:#e1edf5;color:#294e67}
+.light-lesson .ear-hand-string.muted,.light-lesson .ear-hand-string.ghost {
+ background:#f6e8dc;color:#75421e
+}
+.light-lesson .ear-rhythm-track {background:#e6ede7}
+.light-lesson .ps-foot details>div,.light-lesson .ps-source-info>div {
+ background:#fff;color:var(--ink);border-color:var(--line2);box-shadow:0 5px 18px #24362d22
+}
+.light-lesson .ps-caption span,.light-lesson .practice-studio small,
+.light-lesson .ps-foot,.light-lesson .ps-mix>span {color:var(--dim)}
+.light-lesson .fragment-source-switch {background:#edf2ee}
+.light-lesson .transport-tool,.light-lesson .transport-speed {
+ background:#edf2ee;color:var(--ink);border-color:#cdd9d0
+}
+.light-lesson .transport-play {background:#a54723;color:#fff}
+.light-lesson button:focus-visible,.light-lesson select:focus-visible,
+.light-lesson input:focus-visible {outline:2px solid #a54723;outline-offset:2px}

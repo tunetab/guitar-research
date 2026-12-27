@@ -6,7 +6,7 @@ import {buildFragmentLesson, type RawCatalogFragment} from './fragmentLesson';
 import type {ScoreFragment} from './fragmentTypes';
 import {requestFullTrack} from './playback';
 
-type Section = 'ear'|'practice'|'ai-jam';
+type Section = 'ear'|'practice';
 export const fragmentIds = ['riff','rhythm','solo-a','solo-b'];
 export function FullTrackPlayer(){
   return <section className="work-surface track-listen">
@@ -66,7 +66,6 @@ export function FragmentWorkspace({section,selected,select}:{section:Section;sel
       .catch(()=>{if(!controller.signal.aborted)setError(true);});
     return ()=>controller.abort();
   },[retry]);
-  if(section==='ai-jam')return <section className="work-surface"><span className="micro">AI JAM</span><h3>В разработке</h3><p>Музыкальный диалог пока отложен. Продолжи работу с фразой в Improvisation.</p></section>;
   if(error)return <section className="work-surface" role="status"><p>Каталог фрагментов недоступен. Проверь локальный backend и подготовленный workspace.</p><button onClick={()=>{setError(false);setRetry(n=>n+1);}}>Повторить</button></section>;
   if(!fragments)return <p role="status">Загружаем музыкальные фрагменты…</p>;
   const fragment=fragments.find(f=>f.id===selected)??fragments[0];
