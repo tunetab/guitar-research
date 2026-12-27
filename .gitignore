@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+.env
+.DS_Store
+workspace/*
+!workspace/README.md
+!workspace/.gitkeep
+*.mp3
+*.gp3
+*.gp4
+*.gp5
+*.tsbuildinfo

@@ -1,0 +1,25 @@
+{
+  "source_sha256": {
+    "score": "dc31a60ee57c6638e8bb544231d6195d04c67037566b4a7bb7307d54731adf99",
+    "audio": "7e947f854b915b8ebe893e5d2958622263622b1742042962e4b497c32fa5d7c4"
+  },
+  "interpretations": [
+    {
+      "claim": "A-centered material with both major and minor third colors; a single exclusive scale is not established.",
+      "evidence": ["/analysis/score/pitch_class_counts", "/analysis/audio/chroma"],
+      "confidence": "medium"
+    }
+  ],
+  "fragments": [
+    {
+      "id": "guitar-i-m1",
+      "track_id": "2",
+      "measure_start": 1,
+      "measure_end": 1,
+      "source_id": "score",
+      "audio_start_seconds": null,
+      "audio_end_seconds": null,
+      "sync_status": "unmapped"
+    }
+  ]
+}
