@@ -1,6 +1,6 @@
 import {Link} from 'react-router-dom';
 
-export function BackingTrackWorkspace(){
+export function BackingTrackWorkspace({onNavigate}:{onNavigate?:(stage:"practice"|"improvisation")=>void}){
  return <section className="work-surface backing-track-workspace">
   <span className="micro">BACKING TRACK · В РАЗРАБОТКЕ</span>
   <h2>Сопровождение без твоей партии</h2>
@@ -16,6 +16,6 @@ export function BackingTrackWorkspace(){
   </ol>
   <p>После подготовки понадобятся проверка синхронизации, выбор отключаемой партии и плеер с повтором участка.</p>
   <p><b>Режим Backing Track находится в разработке.</b> Мы готовим способ получить сопровождение без выбранной гитары. Пока можно продолжить работу с партиями.</p>
-  <div className="help-actions"><Link to="/learn/practice">← Practice</Link><Link to="/learn/improvisation">Improvisation →</Link></div>
+  <div className="help-actions">{onNavigate?<><button onClick={()=>onNavigate("practice")}>← Practice</button><button onClick={()=>onNavigate("improvisation")}>Improvisation →</button></>:<><Link to="/learn/practice">← Practice</Link><Link to="/learn/improvisation">Improvisation →</Link></>}</div>
  </section>;
 }

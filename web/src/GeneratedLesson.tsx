@@ -7,27 +7,29 @@ import {FragmentAudioPlayer} from './product/FragmentAudioPlayer';
 import {CompositionMap,type MapSelection,type MapSection,type Part,type Pattern} from './product/CompositionMap';
 import {PracticeStudio} from './product/PracticeStudio';
 import {EarWorkspace,type Loaded} from './product/EarWorkspace';
-import {SelectedTools,type Component,type Tools} from './product/ImprovisationWorkspace';
+import {ImprovisationWorkspace,type ImprovisationData,type Tools} from './product/ImprovisationWorkspace';
+import {BackingTrackWorkspace} from './product/BackingTrackWorkspace';
 
 type Stage='explore'|'ear'|'practice'|'improvisation';
+type Screen=Stage|'backing-track';
 type Activity={fragment_id:string;explanation:string;action:string;hints:string[]};
 type Fragment={id:string;title:string;track_id:string;start_measure:number;role:string};
 type Lesson={metadata:{title:string;artist:string};selection:{summary:string;fragments:Fragment[]};
  workshop:Fragment[];coverage:{track_id:string;measure:number;kind:string;fragment_id:string|null}[];
  stages:Record<Stage,{introduction:string;activities:Activity[]}>};
 type ScoreMap={duration:number;axis:{measure:number;tick:number}[];parts:Part[];patterns:(Pattern&{fragment_id:string})[];sections:MapSection[]};
-type Data={map:ScoreMap;ear_ui?:{fragments:Loaded['lessons']};lesson:Lesson;previews:Record<string,RawCatalogFragment>;musical_analysis:Record<string,Tools>};
-const stages:Stage[]=['explore','ear','practice','improvisation'];
-const labels:Record<Stage,string>={explore:'Explore',ear:'Ear',practice:'Practice',improvisation:'Improvisation'};
+type Data={improv_ui:ImprovisationData;map:ScoreMap;ear_ui?:{fragments:Loaded['lessons']};lesson:Lesson;previews:Record<string,RawCatalogFragment>;musical_analysis:Record<string,Tools>};
+const stages:Screen[]=['explore','ear','practice','improvisation','backing-track'];
+const labels:Record<Screen,string>={'backing-track':'Backing Track',explore:'Explore',ear:'Ear',practice:'Practice',improvisation:'Improvisation'};
 
 export function GeneratedLesson(){
  const params=useParams();
  const id=params.lessonId??params.id;
  const navigate=useNavigate();
- const requested=params.stage as Stage|undefined;
+ const requested=params.stage as Screen|undefined;
  const [data,setData]=useState<Data|null>(null),[error,setError]=useState(false);
  const [mapSelection,setMapSelection]=useState<MapSelection|null>({kind:'section',id:'score'});
- const [stage,setStage]=useState<Stage>(requested&&stages.includes(requested)?requested:'explore'),[fragment,setFragment]=useState('');
+ const [stage,setStage]=useState<Screen>(requested&&stages.includes(requested)?requested:'explore'),[fragment,setFragment]=useState('');
  useEffect(()=>{
   const c=new AbortController();
   setData(null);setError(false);
@@ -57,23 +59,29 @@ export function GeneratedLesson(){
  },[data,scores]);
  if(error)return <main className="studio-width"><p role="alert">Урок недоступен.</p><Link to="/generated">К урокам</Link></main>;
  if(!data)return <p role="status">Загружаем урок…</p>;
- const lesson=data.lesson, raw=data.previews[fragment], activity=lesson.stages[stage].activities.find(a=>a.fragment_id===fragment);
+ const lesson=data.lesson, raw=data.previews[fragment], activity=stage==='backing-track'?undefined:lesson.stages[stage].activities.find(a=>a.fragment_id===fragment);
  const material=stage==='improvisation'?[...lesson.selection.fragments,...lesson.workshop]:lesson.selection.fragments;
- function changeStage(next:Stage){setStage(next);if(params.lessonId)navigate('/lessons/'+encodeURIComponent(id??'')+'/'+next);if(next!=='improvisation'&&!lesson.selection.fragments.some(f=>f.id===fragment))setFragment(lesson.selection.fragments[0]?.id??'');}
+ function changeStage(next:Screen){setStage(next);if(params.lessonId)navigate('/lessons/'+encodeURIComponent(id??'')+'/'+next);if(next!=='improvisation'&&next!=='backing-track'&&!lesson.selection.fragments.some(f=>f.id===fragment))setFragment(lesson.selection.fragments[0]?.id??'');}
  return <div className="studio"><Header/><main className="studio-width learning-layout">
   <StageRail id={stage} progress={{done:[],current:stage,fragment}} available={stages}
-   go={next=>{if(stages.includes(next as Stage))changeStage(next as Stage);}}/>
+   go={next=>{if(stages.includes(next as Screen))changeStage(next as Screen);}}/>
   <article className="stage-content">
    <div className="stage-breadcrumb"><Link to="/">К композициям</Link><span> / </span>{lesson.metadata.title}</div>
    <div className="stage-intro"><span className="micro">{String(stages.indexOf(stage)+1).padStart(2,'0')} / {labels[stage]}</span>
     <h1>{labels[stage]}</h1><p className="stage-goal">{lesson.metadata.title} · {lesson.metadata.artist}</p></div>
    <div className={stage==='explore'||stage==='ear'||stage==='practice'?'light-lesson':''}>
-    <p>{lesson.stages[stage].introduction}</p>
+    {stage!=='backing-track'&&<p>{lesson.stages[stage].introduction}</p>}
+   {stage==='explore'&&<section className="track-listen">
+    <h2>Оригинальная запись</h2>
+    <audio controls preload="metadata" src={'/api/generated/'+encodeURIComponent(id??'')+'/audio'}/>
+   </section>}
   {stage==='ear'&&earData&&<EarWorkspace selected={fragment} select={setFragment} provided={earData}
    onCompletion={()=>{}} onPractice={fid=>{setFragment(fid);changeStage('practice');}}/>}
   {stage==='practice'&&scores[fragment]&&<PracticeStudio fragment={scores[fragment]}
    fragments={lesson.selection.fragments.map(f=>scores[f.id])} select={setFragment}/>}
-  {(stage==='explore'||stage==='improvisation')&&<>
+  {stage==='improvisation'&&<ImprovisationWorkspace key={id} lessonId={id} provided={data.improv_ui} onPractice={fid=>{setFragment(fid);changeStage('practice');}}/>}
+  {stage==='backing-track'&&<BackingTrackWorkspace onNavigate={changeStage}/>}
+  {stage==='explore'&&<>
    <h2>Карта композиции</h2>
    <CompositionMap {...data.map} selection={mapSelection} select={value=>{
     setMapSelection(value);
@@ -82,26 +90,23 @@ export function GeneratedLesson(){
      const pattern=data.map.patterns.find(p=>p.id===value.id);
      if(pattern)setFragment(pattern.fragment_id);
     }
-   }} recordingAvailable={false}
+   }} recordingAvailable={false} showRecording={false}
     fragments={lesson.selection.fragments.map(f=>({id:f.id,title:f.title,map_label:f.title,
      learning_role:'EXACT_REPRODUCTION',guitar_part_ids:[f.track_id],
      occurrences:(data.map.parts.find(p=>p.id===f.track_id)?.occurrences??[])
       .filter(o=>data.map.patterns.some(p=>p.id===o.pattern_id&&p.fragment_id===f.id))}))}/>
    <div className="explore-curriculum">{lesson.selection.fragments.map(f=><article className="curriculum-card" key={f.id}>
-    <h3>{f.title}</h3><button onClick={()=>{setFragment(f.id);setMapSelection({kind:'fragment',id:f.id,occurrence:0});}}>Выбрать</button>
+    <h3>{f.title}</h3>
+    <p>{lesson.stages[stage].activities.find(a=>a.fragment_id===f.id)?.explanation}</p>
+    <p>{lesson.stages[stage].activities.find(a=>a.fragment_id===f.id)?.action}</p><button onClick={()=>{setFragment(f.id);setMapSelection({kind:'fragment',id:f.id,occurrence:0});}}>Выбрать</button>
     <button onClick={()=>{setFragment(f.id);changeStage('practice');}}>К практике →</button>
    </article>)}</div>
    {activity&&<section className="work-surface"><h3>{material.find(f=>f.id===fragment)?.title}</h3>
     <p>{activity.explanation}</p><p>{activity.action}</p>
     {raw&&<FragmentAudioPlayer key={raw.id} fragment={scores[raw.id]} originalAvailable={false} showSpeed/>}
-    {raw&&stage==='improvisation'&&<SelectedTools a={data.musical_analysis[fragment]}
-     tpq={raw.ticks_per_quarter} tempo={raw.tempo_bpm}
-     components={(['positions','chords','rhythm','technique','theory'] as Component[])
-      .filter(c=>c!=='chords'||raw.role!=='melody')}/>}
    </section>}
   </>}
-    <p>Синтез по партитуре. Синхронизация с оригиналом не подтверждена.</p>
-    <audio controls preload="none" src={'/api/generated/'+encodeURIComponent(id??'')+'/audio'}/>
+
    </div>
    <div className="stage-nav">{stages.map(s=><button key={s} onClick={()=>changeStage(s)} disabled={stage===s}>{labels[s]} →</button>)}</div>
   </article>

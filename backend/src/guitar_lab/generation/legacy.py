@@ -87,7 +87,10 @@ def reviewed_lesson():
 
     previews = {f["id"]: fragment_preview(score, f) for f in workshop}
     previews.update({f["id"]: f for f in catalog})
+    from ..main import get_learning_improvisation
+
     return {
+        "improv_ui": get_learning_improvisation(),
         "lesson": lesson,
         "previews": previews,
         "musical_analysis": analyze_fragments(score, selected + workshop),

@@ -1,5 +1,8 @@
 """Read-only access to explicitly generated local lessons."""
 
+import os
+from pathlib import Path
+
 from fastapi import APIRouter, HTTPException
 from fastapi.responses import FileResponse
 
@@ -9,13 +12,17 @@ from .presentation import score_map
 router = APIRouter(prefix="/api/generated")
 
 
+def generated_root():
+    return Path(os.environ.get("GUITAR_LAB_GENERATED_DIR", ROOT / "workspace/generated"))
+
+
 def lesson_dir(lesson_id):
-    return ROOT / "workspace/generated" / safe_id(lesson_id)
+    return generated_root() / safe_id(lesson_id)
 
 
 @router.get("")
 def list_lessons():
-    base = ROOT / "workspace/generated"
+    base = generated_root()
     from .legacy import LEGACY_IDS, reviewed_lesson
 
     lessons = [
@@ -44,17 +51,22 @@ def get_lesson(lesson_id: str):
         raise HTTPException(409, "Lesson generation incomplete")
     lesson = read_json(directory / "lesson.json")
     score = read_json(directory / "analysis.json")["context"]["score"]
+    from .improv_view import generated_improvisation
+
+    previews = read_json(directory / "previews.json")
+    analyses = read_json(directory / "musical-analysis.json")
     return {
         "lesson": lesson,
+        "improv_ui": generated_improvisation(lesson, score, previews, analyses),
         "map": score_map(
             score, lesson["coverage"], lesson["selection"]["fragments"] + lesson["workshop"]
         ),
-        "previews": read_json(directory / "previews.json"),
-        "musical_analysis": read_json(directory / "musical-analysis.json"),
+        "previews": previews,
+        "musical_analysis": analyses,
     }
 
 
-@router.get("/{lesson_id}/audio")
+@router.api_route("/{lesson_id}/audio", methods=["GET", "HEAD"])
 def get_audio(lesson_id: str):
     from ..storage import research_root
     from .legacy import LEGACY_IDS

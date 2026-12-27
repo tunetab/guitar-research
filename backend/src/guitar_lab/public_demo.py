@@ -2,6 +2,7 @@
 
 from fastapi import FastAPI
 
+from .generation.api import router as generated_router
 from .main import (
     get_explore_preview,
     get_learning_catalog,
@@ -14,6 +15,7 @@ from .main import (
 )
 
 app = FastAPI(title="Guitar Lab demo", docs_url=None, redoc_url=None, openapi_url=None)
+app.include_router(generated_router)
 app.add_api_route("/api/health", health, methods=["GET"])
 app.add_api_route("/api/learning/catalog", get_learning_catalog, methods=["GET"])
 app.add_api_route("/api/learning/improvisation", get_learning_improvisation, methods=["GET"])

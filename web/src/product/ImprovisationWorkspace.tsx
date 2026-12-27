@@ -27,7 +27,7 @@ type Material={instruction:Instruction;teaching?:Teaching;id:string;family_id:st
 type Family={teaching?:Teaching;id:string;name:string;base_id:string;members:string[];track_id:string;kind:Kind;tools:Tools|null};
 type Visit={material_id:string;family_id:string;measures:number[];start_tick:number;end_tick:number;
  repeat:boolean;appearance:number;context_note?:string;audio_context_id?:string|null};
-type Data={schema_version:string;tempo:number;ticks_per_quarter:number;alignment:string;duration_ticks:number;
+export type ImprovisationData={schema_version:string;tempo:number;ticks_per_quarter:number;alignment:string;duration_ticks:number;
  lanes:{track_id:string;name:string;items:Visit[]}[];materials:Record<string,Material>;
  families:Record<string,Family>;audio_contexts:Record<string,RawCatalogFragment>;performance_bars:{measure:number;start:number;end:number;occurrence:number}[];counts:{families:number;bases:number;variations:number;repeated_visits:number}};
 const roles:Record<string,string>={anchor:'Опорный звук',chord:'Звук созвучия',source:'Звук исходной партии',additional:'Дополнительный звук'};
@@ -142,7 +142,7 @@ export function SelectedTools({a,components,tpq,tempo}:{a:Tools;components:Compo
  </div>;
 }
 
-function MaterialCard({data,visit,onPractice,open,goVisit}:{data:Data;visit:Visit;onPractice:(id:string)=>void;open:(id:string)=>void;goVisit:(lane:number,index:number)=>void}) {
+function MaterialCard({data,visit,onPractice,open,goVisit}:{data:ImprovisationData;visit:Visit;onPractice:(id:string)=>void;open:(id:string)=>void;goVisit:(lane:number,index:number)=>void}) {
  const m=data.materials[visit.material_id], family=data.families[m.family_id];
  const base=data.materials[family.base_id], instruction=m.instruction;
  const [source,setSource]=useState<'base'|'variation'>('base');
@@ -201,7 +201,7 @@ function MaterialCard({data,visit,onPractice,open,goVisit}:{data:Data;visit:Visi
  </section>;
 }
 
-function familyCodes(data:Data) {
+function familyCodes(data:ImprovisationData) {
  const codes:Record<string,{code:string;hue:number}>={};
  let i=0;
  for(const f of Object.values(data.families)){
@@ -211,7 +211,7 @@ function familyCodes(data:Data) {
  }
  return codes;
 }
-function Arrangement({data,current,select}:{data:Data;current:{lane:number;index:number};select:(l:number,i:number)=>void}) {
+function Arrangement({data,current,select}:{data:ImprovisationData;current:{lane:number;index:number};select:(l:number,i:number)=>void}) {
  const codes=useMemo(()=>familyCodes(data),[data]);
  function meaning(v:Visit){
   const m=data.materials[v.material_id];
@@ -243,41 +243,44 @@ function Arrangement({data,current,select}:{data:Data;current:{lane:number;index
  </section>;
 }
 
-export function ImprovisationWorkspace({onPractice}:{onPractice:(id:string)=>void}) {
- const [data,setData]=useState<Data|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0);
+export function ImprovisationWorkspace({onPractice,provided,lessonId="legacy"}:{onPractice:(id:string)=>void;provided?:ImprovisationData;lessonId?:string}) {
+ const [data,setData]=useState<ImprovisationData|null>(null),[error,setError]=useState(false),[retry,setRetry]=useState(0);
  const [selected,setSelected]=useState<{lane:number;index:number}|null>(()=>{
-  try{return JSON.parse(sessionStorage.getItem('guitar-lab:improv-selection')??'null');}catch{return null;}
+  try{return JSON.parse(sessionStorage.getItem('guitar-lab:improv-selection:'+lessonId)??'null');}catch{return null;}
  });
  const detail=useRef<HTMLDivElement>(null);
  function select(lane:number,index:number){
   setSelected({lane,index});
-  try{sessionStorage.setItem('guitar-lab:improv-selection',JSON.stringify({lane,index}));}catch{/* optional */}
+  try{sessionStorage.setItem('guitar-lab:improv-selection:'+lessonId,JSON.stringify({lane,index}));}catch{/* optional */}
   requestAnimationFrame(()=>detail.current?.scrollIntoView({
    behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}));
  }
  function open(id:string){
-  if(!data)return;
-  for(let l=0;l<data.lanes.length;l++){
-   const i=data.lanes[l].items.findIndex(v=>v.material_id===id);
+  const view=provided??data;
+  if(!view)return;
+  for(let l=0;l<view.lanes.length;l++){
+   const i=view.lanes[l].items.findIndex(v=>v.material_id===id);
    if(i>=0){select(l,i);return;}
   }
  }
  useEffect(()=>{
+  if(provided)return;
   const c=new AbortController();
-  fetch('/api/learning/improvisation',{signal:c.signal}).then(r=>{if(!r.ok)throw Error();return r.json() as Promise<Data>;})
+  fetch('/api/learning/improvisation',{signal:c.signal}).then(r=>{if(!r.ok)throw Error();return r.json() as Promise<ImprovisationData>;})
    .then(d=>{if(d.schema_version!=='improvisation-families-1')throw Error();setData(d);setError(false);})
    .catch(()=>{if(!c.signal.aborted)setError(true);});
   return ()=>c.abort();
- },[retry]);
- if(error)return <section className="work-surface" role="status"><p>Анализ Improvisation недоступен.</p>
+ },[retry,provided]);
+ if(!provided&&error)return <section className="work-surface" role="status"><p>Анализ Improvisation недоступен.</p>
   <button onClick={()=>{setError(false);setRetry(n=>n+1);}}>Повторить</button></section>;
- if(!data)return <p role="status">Загружаем музыкальную карту…</p>;
- const current=selected&&data.lanes[selected.lane]?.items[selected.index]?selected:{lane:0,index:0};
- const visit=data.lanes[current.lane]?.items[current.index];
+ const view=provided??data;
+ if(!view)return <p role="status">Загружаем музыкальную карту…</p>;
+ const current=selected&&view.lanes[selected.lane]?.items[selected.index]?selected:{lane:0,index:0};
+ const visit=view.lanes[current.lane]?.items[current.index];
  return <div className="improv-workspace">
-  <Arrangement data={data} current={current} select={select}/>
+  <Arrangement data={view} current={current} select={select}/>
   <div ref={detail} className="iw-detail-anchor">{visit&&<MaterialCard key={current.lane+':'+current.index}
-   data={data} visit={visit} onPractice={onPractice} open={open} goVisit={select}/>}</div>
+   data={view} visit={visit} onPractice={onPractice} open={open} goVisit={select}/>}</div>
 
  </div>;
 }

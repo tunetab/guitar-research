@@ -4,12 +4,19 @@ services:
   backend:
     build: ./backend
     environment:
+      GUITAR_LAB_GENERATED_DIR: /generated
       GUITAR_LAB_RESEARCH_DIR: /workspace
       GUITAR_LAB_IMPROVISATION_PROMPT: /workspace/prompts/improvisation-mentor.md
     volumes:
       - type: bind
         source: ${GUITAR_LAB_WORKSPACE:-./workspace/living-loving-maid}
         target: /workspace
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${GUITAR_LAB_GENERATED_WORKSPACE:-./workspace/generated}
+        target: /generated
         read_only: true
         bind:
           create_host_path: false
