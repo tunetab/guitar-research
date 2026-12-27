@@ -1,0 +1,5068 @@
+{
+  "schema_version": "generated-lesson-1",
+  "id": "gimme-shelter",
+  "metadata": {
+    "title": "Gimme Shelter",
+    "artist": "The Rolling Stones"
+  },
+  "selection": {
+    "summary": "Во вступлении одна гитара держит частые ровные удары, вторая вступает после паузы. В куплетной части попробуй услышать, как меняется плотность созвучий, а в двух соло сравни длину реплик. Карта охватывает все 130 написанных тактов Lead и обеих ритм-гитар. Разделы названы по меткам GP3. Каждый пример звучит при учебных 118 уд/мин. В финале партитуры есть альтернативные окончания и переход к 100 уд/мин. Слушай полную запись отдельно: границы тактов на MP3 не сверены.",
+    "fragments": [
+      {
+        "id": "intro-weave",
+        "track_id": "2",
+        "start_measure": 1,
+        "end_measure": 2,
+        "title": "Вступление · рисунок меняет высоту",
+        "role": "riff"
+      },
+      {
+        "id": "lead-entry",
+        "track_id": "1",
+        "start_measure": 4,
+        "end_measure": 5,
+        "title": "Вступление · дождаться своей реплики",
+        "role": "melody"
+      },
+      {
+        "id": "verse-grip",
+        "track_id": "2",
+        "start_measure": 25,
+        "end_measure": 26,
+        "title": "Куплет · одна форма, разная плотность",
+        "role": "chords"
+      },
+      {
+        "id": "double-register",
+        "track_id": "3",
+        "start_measure": 44,
+        "end_measure": 44,
+        "title": "Ритмический дубль · ответ наверху",
+        "role": "phrase"
+      },
+      {
+        "id": "solo-space",
+        "track_id": "1",
+        "start_measure": 64,
+        "end_measure": 65,
+        "title": "Первое соло · звук, лига и воздух",
+        "role": "melody"
+      },
+      {
+        "id": "late-bends",
+        "track_id": "1",
+        "start_measure": 124,
+        "end_measure": 124,
+        "title": "Второе соло · одна позиция, разные подтяжки",
+        "role": "phrase"
+      },
+      {
+        "id": "ending",
+        "track_id": "2",
+        "start_measure": 129,
+        "end_measure": 130,
+        "title": "Окончание · открытые струны и последний удар",
+        "role": "chords"
+      }
+    ]
+  },
+  "workshop": [
+    {
+      "id": "workshop-1-6",
+      "track_id": "1",
+      "start_measure": 6,
+      "end_measure": 6,
+      "title": "Lead · такт 6",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-7",
+      "track_id": "1",
+      "start_measure": 7,
+      "end_measure": 7,
+      "title": "Lead · такт 7",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-8",
+      "track_id": "1",
+      "start_measure": 8,
+      "end_measure": 8,
+      "title": "Lead · такт 8",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-9",
+      "track_id": "1",
+      "start_measure": 9,
+      "end_measure": 9,
+      "title": "Lead · такт 9",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-10",
+      "track_id": "1",
+      "start_measure": 10,
+      "end_measure": 10,
+      "title": "Lead · такт 10",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-11",
+      "track_id": "1",
+      "start_measure": 11,
+      "end_measure": 11,
+      "title": "Lead · такт 11",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-12",
+      "track_id": "1",
+      "start_measure": 12,
+      "end_measure": 12,
+      "title": "Lead · такт 12",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-13",
+      "track_id": "1",
+      "start_measure": 13,
+      "end_measure": 13,
+      "title": "Lead · такт 13",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-14",
+      "track_id": "1",
+      "start_measure": 14,
+      "end_measure": 14,
+      "title": "Lead · такт 14",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-15",
+      "track_id": "1",
+      "start_measure": 15,
+      "end_measure": 15,
+      "title": "Lead · такт 15",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-16",
+      "track_id": "1",
+      "start_measure": 16,
+      "end_measure": 16,
+      "title": "Lead · такт 16",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-17",
+      "track_id": "1",
+      "start_measure": 17,
+      "end_measure": 17,
+      "title": "Lead · такт 17",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-18",
+      "track_id": "1",
+      "start_measure": 18,
+      "end_measure": 18,
+      "title": "Lead · такт 18",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-19",
+      "track_id": "1",
+      "start_measure": 19,
+      "end_measure": 19,
+      "title": "Lead · такт 19",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-20",
+      "track_id": "1",
+      "start_measure": 20,
+      "end_measure": 20,
+      "title": "Lead · такт 20",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-21",
+      "track_id": "1",
+      "start_measure": 21,
+      "end_measure": 21,
+      "title": "Lead · такт 21",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-22",
+      "track_id": "1",
+      "start_measure": 22,
+      "end_measure": 22,
+      "title": "Lead · такт 22",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-23",
+      "track_id": "1",
+      "start_measure": 23,
+      "end_measure": 23,
+      "title": "Lead · такт 23",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-24",
+      "track_id": "1",
+      "start_measure": 24,
+      "end_measure": 24,
+      "title": "Lead · такт 24",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-25",
+      "track_id": "1",
+      "start_measure": 25,
+      "end_measure": 25,
+      "title": "Lead · такт 25",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-29",
+      "track_id": "1",
+      "start_measure": 29,
+      "end_measure": 29,
+      "title": "Lead · такт 29",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-30",
+      "track_id": "1",
+      "start_measure": 30,
+      "end_measure": 30,
+      "title": "Lead · такт 30",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-31",
+      "track_id": "1",
+      "start_measure": 31,
+      "end_measure": 31,
+      "title": "Lead · такт 31",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-33",
+      "track_id": "1",
+      "start_measure": 33,
+      "end_measure": 33,
+      "title": "Lead · такт 33",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-34",
+      "track_id": "1",
+      "start_measure": 34,
+      "end_measure": 34,
+      "title": "Lead · такт 34",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-35",
+      "track_id": "1",
+      "start_measure": 35,
+      "end_measure": 35,
+      "title": "Lead · такт 35",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-36",
+      "track_id": "1",
+      "start_measure": 36,
+      "end_measure": 36,
+      "title": "Lead · такт 36",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-37",
+      "track_id": "1",
+      "start_measure": 37,
+      "end_measure": 37,
+      "title": "Lead · такт 37",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-38",
+      "track_id": "1",
+      "start_measure": 38,
+      "end_measure": 38,
+      "title": "Lead · такт 38",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-39",
+      "track_id": "1",
+      "start_measure": 39,
+      "end_measure": 39,
+      "title": "Lead · такт 39",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-40",
+      "track_id": "1",
+      "start_measure": 40,
+      "end_measure": 40,
+      "title": "Lead · такт 40",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-42",
+      "track_id": "1",
+      "start_measure": 42,
+      "end_measure": 42,
+      "title": "Lead · такт 42",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-43",
+      "track_id": "1",
+      "start_measure": 43,
+      "end_measure": 43,
+      "title": "Lead · такт 43",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-44",
+      "track_id": "1",
+      "start_measure": 44,
+      "end_measure": 44,
+      "title": "Lead · такт 44",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-53",
+      "track_id": "1",
+      "start_measure": 53,
+      "end_measure": 53,
+      "title": "Lead · такт 53",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-62",
+      "track_id": "1",
+      "start_measure": 62,
+      "end_measure": 62,
+      "title": "Lead · такт 62",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-63",
+      "track_id": "1",
+      "start_measure": 63,
+      "end_measure": 63,
+      "title": "Lead · такт 63",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-66",
+      "track_id": "1",
+      "start_measure": 66,
+      "end_measure": 66,
+      "title": "Lead · такт 66",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-67",
+      "track_id": "1",
+      "start_measure": 67,
+      "end_measure": 67,
+      "title": "Lead · такт 67",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-68",
+      "track_id": "1",
+      "start_measure": 68,
+      "end_measure": 68,
+      "title": "Lead · такт 68",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-69",
+      "track_id": "1",
+      "start_measure": 69,
+      "end_measure": 69,
+      "title": "Lead · такт 69",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-70",
+      "track_id": "1",
+      "start_measure": 70,
+      "end_measure": 70,
+      "title": "Lead · такт 70",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-71",
+      "track_id": "1",
+      "start_measure": 71,
+      "end_measure": 71,
+      "title": "Lead · такт 71",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-72",
+      "track_id": "1",
+      "start_measure": 72,
+      "end_measure": 72,
+      "title": "Lead · такт 72",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-74",
+      "track_id": "1",
+      "start_measure": 74,
+      "end_measure": 74,
+      "title": "Lead · такт 74",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-76",
+      "track_id": "1",
+      "start_measure": 76,
+      "end_measure": 76,
+      "title": "Lead · такт 76",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-78",
+      "track_id": "1",
+      "start_measure": 78,
+      "end_measure": 78,
+      "title": "Lead · такт 78",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-79",
+      "track_id": "1",
+      "start_measure": 79,
+      "end_measure": 79,
+      "title": "Lead · такт 79",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-80",
+      "track_id": "1",
+      "start_measure": 80,
+      "end_measure": 80,
+      "title": "Lead · такт 80",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-81",
+      "track_id": "1",
+      "start_measure": 81,
+      "end_measure": 81,
+      "title": "Lead · такт 81",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-82",
+      "track_id": "1",
+      "start_measure": 82,
+      "end_measure": 82,
+      "title": "Lead · такт 82",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-83",
+      "track_id": "1",
+      "start_measure": 83,
+      "end_measure": 83,
+      "title": "Lead · такт 83",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-86",
+      "track_id": "1",
+      "start_measure": 86,
+      "end_measure": 86,
+      "title": "Lead · такт 86",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-87",
+      "track_id": "1",
+      "start_measure": 87,
+      "end_measure": 87,
+      "title": "Lead · такт 87",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-88",
+      "track_id": "1",
+      "start_measure": 88,
+      "end_measure": 88,
+      "title": "Lead · такт 88",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-89",
+      "track_id": "1",
+      "start_measure": 89,
+      "end_measure": 89,
+      "title": "Lead · такт 89",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-90",
+      "track_id": "1",
+      "start_measure": 90,
+      "end_measure": 90,
+      "title": "Lead · такт 90",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-91",
+      "track_id": "1",
+      "start_measure": 91,
+      "end_measure": 91,
+      "title": "Lead · такт 91",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-92",
+      "track_id": "1",
+      "start_measure": 92,
+      "end_measure": 92,
+      "title": "Lead · такт 92",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-93",
+      "track_id": "1",
+      "start_measure": 93,
+      "end_measure": 93,
+      "title": "Lead · такт 93",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-94",
+      "track_id": "1",
+      "start_measure": 94,
+      "end_measure": 94,
+      "title": "Lead · такт 94",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-96",
+      "track_id": "1",
+      "start_measure": 96,
+      "end_measure": 96,
+      "title": "Lead · такт 96",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-105",
+      "track_id": "1",
+      "start_measure": 105,
+      "end_measure": 105,
+      "title": "Lead · такт 105",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-109",
+      "track_id": "1",
+      "start_measure": 109,
+      "end_measure": 109,
+      "title": "Lead · такт 109",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-110",
+      "track_id": "1",
+      "start_measure": 110,
+      "end_measure": 110,
+      "title": "Lead · такт 110",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-112",
+      "track_id": "1",
+      "start_measure": 112,
+      "end_measure": 112,
+      "title": "Lead · такт 112",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-113",
+      "track_id": "1",
+      "start_measure": 113,
+      "end_measure": 113,
+      "title": "Lead · такт 113",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-114",
+      "track_id": "1",
+      "start_measure": 114,
+      "end_measure": 114,
+      "title": "Lead · такт 114",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-115",
+      "track_id": "1",
+      "start_measure": 115,
+      "end_measure": 115,
+      "title": "Lead · такт 115",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-116",
+      "track_id": "1",
+      "start_measure": 116,
+      "end_measure": 116,
+      "title": "Lead · такт 116",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-117",
+      "track_id": "1",
+      "start_measure": 117,
+      "end_measure": 117,
+      "title": "Lead · такт 117",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-118",
+      "track_id": "1",
+      "start_measure": 118,
+      "end_measure": 118,
+      "title": "Lead · такт 118",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-119",
+      "track_id": "1",
+      "start_measure": 119,
+      "end_measure": 119,
+      "title": "Lead · такт 119",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-120",
+      "track_id": "1",
+      "start_measure": 120,
+      "end_measure": 120,
+      "title": "Lead · такт 120",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-121",
+      "track_id": "1",
+      "start_measure": 121,
+      "end_measure": 121,
+      "title": "Lead · такт 121",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-122",
+      "track_id": "1",
+      "start_measure": 122,
+      "end_measure": 122,
+      "title": "Lead · такт 122",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-123",
+      "track_id": "1",
+      "start_measure": 123,
+      "end_measure": 123,
+      "title": "Lead · такт 123",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-125",
+      "track_id": "1",
+      "start_measure": 125,
+      "end_measure": 125,
+      "title": "Lead · такт 125",
+      "role": "phrase"
+    },
+    {
+      "id": "workshop-1-126",
+      "track_id": "1",
+      "start_measure": 126,
+      "end_measure": 126,
+      "title": "Lead · такт 126",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-127",
+      "track_id": "1",
+      "start_measure": 127,
+      "end_measure": 127,
+      "title": "Lead · такт 127",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-1-128",
+      "track_id": "1",
+      "start_measure": 128,
+      "end_measure": 128,
+      "title": "Lead · такт 128",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-3",
+      "track_id": "2",
+      "start_measure": 3,
+      "end_measure": 3,
+      "title": "rythm · такт 3",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-4",
+      "track_id": "2",
+      "start_measure": 4,
+      "end_measure": 4,
+      "title": "rythm · такт 4",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-5",
+      "track_id": "2",
+      "start_measure": 5,
+      "end_measure": 5,
+      "title": "rythm · такт 5",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-6",
+      "track_id": "2",
+      "start_measure": 6,
+      "end_measure": 6,
+      "title": "rythm · такт 6",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-7",
+      "track_id": "2",
+      "start_measure": 7,
+      "end_measure": 7,
+      "title": "rythm · такт 7",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-9",
+      "track_id": "2",
+      "start_measure": 9,
+      "end_measure": 9,
+      "title": "rythm · такт 9",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-10",
+      "track_id": "2",
+      "start_measure": 10,
+      "end_measure": 10,
+      "title": "rythm · такт 10",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-13",
+      "track_id": "2",
+      "start_measure": 13,
+      "end_measure": 13,
+      "title": "rythm · такт 13",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-14",
+      "track_id": "2",
+      "start_measure": 14,
+      "end_measure": 14,
+      "title": "rythm · такт 14",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-15",
+      "track_id": "2",
+      "start_measure": 15,
+      "end_measure": 15,
+      "title": "rythm · такт 15",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-16",
+      "track_id": "2",
+      "start_measure": 16,
+      "end_measure": 16,
+      "title": "rythm · такт 16",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-21",
+      "track_id": "2",
+      "start_measure": 21,
+      "end_measure": 21,
+      "title": "rythm · такт 21",
+      "role": "melody"
+    },
+    {
+      "id": "workshop-2-22",
+      "track_id": "2",
+      "start_measure": 22,
+      "end_measure": 22,
+      "title": "rythm · такт 22",
+      "role": "melody"
+    },
+    {
+      "id": "workshop-2-23",
+      "track_id": "2",
+      "start_measure": 23,
+      "end_measure": 23,
+      "title": "rythm · такт 23",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-24",
+      "track_id": "2",
+      "start_measure": 24,
+      "end_measure": 24,
+      "title": "rythm · такт 24",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-27",
+      "track_id": "2",
+      "start_measure": 27,
+      "end_measure": 27,
+      "title": "rythm · такт 27",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-28",
+      "track_id": "2",
+      "start_measure": 28,
+      "end_measure": 28,
+      "title": "rythm · такт 28",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-29",
+      "track_id": "2",
+      "start_measure": 29,
+      "end_measure": 29,
+      "title": "rythm · такт 29",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-30",
+      "track_id": "2",
+      "start_measure": 30,
+      "end_measure": 30,
+      "title": "rythm · такт 30",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-31",
+      "track_id": "2",
+      "start_measure": 31,
+      "end_measure": 31,
+      "title": "rythm · такт 31",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-32",
+      "track_id": "2",
+      "start_measure": 32,
+      "end_measure": 32,
+      "title": "rythm · такт 32",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-33",
+      "track_id": "2",
+      "start_measure": 33,
+      "end_measure": 33,
+      "title": "rythm · такт 33",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-34",
+      "track_id": "2",
+      "start_measure": 34,
+      "end_measure": 34,
+      "title": "rythm · такт 34",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-35",
+      "track_id": "2",
+      "start_measure": 35,
+      "end_measure": 35,
+      "title": "rythm · такт 35",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-37",
+      "track_id": "2",
+      "start_measure": 37,
+      "end_measure": 37,
+      "title": "rythm · такт 37",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-38",
+      "track_id": "2",
+      "start_measure": 38,
+      "end_measure": 38,
+      "title": "rythm · такт 38",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-39",
+      "track_id": "2",
+      "start_measure": 39,
+      "end_measure": 39,
+      "title": "rythm · такт 39",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-40",
+      "track_id": "2",
+      "start_measure": 40,
+      "end_measure": 40,
+      "title": "rythm · такт 40",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-42",
+      "track_id": "2",
+      "start_measure": 42,
+      "end_measure": 42,
+      "title": "rythm · такт 42",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-43",
+      "track_id": "2",
+      "start_measure": 43,
+      "end_measure": 43,
+      "title": "rythm · такт 43",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-44",
+      "track_id": "2",
+      "start_measure": 44,
+      "end_measure": 44,
+      "title": "rythm · такт 44",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-48",
+      "track_id": "2",
+      "start_measure": 48,
+      "end_measure": 48,
+      "title": "rythm · такт 48",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-50",
+      "track_id": "2",
+      "start_measure": 50,
+      "end_measure": 50,
+      "title": "rythm · такт 50",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-60",
+      "track_id": "2",
+      "start_measure": 60,
+      "end_measure": 60,
+      "title": "rythm · такт 60",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-2-63",
+      "track_id": "2",
+      "start_measure": 63,
+      "end_measure": 63,
+      "title": "rythm · такт 63",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-69",
+      "track_id": "2",
+      "start_measure": 69,
+      "end_measure": 69,
+      "title": "rythm · такт 69",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-70",
+      "track_id": "2",
+      "start_measure": 70,
+      "end_measure": 70,
+      "title": "rythm · такт 70",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-71",
+      "track_id": "2",
+      "start_measure": 71,
+      "end_measure": 71,
+      "title": "rythm · такт 71",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-73",
+      "track_id": "2",
+      "start_measure": 73,
+      "end_measure": 73,
+      "title": "rythm · такт 73",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-74",
+      "track_id": "2",
+      "start_measure": 74,
+      "end_measure": 74,
+      "title": "rythm · такт 74",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-85",
+      "track_id": "2",
+      "start_measure": 85,
+      "end_measure": 85,
+      "title": "rythm · такт 85",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-86",
+      "track_id": "2",
+      "start_measure": 86,
+      "end_measure": 86,
+      "title": "rythm · такт 86",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-87",
+      "track_id": "2",
+      "start_measure": 87,
+      "end_measure": 87,
+      "title": "rythm · такт 87",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-109",
+      "track_id": "2",
+      "start_measure": 109,
+      "end_measure": 109,
+      "title": "rythm · такт 109",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-121",
+      "track_id": "2",
+      "start_measure": 121,
+      "end_measure": 121,
+      "title": "rythm · такт 121",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-2-122",
+      "track_id": "2",
+      "start_measure": 122,
+      "end_measure": 122,
+      "title": "rythm · такт 122",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-1",
+      "track_id": "3",
+      "start_measure": 1,
+      "end_measure": 1,
+      "title": "rythm (dbl track) · такт 1",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-2",
+      "track_id": "3",
+      "start_measure": 2,
+      "end_measure": 2,
+      "title": "rythm (dbl track) · такт 2",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-3",
+      "track_id": "3",
+      "start_measure": 3,
+      "end_measure": 3,
+      "title": "rythm (dbl track) · такт 3",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-4",
+      "track_id": "3",
+      "start_measure": 4,
+      "end_measure": 4,
+      "title": "rythm (dbl track) · такт 4",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-5",
+      "track_id": "3",
+      "start_measure": 5,
+      "end_measure": 5,
+      "title": "rythm (dbl track) · такт 5",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-6",
+      "track_id": "3",
+      "start_measure": 6,
+      "end_measure": 6,
+      "title": "rythm (dbl track) · такт 6",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-7",
+      "track_id": "3",
+      "start_measure": 7,
+      "end_measure": 7,
+      "title": "rythm (dbl track) · такт 7",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-9",
+      "track_id": "3",
+      "start_measure": 9,
+      "end_measure": 9,
+      "title": "rythm (dbl track) · такт 9",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-10",
+      "track_id": "3",
+      "start_measure": 10,
+      "end_measure": 10,
+      "title": "rythm (dbl track) · такт 10",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-13",
+      "track_id": "3",
+      "start_measure": 13,
+      "end_measure": 13,
+      "title": "rythm (dbl track) · такт 13",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-14",
+      "track_id": "3",
+      "start_measure": 14,
+      "end_measure": 14,
+      "title": "rythm (dbl track) · такт 14",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-15",
+      "track_id": "3",
+      "start_measure": 15,
+      "end_measure": 15,
+      "title": "rythm (dbl track) · такт 15",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-16",
+      "track_id": "3",
+      "start_measure": 16,
+      "end_measure": 16,
+      "title": "rythm (dbl track) · такт 16",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-21",
+      "track_id": "3",
+      "start_measure": 21,
+      "end_measure": 21,
+      "title": "rythm (dbl track) · такт 21",
+      "role": "melody"
+    },
+    {
+      "id": "workshop-3-22",
+      "track_id": "3",
+      "start_measure": 22,
+      "end_measure": 22,
+      "title": "rythm (dbl track) · такт 22",
+      "role": "melody"
+    },
+    {
+      "id": "workshop-3-23",
+      "track_id": "3",
+      "start_measure": 23,
+      "end_measure": 23,
+      "title": "rythm (dbl track) · такт 23",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-24",
+      "track_id": "3",
+      "start_measure": 24,
+      "end_measure": 24,
+      "title": "rythm (dbl track) · такт 24",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-25",
+      "track_id": "3",
+      "start_measure": 25,
+      "end_measure": 25,
+      "title": "rythm (dbl track) · такт 25",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-26",
+      "track_id": "3",
+      "start_measure": 26,
+      "end_measure": 26,
+      "title": "rythm (dbl track) · такт 26",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-27",
+      "track_id": "3",
+      "start_measure": 27,
+      "end_measure": 27,
+      "title": "rythm (dbl track) · такт 27",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-28",
+      "track_id": "3",
+      "start_measure": 28,
+      "end_measure": 28,
+      "title": "rythm (dbl track) · такт 28",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-29",
+      "track_id": "3",
+      "start_measure": 29,
+      "end_measure": 29,
+      "title": "rythm (dbl track) · такт 29",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-30",
+      "track_id": "3",
+      "start_measure": 30,
+      "end_measure": 30,
+      "title": "rythm (dbl track) · такт 30",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-31",
+      "track_id": "3",
+      "start_measure": 31,
+      "end_measure": 31,
+      "title": "rythm (dbl track) · такт 31",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-32",
+      "track_id": "3",
+      "start_measure": 32,
+      "end_measure": 32,
+      "title": "rythm (dbl track) · такт 32",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-33",
+      "track_id": "3",
+      "start_measure": 33,
+      "end_measure": 33,
+      "title": "rythm (dbl track) · такт 33",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-34",
+      "track_id": "3",
+      "start_measure": 34,
+      "end_measure": 34,
+      "title": "rythm (dbl track) · такт 34",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-35",
+      "track_id": "3",
+      "start_measure": 35,
+      "end_measure": 35,
+      "title": "rythm (dbl track) · такт 35",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-37",
+      "track_id": "3",
+      "start_measure": 37,
+      "end_measure": 37,
+      "title": "rythm (dbl track) · такт 37",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-38",
+      "track_id": "3",
+      "start_measure": 38,
+      "end_measure": 38,
+      "title": "rythm (dbl track) · такт 38",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-39",
+      "track_id": "3",
+      "start_measure": 39,
+      "end_measure": 39,
+      "title": "rythm (dbl track) · такт 39",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-40",
+      "track_id": "3",
+      "start_measure": 40,
+      "end_measure": 40,
+      "title": "rythm (dbl track) · такт 40",
+      "role": "riff"
+    },
+    {
+      "id": "workshop-3-43",
+      "track_id": "3",
+      "start_measure": 43,
+      "end_measure": 43,
+      "title": "rythm (dbl track) · такт 43",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-63",
+      "track_id": "3",
+      "start_measure": 63,
+      "end_measure": 63,
+      "title": "rythm (dbl track) · такт 63",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-69",
+      "track_id": "3",
+      "start_measure": 69,
+      "end_measure": 69,
+      "title": "rythm (dbl track) · такт 69",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-70",
+      "track_id": "3",
+      "start_measure": 70,
+      "end_measure": 70,
+      "title": "rythm (dbl track) · такт 70",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-71",
+      "track_id": "3",
+      "start_measure": 71,
+      "end_measure": 71,
+      "title": "rythm (dbl track) · такт 71",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-73",
+      "track_id": "3",
+      "start_measure": 73,
+      "end_measure": 73,
+      "title": "rythm (dbl track) · такт 73",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-74",
+      "track_id": "3",
+      "start_measure": 74,
+      "end_measure": 74,
+      "title": "rythm (dbl track) · такт 74",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-85",
+      "track_id": "3",
+      "start_measure": 85,
+      "end_measure": 85,
+      "title": "rythm (dbl track) · такт 85",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-86",
+      "track_id": "3",
+      "start_measure": 86,
+      "end_measure": 86,
+      "title": "rythm (dbl track) · такт 86",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-87",
+      "track_id": "3",
+      "start_measure": 87,
+      "end_measure": 87,
+      "title": "rythm (dbl track) · такт 87",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-88",
+      "track_id": "3",
+      "start_measure": 88,
+      "end_measure": 88,
+      "title": "rythm (dbl track) · такт 88",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-109",
+      "track_id": "3",
+      "start_measure": 109,
+      "end_measure": 109,
+      "title": "rythm (dbl track) · такт 109",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-121",
+      "track_id": "3",
+      "start_measure": 121,
+      "end_measure": 121,
+      "title": "rythm (dbl track) · такт 121",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-122",
+      "track_id": "3",
+      "start_measure": 122,
+      "end_measure": 122,
+      "title": "rythm (dbl track) · такт 122",
+      "role": "chords"
+    },
+    {
+      "id": "workshop-3-130",
+      "track_id": "3",
+      "start_measure": 130,
+      "end_measure": 130,
+      "title": "rythm (dbl track) · такт 130",
+      "role": "chords"
+    }
+  ],
+  "coverage": [
+    {
+      "track_id": "1",
+      "measure": 1,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 2,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 3,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 4,
+      "kind": "selected",
+      "fragment_id": "lead-entry"
+    },
+    {
+      "track_id": "1",
+      "measure": 5,
+      "kind": "selected",
+      "fragment_id": "lead-entry"
+    },
+    {
+      "track_id": "1",
+      "measure": 6,
+      "kind": "new",
+      "fragment_id": "workshop-1-6"
+    },
+    {
+      "track_id": "1",
+      "measure": 7,
+      "kind": "new",
+      "fragment_id": "workshop-1-7"
+    },
+    {
+      "track_id": "1",
+      "measure": 8,
+      "kind": "new",
+      "fragment_id": "workshop-1-8"
+    },
+    {
+      "track_id": "1",
+      "measure": 9,
+      "kind": "new",
+      "fragment_id": "workshop-1-9"
+    },
+    {
+      "track_id": "1",
+      "measure": 10,
+      "kind": "new",
+      "fragment_id": "workshop-1-10"
+    },
+    {
+      "track_id": "1",
+      "measure": 11,
+      "kind": "new",
+      "fragment_id": "workshop-1-11"
+    },
+    {
+      "track_id": "1",
+      "measure": 12,
+      "kind": "new",
+      "fragment_id": "workshop-1-12"
+    },
+    {
+      "track_id": "1",
+      "measure": 13,
+      "kind": "new",
+      "fragment_id": "workshop-1-13"
+    },
+    {
+      "track_id": "1",
+      "measure": 14,
+      "kind": "new",
+      "fragment_id": "workshop-1-14"
+    },
+    {
+      "track_id": "1",
+      "measure": 15,
+      "kind": "new",
+      "fragment_id": "workshop-1-15"
+    },
+    {
+      "track_id": "1",
+      "measure": 16,
+      "kind": "new",
+      "fragment_id": "workshop-1-16"
+    },
+    {
+      "track_id": "1",
+      "measure": 17,
+      "kind": "new",
+      "fragment_id": "workshop-1-17"
+    },
+    {
+      "track_id": "1",
+      "measure": 18,
+      "kind": "new",
+      "fragment_id": "workshop-1-18"
+    },
+    {
+      "track_id": "1",
+      "measure": 19,
+      "kind": "new",
+      "fragment_id": "workshop-1-19"
+    },
+    {
+      "track_id": "1",
+      "measure": 20,
+      "kind": "new",
+      "fragment_id": "workshop-1-20"
+    },
+    {
+      "track_id": "1",
+      "measure": 21,
+      "kind": "new",
+      "fragment_id": "workshop-1-21"
+    },
+    {
+      "track_id": "1",
+      "measure": 22,
+      "kind": "new",
+      "fragment_id": "workshop-1-22"
+    },
+    {
+      "track_id": "1",
+      "measure": 23,
+      "kind": "new",
+      "fragment_id": "workshop-1-23"
+    },
+    {
+      "track_id": "1",
+      "measure": 24,
+      "kind": "new",
+      "fragment_id": "workshop-1-24"
+    },
+    {
+      "track_id": "1",
+      "measure": 25,
+      "kind": "new",
+      "fragment_id": "workshop-1-25"
+    },
+    {
+      "track_id": "1",
+      "measure": 26,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 27,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 28,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 29,
+      "kind": "new",
+      "fragment_id": "workshop-1-29"
+    },
+    {
+      "track_id": "1",
+      "measure": 30,
+      "kind": "new",
+      "fragment_id": "workshop-1-30"
+    },
+    {
+      "track_id": "1",
+      "measure": 31,
+      "kind": "new",
+      "fragment_id": "workshop-1-31"
+    },
+    {
+      "track_id": "1",
+      "measure": 32,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 33,
+      "kind": "new",
+      "fragment_id": "workshop-1-33"
+    },
+    {
+      "track_id": "1",
+      "measure": 34,
+      "kind": "new",
+      "fragment_id": "workshop-1-34"
+    },
+    {
+      "track_id": "1",
+      "measure": 35,
+      "kind": "new",
+      "fragment_id": "workshop-1-35"
+    },
+    {
+      "track_id": "1",
+      "measure": 36,
+      "kind": "new",
+      "fragment_id": "workshop-1-36"
+    },
+    {
+      "track_id": "1",
+      "measure": 37,
+      "kind": "new",
+      "fragment_id": "workshop-1-37"
+    },
+    {
+      "track_id": "1",
+      "measure": 38,
+      "kind": "new",
+      "fragment_id": "workshop-1-38"
+    },
+    {
+      "track_id": "1",
+      "measure": 39,
+      "kind": "new",
+      "fragment_id": "workshop-1-39"
+    },
+    {
+      "track_id": "1",
+      "measure": 40,
+      "kind": "new",
+      "fragment_id": "workshop-1-40"
+    },
+    {
+      "track_id": "1",
+      "measure": 41,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-37"
+    },
+    {
+      "track_id": "1",
+      "measure": 42,
+      "kind": "new",
+      "fragment_id": "workshop-1-42"
+    },
+    {
+      "track_id": "1",
+      "measure": 43,
+      "kind": "new",
+      "fragment_id": "workshop-1-43"
+    },
+    {
+      "track_id": "1",
+      "measure": 44,
+      "kind": "new",
+      "fragment_id": "workshop-1-44"
+    },
+    {
+      "track_id": "1",
+      "measure": 45,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-25"
+    },
+    {
+      "track_id": "1",
+      "measure": 46,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 47,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 48,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 49,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-29"
+    },
+    {
+      "track_id": "1",
+      "measure": 50,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-30"
+    },
+    {
+      "track_id": "1",
+      "measure": 51,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-31"
+    },
+    {
+      "track_id": "1",
+      "measure": 52,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 53,
+      "kind": "new",
+      "fragment_id": "workshop-1-53"
+    },
+    {
+      "track_id": "1",
+      "measure": 54,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-34"
+    },
+    {
+      "track_id": "1",
+      "measure": 55,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-35"
+    },
+    {
+      "track_id": "1",
+      "measure": 56,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-36"
+    },
+    {
+      "track_id": "1",
+      "measure": 57,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-37"
+    },
+    {
+      "track_id": "1",
+      "measure": 58,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-38"
+    },
+    {
+      "track_id": "1",
+      "measure": 59,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-39"
+    },
+    {
+      "track_id": "1",
+      "measure": 60,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-40"
+    },
+    {
+      "track_id": "1",
+      "measure": 61,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-31"
+    },
+    {
+      "track_id": "1",
+      "measure": 62,
+      "kind": "new",
+      "fragment_id": "workshop-1-62"
+    },
+    {
+      "track_id": "1",
+      "measure": 63,
+      "kind": "new",
+      "fragment_id": "workshop-1-63"
+    },
+    {
+      "track_id": "1",
+      "measure": 64,
+      "kind": "selected",
+      "fragment_id": "solo-space"
+    },
+    {
+      "track_id": "1",
+      "measure": 65,
+      "kind": "selected",
+      "fragment_id": "solo-space"
+    },
+    {
+      "track_id": "1",
+      "measure": 66,
+      "kind": "new",
+      "fragment_id": "workshop-1-66"
+    },
+    {
+      "track_id": "1",
+      "measure": 67,
+      "kind": "new",
+      "fragment_id": "workshop-1-67"
+    },
+    {
+      "track_id": "1",
+      "measure": 68,
+      "kind": "new",
+      "fragment_id": "workshop-1-68"
+    },
+    {
+      "track_id": "1",
+      "measure": 69,
+      "kind": "new",
+      "fragment_id": "workshop-1-69"
+    },
+    {
+      "track_id": "1",
+      "measure": 70,
+      "kind": "new",
+      "fragment_id": "workshop-1-70"
+    },
+    {
+      "track_id": "1",
+      "measure": 71,
+      "kind": "new",
+      "fragment_id": "workshop-1-71"
+    },
+    {
+      "track_id": "1",
+      "measure": 72,
+      "kind": "new",
+      "fragment_id": "workshop-1-72"
+    },
+    {
+      "track_id": "1",
+      "measure": 73,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-31"
+    },
+    {
+      "track_id": "1",
+      "measure": 74,
+      "kind": "new",
+      "fragment_id": "workshop-1-74"
+    },
+    {
+      "track_id": "1",
+      "measure": 75,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-37"
+    },
+    {
+      "track_id": "1",
+      "measure": 76,
+      "kind": "new",
+      "fragment_id": "workshop-1-76"
+    },
+    {
+      "track_id": "1",
+      "measure": 77,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-25"
+    },
+    {
+      "track_id": "1",
+      "measure": 78,
+      "kind": "new",
+      "fragment_id": "workshop-1-78"
+    },
+    {
+      "track_id": "1",
+      "measure": 79,
+      "kind": "new",
+      "fragment_id": "workshop-1-79"
+    },
+    {
+      "track_id": "1",
+      "measure": 80,
+      "kind": "new",
+      "fragment_id": "workshop-1-80"
+    },
+    {
+      "track_id": "1",
+      "measure": 81,
+      "kind": "new",
+      "fragment_id": "workshop-1-81"
+    },
+    {
+      "track_id": "1",
+      "measure": 82,
+      "kind": "new",
+      "fragment_id": "workshop-1-82"
+    },
+    {
+      "track_id": "1",
+      "measure": 83,
+      "kind": "new",
+      "fragment_id": "workshop-1-83"
+    },
+    {
+      "track_id": "1",
+      "measure": 84,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 85,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 86,
+      "kind": "new",
+      "fragment_id": "workshop-1-86"
+    },
+    {
+      "track_id": "1",
+      "measure": 87,
+      "kind": "new",
+      "fragment_id": "workshop-1-87"
+    },
+    {
+      "track_id": "1",
+      "measure": 88,
+      "kind": "new",
+      "fragment_id": "workshop-1-88"
+    },
+    {
+      "track_id": "1",
+      "measure": 89,
+      "kind": "new",
+      "fragment_id": "workshop-1-89"
+    },
+    {
+      "track_id": "1",
+      "measure": 90,
+      "kind": "new",
+      "fragment_id": "workshop-1-90"
+    },
+    {
+      "track_id": "1",
+      "measure": 91,
+      "kind": "new",
+      "fragment_id": "workshop-1-91"
+    },
+    {
+      "track_id": "1",
+      "measure": 92,
+      "kind": "new",
+      "fragment_id": "workshop-1-92"
+    },
+    {
+      "track_id": "1",
+      "measure": 93,
+      "kind": "new",
+      "fragment_id": "workshop-1-93"
+    },
+    {
+      "track_id": "1",
+      "measure": 94,
+      "kind": "new",
+      "fragment_id": "workshop-1-94"
+    },
+    {
+      "track_id": "1",
+      "measure": 95,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 96,
+      "kind": "new",
+      "fragment_id": "workshop-1-96"
+    },
+    {
+      "track_id": "1",
+      "measure": 97,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-25"
+    },
+    {
+      "track_id": "1",
+      "measure": 98,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 99,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 100,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 101,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-29"
+    },
+    {
+      "track_id": "1",
+      "measure": 102,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-30"
+    },
+    {
+      "track_id": "1",
+      "measure": 103,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-31"
+    },
+    {
+      "track_id": "1",
+      "measure": 104,
+      "kind": "rest",
+      "fragment_id": null
+    },
+    {
+      "track_id": "1",
+      "measure": 105,
+      "kind": "new",
+      "fragment_id": "workshop-1-105"
+    },
+    {
+      "track_id": "1",
+      "measure": 106,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-34"
+    },
+    {
+      "track_id": "1",
+      "measure": 107,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-35"
+    },
+    {
+      "track_id": "1",
+      "measure": 108,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-36"
+    },
+    {
+      "track_id": "1",
+      "measure": 109,
+      "kind": "new",
+      "fragment_id": "workshop-1-109"
+    },
+    {
+      "track_id": "1",
+      "measure": 110,
+      "kind": "new",
+      "fragment_id": "workshop-1-110"
+    },
+    {
+      "track_id": "1",
+      "measure": 111,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-31"
+    },
+    {
+      "track_id": "1",
+      "measure": 112,
+      "kind": "new",
+      "fragment_id": "workshop-1-112"
+    },
+    {
+      "track_id": "1",
+      "measure": 113,
+      "kind": "new",
+      "fragment_id": "workshop-1-113"
+    },
+    {
+      "track_id": "1",
+      "measure": 114,
+      "kind": "new",
+      "fragment_id": "workshop-1-114"
+    },
+    {
+      "track_id": "1",
+      "measure": 115,
+      "kind": "new",
+      "fragment_id": "workshop-1-115"
+    },
+    {
+      "track_id": "1",
+      "measure": 116,
+      "kind": "new",
+      "fragment_id": "workshop-1-116"
+    },
+    {
+      "track_id": "1",
+      "measure": 117,
+      "kind": "new",
+      "fragment_id": "workshop-1-117"
+    },
+    {
+      "track_id": "1",
+      "measure": 118,
+      "kind": "new",
+      "fragment_id": "workshop-1-118"
+    },
+    {
+      "track_id": "1",
+      "measure": 119,
+      "kind": "new",
+      "fragment_id": "workshop-1-119"
+    },
+    {
+      "track_id": "1",
+      "measure": 120,
+      "kind": "new",
+      "fragment_id": "workshop-1-120"
+    },
+    {
+      "track_id": "1",
+      "measure": 121,
+      "kind": "new",
+      "fragment_id": "workshop-1-121"
+    },
+    {
+      "track_id": "1",
+      "measure": 122,
+      "kind": "new",
+      "fragment_id": "workshop-1-122"
+    },
+    {
+      "track_id": "1",
+      "measure": 123,
+      "kind": "new",
+      "fragment_id": "workshop-1-123"
+    },
+    {
+      "track_id": "1",
+      "measure": 124,
+      "kind": "selected",
+      "fragment_id": "late-bends"
+    },
+    {
+      "track_id": "1",
+      "measure": 125,
+      "kind": "new",
+      "fragment_id": "workshop-1-125"
+    },
+    {
+      "track_id": "1",
+      "measure": 126,
+      "kind": "new",
+      "fragment_id": "workshop-1-126"
+    },
+    {
+      "track_id": "1",
+      "measure": 127,
+      "kind": "new",
+      "fragment_id": "workshop-1-127"
+    },
+    {
+      "track_id": "1",
+      "measure": 128,
+      "kind": "new",
+      "fragment_id": "workshop-1-128"
+    },
+    {
+      "track_id": "1",
+      "measure": 129,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-128"
+    },
+    {
+      "track_id": "1",
+      "measure": 130,
+      "kind": "repeat",
+      "fragment_id": "workshop-1-31"
+    },
+    {
+      "track_id": "2",
+      "measure": 1,
+      "kind": "selected",
+      "fragment_id": "intro-weave"
+    },
+    {
+      "track_id": "2",
+      "measure": 2,
+      "kind": "selected",
+      "fragment_id": "intro-weave"
+    },
+    {
+      "track_id": "2",
+      "measure": 3,
+      "kind": "new",
+      "fragment_id": "workshop-2-3"
+    },
+    {
+      "track_id": "2",
+      "measure": 4,
+      "kind": "new",
+      "fragment_id": "workshop-2-4"
+    },
+    {
+      "track_id": "2",
+      "measure": 5,
+      "kind": "new",
+      "fragment_id": "workshop-2-5"
+    },
+    {
+      "track_id": "2",
+      "measure": 6,
+      "kind": "new",
+      "fragment_id": "workshop-2-6"
+    },
+    {
+      "track_id": "2",
+      "measure": 7,
+      "kind": "new",
+      "fragment_id": "workshop-2-7"
+    },
+    {
+      "track_id": "2",
+      "measure": 8,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-4"
+    },
+    {
+      "track_id": "2",
+      "measure": 9,
+      "kind": "new",
+      "fragment_id": "workshop-2-9"
+    },
+    {
+      "track_id": "2",
+      "measure": 10,
+      "kind": "new",
+      "fragment_id": "workshop-2-10"
+    },
+    {
+      "track_id": "2",
+      "measure": 11,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-7"
+    },
+    {
+      "track_id": "2",
+      "measure": 12,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-4"
+    },
+    {
+      "track_id": "2",
+      "measure": 13,
+      "kind": "new",
+      "fragment_id": "workshop-2-13"
+    },
+    {
+      "track_id": "2",
+      "measure": 14,
+      "kind": "new",
+      "fragment_id": "workshop-2-14"
+    },
+    {
+      "track_id": "2",
+      "measure": 15,
+      "kind": "new",
+      "fragment_id": "workshop-2-15"
+    },
+    {
+      "track_id": "2",
+      "measure": 16,
+      "kind": "new",
+      "fragment_id": "workshop-2-16"
+    },
+    {
+      "track_id": "2",
+      "measure": 17,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-13"
+    },
+    {
+      "track_id": "2",
+      "measure": 18,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-14"
+    },
+    {
+      "track_id": "2",
+      "measure": 19,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-15"
+    },
+    {
+      "track_id": "2",
+      "measure": 20,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-16"
+    },
+    {
+      "track_id": "2",
+      "measure": 21,
+      "kind": "new",
+      "fragment_id": "workshop-2-21"
+    },
+    {
+      "track_id": "2",
+      "measure": 22,
+      "kind": "new",
+      "fragment_id": "workshop-2-22"
+    },
+    {
+      "track_id": "2",
+      "measure": 23,
+      "kind": "new",
+      "fragment_id": "workshop-2-23"
+    },
+    {
+      "track_id": "2",
+      "measure": 24,
+      "kind": "new",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 25,
+      "kind": "selected",
+      "fragment_id": "verse-grip"
+    },
+    {
+      "track_id": "2",
+      "measure": 26,
+      "kind": "selected",
+      "fragment_id": "verse-grip"
+    },
+    {
+      "track_id": "2",
+      "measure": 27,
+      "kind": "new",
+      "fragment_id": "workshop-2-27"
+    },
+    {
+      "track_id": "2",
+      "measure": 28,
+      "kind": "new",
+      "fragment_id": "workshop-2-28"
+    },
+    {
+      "track_id": "2",
+      "measure": 29,
+      "kind": "new",
+      "fragment_id": "workshop-2-29"
+    },
+    {
+      "track_id": "2",
+      "measure": 30,
+      "kind": "new",
+      "fragment_id": "workshop-2-30"
+    },
+    {
+      "track_id": "2",
+      "measure": 31,
+      "kind": "new",
+      "fragment_id": "workshop-2-31"
+    },
+    {
+      "track_id": "2",
+      "measure": 32,
+      "kind": "new",
+      "fragment_id": "workshop-2-32"
+    },
+    {
+      "track_id": "2",
+      "measure": 33,
+      "kind": "new",
+      "fragment_id": "workshop-2-33"
+    },
+    {
+      "track_id": "2",
+      "measure": 34,
+      "kind": "new",
+      "fragment_id": "workshop-2-34"
+    },
+    {
+      "track_id": "2",
+      "measure": 35,
+      "kind": "new",
+      "fragment_id": "workshop-2-35"
+    },
+    {
+      "track_id": "2",
+      "measure": 36,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 37,
+      "kind": "new",
+      "fragment_id": "workshop-2-37"
+    },
+    {
+      "track_id": "2",
+      "measure": 38,
+      "kind": "new",
+      "fragment_id": "workshop-2-38"
+    },
+    {
+      "track_id": "2",
+      "measure": 39,
+      "kind": "new",
+      "fragment_id": "workshop-2-39"
+    },
+    {
+      "track_id": "2",
+      "measure": 40,
+      "kind": "new",
+      "fragment_id": "workshop-2-40"
+    },
+    {
+      "track_id": "2",
+      "measure": 41,
+      "kind": "repeat",
+      "fragment_id": "verse-grip"
+    },
+    {
+      "track_id": "2",
+      "measure": 42,
+      "kind": "new",
+      "fragment_id": "workshop-2-42"
+    },
+    {
+      "track_id": "2",
+      "measure": 43,
+      "kind": "new",
+      "fragment_id": "workshop-2-43"
+    },
+    {
+      "track_id": "2",
+      "measure": 44,
+      "kind": "new",
+      "fragment_id": "workshop-2-44"
+    },
+    {
+      "track_id": "2",
+      "measure": 45,
+      "kind": "repeat",
+      "fragment_id": "verse-grip"
+    },
+    {
+      "track_id": "2",
+      "measure": 46,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-42"
+    },
+    {
+      "track_id": "2",
+      "measure": 47,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-27"
+    },
+    {
+      "track_id": "2",
+      "measure": 48,
+      "kind": "new",
+      "fragment_id": "workshop-2-48"
+    },
+    {
+      "track_id": "2",
+      "measure": 49,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-29"
+    },
+    {
+      "track_id": "2",
+      "measure": 50,
+      "kind": "new",
+      "fragment_id": "workshop-2-50"
+    },
+    {
+      "track_id": "2",
+      "measure": 51,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-31"
+    },
+    {
+      "track_id": "2",
+      "measure": 52,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-32"
+    },
+    {
+      "track_id": "2",
+      "measure": 53,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-33"
+    },
+    {
+      "track_id": "2",
+      "measure": 54,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-34"
+    },
+    {
+      "track_id": "2",
+      "measure": 55,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-35"
+    },
+    {
+      "track_id": "2",
+      "measure": 56,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 57,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-37"
+    },
+    {
+      "track_id": "2",
+      "measure": 58,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-38"
+    },
+    {
+      "track_id": "2",
+      "measure": 59,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-39"
+    },
+    {
+      "track_id": "2",
+      "measure": 60,
+      "kind": "new",
+      "fragment_id": "workshop-2-60"
+    },
+    {
+      "track_id": "2",
+      "measure": 61,
+      "kind": "repeat",
+      "fragment_id": "verse-grip"
+    },
+    {
+      "track_id": "2",
+      "measure": 62,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-42"
+    },
+    {
+      "track_id": "2",
+      "measure": 63,
+      "kind": "new",
+      "fragment_id": "workshop-2-63"
+    },
+    {
+      "track_id": "2",
+      "measure": 64,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-48"
+    },
+    {
+      "track_id": "2",
+      "measure": 65,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-29"
+    },
+    {
+      "track_id": "2",
+      "measure": 66,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-50"
+    },
+    {
+      "track_id": "2",
+      "measure": 67,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-31"
+    },
+    {
+      "track_id": "2",
+      "measure": 68,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-32"
+    },
+    {
+      "track_id": "2",
+      "measure": 69,
+      "kind": "new",
+      "fragment_id": "workshop-2-69"
+    },
+    {
+      "track_id": "2",
+      "measure": 70,
+      "kind": "new",
+      "fragment_id": "workshop-2-70"
+    },
+    {
+      "track_id": "2",
+      "measure": 71,
+      "kind": "new",
+      "fragment_id": "workshop-2-71"
+    },
+    {
+      "track_id": "2",
+      "measure": 72,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 73,
+      "kind": "new",
+      "fragment_id": "workshop-2-73"
+    },
+    {
+      "track_id": "2",
+      "measure": 74,
+      "kind": "new",
+      "fragment_id": "workshop-2-74"
+    },
+    {
+      "track_id": "2",
+      "measure": 75,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-71"
+    },
+    {
+      "track_id": "2",
+      "measure": 76,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 77,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-73"
+    },
+    {
+      "track_id": "2",
+      "measure": 78,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-74"
+    },
+    {
+      "track_id": "2",
+      "measure": 79,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-71"
+    },
+    {
+      "track_id": "2",
+      "measure": 80,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 81,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-73"
+    },
+    {
+      "track_id": "2",
+      "measure": 82,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-74"
+    },
+    {
+      "track_id": "2",
+      "measure": 83,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-71"
+    },
+    {
+      "track_id": "2",
+      "measure": 84,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 85,
+      "kind": "new",
+      "fragment_id": "workshop-2-85"
+    },
+    {
+      "track_id": "2",
+      "measure": 86,
+      "kind": "new",
+      "fragment_id": "workshop-2-86"
+    },
+    {
+      "track_id": "2",
+      "measure": 87,
+      "kind": "new",
+      "fragment_id": "workshop-2-87"
+    },
+    {
+      "track_id": "2",
+      "measure": 88,
+      "kind": "repeat",
+      "fragment_id": "ending"
+    },
+    {
+      "track_id": "2",
+      "measure": 89,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-85"
+    },
+    {
+      "track_id": "2",
+      "measure": 90,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-86"
+    },
+    {
+      "track_id": "2",
+      "measure": 91,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-87"
+    },
+    {
+      "track_id": "2",
+      "measure": 92,
+      "kind": "repeat",
+      "fragment_id": "ending"
+    },
+    {
+      "track_id": "2",
+      "measure": 93,
+      "kind": "repeat",
+      "fragment_id": "verse-grip"
+    },
+    {
+      "track_id": "2",
+      "measure": 94,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-42"
+    },
+    {
+      "track_id": "2",
+      "measure": 95,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-63"
+    },
+    {
+      "track_id": "2",
+      "measure": 96,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-48"
+    },
+    {
+      "track_id": "2",
+      "measure": 97,
+      "kind": "repeat",
+      "fragment_id": "verse-grip"
+    },
+    {
+      "track_id": "2",
+      "measure": 98,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-42"
+    },
+    {
+      "track_id": "2",
+      "measure": 99,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-27"
+    },
+    {
+      "track_id": "2",
+      "measure": 100,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-48"
+    },
+    {
+      "track_id": "2",
+      "measure": 101,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-29"
+    },
+    {
+      "track_id": "2",
+      "measure": 102,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-50"
+    },
+    {
+      "track_id": "2",
+      "measure": 103,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-31"
+    },
+    {
+      "track_id": "2",
+      "measure": 104,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-32"
+    },
+    {
+      "track_id": "2",
+      "measure": 105,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-33"
+    },
+    {
+      "track_id": "2",
+      "measure": 106,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-34"
+    },
+    {
+      "track_id": "2",
+      "measure": 107,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-35"
+    },
+    {
+      "track_id": "2",
+      "measure": 108,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 109,
+      "kind": "new",
+      "fragment_id": "workshop-2-109"
+    },
+    {
+      "track_id": "2",
+      "measure": 110,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-74"
+    },
+    {
+      "track_id": "2",
+      "measure": 111,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-71"
+    },
+    {
+      "track_id": "2",
+      "measure": 112,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 113,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-109"
+    },
+    {
+      "track_id": "2",
+      "measure": 114,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-74"
+    },
+    {
+      "track_id": "2",
+      "measure": 115,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-71"
+    },
+    {
+      "track_id": "2",
+      "measure": 116,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 117,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-73"
+    },
+    {
+      "track_id": "2",
+      "measure": 118,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-74"
+    },
+    {
+      "track_id": "2",
+      "measure": 119,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-71"
+    },
+    {
+      "track_id": "2",
+      "measure": 120,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-24"
+    },
+    {
+      "track_id": "2",
+      "measure": 121,
+      "kind": "new",
+      "fragment_id": "workshop-2-121"
+    },
+    {
+      "track_id": "2",
+      "measure": 122,
+      "kind": "new",
+      "fragment_id": "workshop-2-122"
+    },
+    {
+      "track_id": "2",
+      "measure": 123,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-87"
+    },
+    {
+      "track_id": "2",
+      "measure": 124,
+      "kind": "repeat",
+      "fragment_id": "ending"
+    },
+    {
+      "track_id": "2",
+      "measure": 125,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-121"
+    },
+    {
+      "track_id": "2",
+      "measure": 126,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-122"
+    },
+    {
+      "track_id": "2",
+      "measure": 127,
+      "kind": "repeat",
+      "fragment_id": "workshop-2-87"
+    },
+    {
+      "track_id": "2",
+      "measure": 128,
+      "kind": "repeat",
+      "fragment_id": "ending"
+    },
+    {
+      "track_id": "2",
+      "measure": 129,
+      "kind": "selected",
+      "fragment_id": "ending"
+    },
+    {
+      "track_id": "2",
+      "measure": 130,
+      "kind": "selected",
+      "fragment_id": "ending"
+    },
+    {
+      "track_id": "3",
+      "measure": 1,
+      "kind": "new",
+      "fragment_id": "workshop-3-1"
+    },
+    {
+      "track_id": "3",
+      "measure": 2,
+      "kind": "new",
+      "fragment_id": "workshop-3-2"
+    },
+    {
+      "track_id": "3",
+      "measure": 3,
+      "kind": "new",
+      "fragment_id": "workshop-3-3"
+    },
+    {
+      "track_id": "3",
+      "measure": 4,
+      "kind": "new",
+      "fragment_id": "workshop-3-4"
+    },
+    {
+      "track_id": "3",
+      "measure": 5,
+      "kind": "new",
+      "fragment_id": "workshop-3-5"
+    },
+    {
+      "track_id": "3",
+      "measure": 6,
+      "kind": "new",
+      "fragment_id": "workshop-3-6"
+    },
+    {
+      "track_id": "3",
+      "measure": 7,
+      "kind": "new",
+      "fragment_id": "workshop-3-7"
+    },
+    {
+      "track_id": "3",
+      "measure": 8,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-4"
+    },
+    {
+      "track_id": "3",
+      "measure": 9,
+      "kind": "new",
+      "fragment_id": "workshop-3-9"
+    },
+    {
+      "track_id": "3",
+      "measure": 10,
+      "kind": "new",
+      "fragment_id": "workshop-3-10"
+    },
+    {
+      "track_id": "3",
+      "measure": 11,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-7"
+    },
+    {
+      "track_id": "3",
+      "measure": 12,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-4"
+    },
+    {
+      "track_id": "3",
+      "measure": 13,
+      "kind": "new",
+      "fragment_id": "workshop-3-13"
+    },
+    {
+      "track_id": "3",
+      "measure": 14,
+      "kind": "new",
+      "fragment_id": "workshop-3-14"
+    },
+    {
+      "track_id": "3",
+      "measure": 15,
+      "kind": "new",
+      "fragment_id": "workshop-3-15"
+    },
+    {
+      "track_id": "3",
+      "measure": 16,
+      "kind": "new",
+      "fragment_id": "workshop-3-16"
+    },
+    {
+      "track_id": "3",
+      "measure": 17,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-13"
+    },
+    {
+      "track_id": "3",
+      "measure": 18,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-14"
+    },
+    {
+      "track_id": "3",
+      "measure": 19,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-15"
+    },
+    {
+      "track_id": "3",
+      "measure": 20,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-16"
+    },
+    {
+      "track_id": "3",
+      "measure": 21,
+      "kind": "new",
+      "fragment_id": "workshop-3-21"
+    },
+    {
+      "track_id": "3",
+      "measure": 22,
+      "kind": "new",
+      "fragment_id": "workshop-3-22"
+    },
+    {
+      "track_id": "3",
+      "measure": 23,
+      "kind": "new",
+      "fragment_id": "workshop-3-23"
+    },
+    {
+      "track_id": "3",
+      "measure": 24,
+      "kind": "new",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 25,
+      "kind": "new",
+      "fragment_id": "workshop-3-25"
+    },
+    {
+      "track_id": "3",
+      "measure": 26,
+      "kind": "new",
+      "fragment_id": "workshop-3-26"
+    },
+    {
+      "track_id": "3",
+      "measure": 27,
+      "kind": "new",
+      "fragment_id": "workshop-3-27"
+    },
+    {
+      "track_id": "3",
+      "measure": 28,
+      "kind": "new",
+      "fragment_id": "workshop-3-28"
+    },
+    {
+      "track_id": "3",
+      "measure": 29,
+      "kind": "new",
+      "fragment_id": "workshop-3-29"
+    },
+    {
+      "track_id": "3",
+      "measure": 30,
+      "kind": "new",
+      "fragment_id": "workshop-3-30"
+    },
+    {
+      "track_id": "3",
+      "measure": 31,
+      "kind": "new",
+      "fragment_id": "workshop-3-31"
+    },
+    {
+      "track_id": "3",
+      "measure": 32,
+      "kind": "new",
+      "fragment_id": "workshop-3-32"
+    },
+    {
+      "track_id": "3",
+      "measure": 33,
+      "kind": "new",
+      "fragment_id": "workshop-3-33"
+    },
+    {
+      "track_id": "3",
+      "measure": 34,
+      "kind": "new",
+      "fragment_id": "workshop-3-34"
+    },
+    {
+      "track_id": "3",
+      "measure": 35,
+      "kind": "new",
+      "fragment_id": "workshop-3-35"
+    },
+    {
+      "track_id": "3",
+      "measure": 36,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 37,
+      "kind": "new",
+      "fragment_id": "workshop-3-37"
+    },
+    {
+      "track_id": "3",
+      "measure": 38,
+      "kind": "new",
+      "fragment_id": "workshop-3-38"
+    },
+    {
+      "track_id": "3",
+      "measure": 39,
+      "kind": "new",
+      "fragment_id": "workshop-3-39"
+    },
+    {
+      "track_id": "3",
+      "measure": 40,
+      "kind": "new",
+      "fragment_id": "workshop-3-40"
+    },
+    {
+      "track_id": "3",
+      "measure": 41,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-25"
+    },
+    {
+      "track_id": "3",
+      "measure": 42,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-26"
+    },
+    {
+      "track_id": "3",
+      "measure": 43,
+      "kind": "new",
+      "fragment_id": "workshop-3-43"
+    },
+    {
+      "track_id": "3",
+      "measure": 44,
+      "kind": "selected",
+      "fragment_id": "double-register"
+    },
+    {
+      "track_id": "3",
+      "measure": 45,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-25"
+    },
+    {
+      "track_id": "3",
+      "measure": 46,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-26"
+    },
+    {
+      "track_id": "3",
+      "measure": 47,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-27"
+    },
+    {
+      "track_id": "3",
+      "measure": 48,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-28"
+    },
+    {
+      "track_id": "3",
+      "measure": 49,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-29"
+    },
+    {
+      "track_id": "3",
+      "measure": 50,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-30"
+    },
+    {
+      "track_id": "3",
+      "measure": 51,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-31"
+    },
+    {
+      "track_id": "3",
+      "measure": 52,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-32"
+    },
+    {
+      "track_id": "3",
+      "measure": 53,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-33"
+    },
+    {
+      "track_id": "3",
+      "measure": 54,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-34"
+    },
+    {
+      "track_id": "3",
+      "measure": 55,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-35"
+    },
+    {
+      "track_id": "3",
+      "measure": 56,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 57,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-37"
+    },
+    {
+      "track_id": "3",
+      "measure": 58,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-38"
+    },
+    {
+      "track_id": "3",
+      "measure": 59,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-39"
+    },
+    {
+      "track_id": "3",
+      "measure": 60,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-40"
+    },
+    {
+      "track_id": "3",
+      "measure": 61,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-25"
+    },
+    {
+      "track_id": "3",
+      "measure": 62,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-26"
+    },
+    {
+      "track_id": "3",
+      "measure": 63,
+      "kind": "new",
+      "fragment_id": "workshop-3-63"
+    },
+    {
+      "track_id": "3",
+      "measure": 64,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-28"
+    },
+    {
+      "track_id": "3",
+      "measure": 65,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-29"
+    },
+    {
+      "track_id": "3",
+      "measure": 66,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-30"
+    },
+    {
+      "track_id": "3",
+      "measure": 67,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-31"
+    },
+    {
+      "track_id": "3",
+      "measure": 68,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-32"
+    },
+    {
+      "track_id": "3",
+      "measure": 69,
+      "kind": "new",
+      "fragment_id": "workshop-3-69"
+    },
+    {
+      "track_id": "3",
+      "measure": 70,
+      "kind": "new",
+      "fragment_id": "workshop-3-70"
+    },
+    {
+      "track_id": "3",
+      "measure": 71,
+      "kind": "new",
+      "fragment_id": "workshop-3-71"
+    },
+    {
+      "track_id": "3",
+      "measure": 72,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 73,
+      "kind": "new",
+      "fragment_id": "workshop-3-73"
+    },
+    {
+      "track_id": "3",
+      "measure": 74,
+      "kind": "new",
+      "fragment_id": "workshop-3-74"
+    },
+    {
+      "track_id": "3",
+      "measure": 75,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-71"
+    },
+    {
+      "track_id": "3",
+      "measure": 76,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 77,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-73"
+    },
+    {
+      "track_id": "3",
+      "measure": 78,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-74"
+    },
+    {
+      "track_id": "3",
+      "measure": 79,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-71"
+    },
+    {
+      "track_id": "3",
+      "measure": 80,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 81,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-73"
+    },
+    {
+      "track_id": "3",
+      "measure": 82,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-74"
+    },
+    {
+      "track_id": "3",
+      "measure": 83,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-71"
+    },
+    {
+      "track_id": "3",
+      "measure": 84,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 85,
+      "kind": "new",
+      "fragment_id": "workshop-3-85"
+    },
+    {
+      "track_id": "3",
+      "measure": 86,
+      "kind": "new",
+      "fragment_id": "workshop-3-86"
+    },
+    {
+      "track_id": "3",
+      "measure": 87,
+      "kind": "new",
+      "fragment_id": "workshop-3-87"
+    },
+    {
+      "track_id": "3",
+      "measure": 88,
+      "kind": "new",
+      "fragment_id": "workshop-3-88"
+    },
+    {
+      "track_id": "3",
+      "measure": 89,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-85"
+    },
+    {
+      "track_id": "3",
+      "measure": 90,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-86"
+    },
+    {
+      "track_id": "3",
+      "measure": 91,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-87"
+    },
+    {
+      "track_id": "3",
+      "measure": 92,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-88"
+    },
+    {
+      "track_id": "3",
+      "measure": 93,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-25"
+    },
+    {
+      "track_id": "3",
+      "measure": 94,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-26"
+    },
+    {
+      "track_id": "3",
+      "measure": 95,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-63"
+    },
+    {
+      "track_id": "3",
+      "measure": 96,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-28"
+    },
+    {
+      "track_id": "3",
+      "measure": 97,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-25"
+    },
+    {
+      "track_id": "3",
+      "measure": 98,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-26"
+    },
+    {
+      "track_id": "3",
+      "measure": 99,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-27"
+    },
+    {
+      "track_id": "3",
+      "measure": 100,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-28"
+    },
+    {
+      "track_id": "3",
+      "measure": 101,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-29"
+    },
+    {
+      "track_id": "3",
+      "measure": 102,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-30"
+    },
+    {
+      "track_id": "3",
+      "measure": 103,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-31"
+    },
+    {
+      "track_id": "3",
+      "measure": 104,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-32"
+    },
+    {
+      "track_id": "3",
+      "measure": 105,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-33"
+    },
+    {
+      "track_id": "3",
+      "measure": 106,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-34"
+    },
+    {
+      "track_id": "3",
+      "measure": 107,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-35"
+    },
+    {
+      "track_id": "3",
+      "measure": 108,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 109,
+      "kind": "new",
+      "fragment_id": "workshop-3-109"
+    },
+    {
+      "track_id": "3",
+      "measure": 110,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-74"
+    },
+    {
+      "track_id": "3",
+      "measure": 111,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-71"
+    },
+    {
+      "track_id": "3",
+      "measure": 112,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 113,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-109"
+    },
+    {
+      "track_id": "3",
+      "measure": 114,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-74"
+    },
+    {
+      "track_id": "3",
+      "measure": 115,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-71"
+    },
+    {
+      "track_id": "3",
+      "measure": 116,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 117,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-73"
+    },
+    {
+      "track_id": "3",
+      "measure": 118,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-74"
+    },
+    {
+      "track_id": "3",
+      "measure": 119,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-71"
+    },
+    {
+      "track_id": "3",
+      "measure": 120,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-24"
+    },
+    {
+      "track_id": "3",
+      "measure": 121,
+      "kind": "new",
+      "fragment_id": "workshop-3-121"
+    },
+    {
+      "track_id": "3",
+      "measure": 122,
+      "kind": "new",
+      "fragment_id": "workshop-3-122"
+    },
+    {
+      "track_id": "3",
+      "measure": 123,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-87"
+    },
+    {
+      "track_id": "3",
+      "measure": 124,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-88"
+    },
+    {
+      "track_id": "3",
+      "measure": 125,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-121"
+    },
+    {
+      "track_id": "3",
+      "measure": 126,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-122"
+    },
+    {
+      "track_id": "3",
+      "measure": 127,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-87"
+    },
+    {
+      "track_id": "3",
+      "measure": 128,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-88"
+    },
+    {
+      "track_id": "3",
+      "measure": 129,
+      "kind": "repeat",
+      "fragment_id": "workshop-3-88"
+    },
+    {
+      "track_id": "3",
+      "measure": 130,
+      "kind": "new",
+      "fragment_id": "workshop-3-130"
+    }
+  ],
+  "stages": {
+    "explore": {
+      "introduction": "Сначала включи MP3 и попробуй провести весь первый раздел ровным движением руки. Затем слушай отдельные примеры из GP3. Маркеры партитуры стоят в тактах 1 (вступление), 25, 45 и 97 (куплеты), 61 и 121 (соло). Сопоставь вступления гитар на слух. Ear предложит подобрать рисунок, Practice откроет табулатуру, а в Improvisation ты попробуешь свой вариант.",
+      "activities": [
+        {
+          "fragment_id": "intro-weave",
+          "explanation": "В первых двух тактах ритм-гитара сохраняет частоту ударов. Слышны отдельные звуки и более плотные созвучия. Этот пример поможет узнавать рисунок при перемене позиции.",
+          "action": "Проведи рукой восьмые и кивай только там, где слышишь сразу несколько звуков.",
+          "hints": []
+        },
+        {
+          "fragment_id": "lead-entry",
+          "explanation": "В первых тактах Lead оставляет ритм-гитаре пространство. В т. 4 короткая реплика входит внутри такта, а в следующем звук продолжается через границу.",
+          "action": "Начни считать с начала примера и подними руку в момент первого вступления Lead. Продолжай счёт через границу такта.",
+          "hints": []
+        },
+        {
+          "fragment_id": "verse-grip",
+          "explanation": "У метки первого куплета редкие атаки плотного нижнего созвучия сменяются более подвижным рисунком. Смена плотности различима даже на одном звуке.",
+          "action": "Хлопни только новые удары и прислушайся к тому, сколько времени тянется каждый между хлопками.",
+          "hints": []
+        },
+        {
+          "fragment_id": "double-register",
+          "explanation": "В т. 44 партия ритмического дубля отвечает низкой группе струн более высоким парным звуком. Это можно услышать как короткий разговор внутри аккомпанемента.",
+          "action": "Покажи рукой, в какой момент звучание перемещается из нижней области в верхнюю.",
+          "hints": []
+        },
+        {
+          "fragment_id": "solo-space",
+          "explanation": "В первом отмеченном соло линия переходит от серии отдельных звуков к удержанию и паузам. Поздний вход в т. 65 слышен яснее, если продолжать отсчитывать доли.",
+          "action": "Во время второго такта веди пульс и заметь, когда длинный звук уступает место тишине.",
+          "hints": []
+        },
+        {
+          "fragment_id": "late-bends",
+          "explanation": "Второе соло даёт другой тип повторения. В т. 124 рука остаётся в одной позиции, а у нескольких атак в GP3 указаны подтяжки.",
+          "action": "Отстучи повторные атаки на одной высоте и прислушайся к тому, как начальная пауза готовит их появление.",
+          "hints": []
+        },
+        {
+          "fragment_id": "ending",
+          "explanation": "На странице партитуры два последних такта ведут от частых смен созвучий к одной заключительной атаке. В т. 129 записан переход темпа к 100, синтез играет ровные учебные 118.",
+          "action": "Досчитай последний такт до конца после заключительного удара.",
+          "hints": []
+        }
+      ]
+    },
+    "ear": {
+      "introduction": "Слушай короткий синтез по партитуре. Сначала отвечай голосом и хлопками, затем возьми гитару. Открывай подсказки по одной. Для Lead используется обычный строй. Обе ритм-гитары записаны в открытом E: от толстой струны к тонкой E–B–E–G♯–B–E. Та же цифра лада в другом строе может дать другую высоту.",
+      "activities": [
+        {
+          "fragment_id": "intro-weave",
+          "explanation": "Попробуй узнать рисунок после его перемещения. Сначала отдели пульс от того, меняется ли высота.",
+          "action": "Напой низкий звук в начале каждого такта, затем найди пару на гитаре.",
+          "hints": [
+            "Считай «раз-и, два-и, три-и, четыре-и». Отбивай четверти ногой, а голосом отмечай более частые удары.",
+            "Сравни только первые звуки двух тактов. Второй начинается ниже. Попробуй сдвинуться по одной струне.",
+            "В строе ритм-гитары ищи нижний ориентир на пятой струне. Соседние струны добавляй после проверки двух ориентиров."
+          ]
+        },
+        {
+          "fragment_id": "lead-entry",
+          "explanation": "Тихое начало входит в рисунок фразы. Найди момент входа до поиска первой ноты.",
+          "action": "Произнеси «да» в момент вступления, затем пропой направление реплики и подбери её первый звук.",
+          "hints": [
+            "Во время начальной тишины отбивай четыре доли. Услышь, по какую сторону третьей доли входит гитара.",
+            "Сначала пропой только разницу между первым и следующим звуком. Проверь, совпадает ли направление при повторе.",
+            "Ищи ответ на двух тонких струнах в районе девятой позиции. Дай удержанному звуку перейти в следующий такт."
+          ]
+        },
+        {
+          "fragment_id": "verse-grip",
+          "explanation": "Сначала найди нижнюю опору куплетной формы. Верхние звуки легче добавлять после того, как пальцы и слух запомнят основу.",
+          "action": "Подпой самый низкий звук первого такта и сыграй на нём ритм созвучия.",
+          "hints": [
+            "Ногой веди четыре доли. Заметь, что три атаки первого такта распределены между ними неравномерно.",
+            "Найди нижний ориентир на одной толстой струне в строе ритм-гитары. Не меняй его при каждом ударе.",
+            "Проверь, как звучат три соседние толстые струны на одном ладу. Затем вслушайся в движение над этой опорой."
+          ]
+        },
+        {
+          "fragment_id": "double-register",
+          "explanation": "Проверь, слышишь ли смену регистра даже без знания аккордов. Регистр — это область низких или высоких звуков.",
+          "action": "Напой самый заметный верхний звук ответа и найди его в верхней части грифа.",
+          "hints": [
+            "Веди четыре четверти и отметь, в какой половине такта появляется более высокий звук.",
+            "Пропой завершение, отдельно проверяя повторение и последующий сдвиг.",
+            "Для ответа попробуй две самые тонкие струны в строе ритм-гитары. Сравни общий удар и каждую струну отдельно."
+          ]
+        },
+        {
+          "fragment_id": "solo-space",
+          "explanation": "Для этой фразы важно различить продолжение звука, паузу и новую атаку. Начни с ритма последних двух долей.",
+          "action": "Напой конец фразы, оставь услышанную паузу и сыграй только последний вход.",
+          "hints": [
+            "Не прекращай считать до конца т. 65. Хлопни один раз на последней новой атаке.",
+            "Сравни длинный звук в начале второго такта и короткий звук после тишины. Пропой место возвращения голоса.",
+            "Подбери поздний вход на третьей струне около одиннадцатого лада. В GP3 здесь помечена подтяжка."
+          ]
+        },
+        {
+          "fragment_id": "late-bends",
+          "explanation": "Здесь можно разделить место атаки и окраску звука. Сперва найди одну исходную высоту и ритм.",
+          "action": "Сыграй свои найденные атаки на одной струне и сравни момент первой из них с примером.",
+          "hints": [
+            "Считай восьмые вслух. Начни с тишины на первую половину первой доли.",
+            "Несколько раз спой высоту, от которой начинается движение. Подбирай её на одной струне.",
+            "Попробуй вторую струну у двенадцатого лада. Проверяй исходную высоту до подтяжки."
+          ]
+        },
+        {
+          "fragment_id": "ending",
+          "explanation": "Внимание на нижней партии. Услышь, когда исчезает чередование и остаётся одно долгое созвучие.",
+          "action": "Отхлопай предпоследний такт, затем одним движением обозначь начало последнего и дай звуку длиться.",
+          "hints": [
+            "Начни с четырёх ровных долей. Отдели частые атаки от одного долгого звучания.",
+            "Сравни окраску открытых и зажатых струн в первом такте примера.",
+            "Ищи финальную форму на трёх толстых струнах в строе ритм-гитары. Попробуй найти её до обращения к табулатуре."
+          ]
+        }
+      ]
+    },
+    "practice": {
+      "introduction": "Сверь строй выбранной партии. На обеих ритм-гитарах струны от шестой к первой настроены E–B–E–G♯–B–E, на Lead — E–A–D–G–B–E. Если играешь в обычном строе, исходные номера ладов ритм-гитары требуют переноса по высоте. Замедли пример, сыграй два ровных цикла и проверь границу между ними. Предлагаемые движения рук — варианты для занятий.",
+      "activities": [
+        {
+          "fragment_id": "intro-weave",
+          "explanation": "Верх рисунка использует третью и четвёртую струны, а нижняя опора находится на пятой. В т. 2 левая рука смещается ближе к порожку.",
+          "action": "Сыграй т. 1 по табулатуре. Зацикли последний удар и первый удар т. 2, сохраняя равные восьмые и чистые парные ноты.",
+          "hints": []
+        },
+        {
+          "fragment_id": "lead-entry",
+          "explanation": "Вход записан на вторую половину третьей доли т. 4. В т. 5 лига продолжает верхнюю ноту через тактовую черту.",
+          "action": "Проговори «три-и» и подведи первую атаку к «и». Затем соедини такты, позволяя верхней ноте звучать без повторного удара в начале т. 5.",
+          "hints": []
+        },
+        {
+          "fragment_id": "verse-grip",
+          "explanation": "В т. 25 три нижние струны зажаты на девятом ладу. В т. 26 меняется состав верхних голосов, а возле середины такта есть продолжение звука по лиге.",
+          "action": "Возьми начальную форму и по очереди проверь три струны. Затем сыграй два такта вместе и отметь долю без нового движения медиатора.",
+          "hints": []
+        },
+        {
+          "fragment_id": "double-register",
+          "explanation": "После нижних форм рука переходит на первую и вторую струны. Пара на двенадцатом ладу затем переносится на девятый.",
+          "action": "Выдели последний низкий звук и следующий верхний. Сначала смени группу струн без спешки, затем верни в переход записанную длительность.",
+          "hints": []
+        },
+        {
+          "fragment_id": "solo-space",
+          "explanation": "В т. 64 есть входящая лига из предыдущего такта. В т. 65 удержание на четвёртой струне сменяется паузами и поздней подтяжкой на третьей струне.",
+          "action": "Соедини конец т. 64 с удержанием т. 65. Сосчитай оставшиеся доли и отдельно проверь точку позднего входа. За высотой подтяжки обратись к пометке исходного GP3.",
+          "hints": []
+        },
+        {
+          "fragment_id": "late-bends",
+          "explanation": "Ноты в т. 124 записаны на второй струне, двенадцатом ладу. У шести из семи атак стоит bend. Подтяжки имеют собственные пометки в файле.",
+          "action": "Сыграй рисунок без подтяжек, затем выбери одну помеченную атаку и разучи её движение отдельно. Верни приём в общий счёт с начальной паузой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "ending",
+          "explanation": "В т. 129 есть переход с открытых струн на зажатые. Последний удар т. 129 и начало т. 130 используют одну нижнюю форму, но оба имеют свою атаку.",
+          "action": "Зацикли стык. Подготовь форму до конца т. 129, извлеки её заново на первую долю т. 130 и оставь звучать до конца.",
+          "hints": []
+        }
+      ]
+    },
+    "improvisation": {
+      "introduction": "Найди незнакомый такт на карте и послушай сначала одну гитару, затем в контексте. В строке повторов карта ведёт к примеру с теми же событиями этой партии. Начни с локального набора звуков и ритма, измени одну деталь и вернись к исходному варианту. Кандидаты гамм и центра — гипотезы анализа. Высоту подтяжки сверяй с GP3: учебный синтез передаёт её условно.",
+      "activities": [
+        {
+          "fragment_id": "intro-weave",
+          "explanation": "Знакомый ритм даёт возможность услышать действие одной верхней ноты. Нижний ориентир можно сохранить при смене окраски.",
+          "action": "Оставь нижний звук на своём месте и замени одну пару струн одиночным ударом. Сыграй исходный и свой вариант подряд.",
+          "hints": []
+        },
+        {
+          "fragment_id": "lead-entry",
+          "explanation": "Пауза перед репликой помогает услышать ответ второй гитары. Её длину можно использовать как самостоятельный параметр.",
+          "action": "Сыграй свою короткую реплику на двух тонких струнах. Во втором проходе начни на одну восьмую позже и сохрани момент окончания.",
+          "hints": []
+        },
+        {
+          "fragment_id": "verse-grip",
+          "explanation": "Одинаковая нижняя опора выдерживает разную плотность рисунка. Одно созвучие может занять разное время внутри такта.",
+          "action": "Оставь форму т. 25. Во втором цикле удержи средний удар дольше и подготовь вход в т. 26 без ускорения.",
+          "hints": []
+        },
+        {
+          "fragment_id": "double-register",
+          "explanation": "Два регистра позволяют разделить вопрос и ответ, не добавляя новую аккордовую последовательность.",
+          "action": "Сохрани низкую часть т. 44. В верхнем ответе оставь только одну струну из пары и сравни, слышна ли прежняя фраза.",
+          "hints": []
+        },
+        {
+          "fragment_id": "solo-space",
+          "explanation": "Начало т. 65 продолжает предыдущую реплику. Тишина после него оставляет место для небольшого ответа.",
+          "action": "Сохрани удержание и начало паузы. Придумай свой однонотный ответ около позднего входа, а затем сыграй вариант с полной паузой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "late-bends",
+          "explanation": "Даже оставаясь на одном ладу, можно изменить характер ответа артикуляцией. Место каждой атаки остаётся слышимым ориентиром.",
+          "action": "Сохрани паузу и частоту ударов. Выбери одну атаку для собственной плавной подтяжки и сравни её с ровным звуком в том же месте.",
+          "hints": []
+        },
+        {
+          "fragment_id": "ending",
+          "explanation": "Заключительная форма служит точкой прибытия. Она позволяет сравнивать разные подходы, сохраняя один финал.",
+          "action": "Придумай более редкий ритм перед последней чертой. Сохрани заключительную форму и её вход на первую долю, затем сравни два окончания.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-6",
+          "explanation": "В т. 6 (Lead) новых атак — 2. Мелодия помещается между ладами 9 и 10.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 2, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-7",
+          "explanation": "В т. 7 (Lead) ноты продолжаются по лиге со стыка тактов. В отдельном примере начало этой ноты осталось за границей.",
+          "action": "Возьми партию с т. 6, досчитай до т. 7 и удерживай струну без нового удара до конца лиги.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-8",
+          "explanation": "В т. 8 (Lead) новых атак — 6. Мелодия помещается между ладами 9 и 12.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 3, лад 11). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-9",
+          "explanation": "В т. 9 (Lead) новых атак — 1. На доле 4 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-10",
+          "explanation": "В т. 10 (Lead) новых атак — 1. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-11",
+          "explanation": "В т. 11 (Lead) новых атак — 5. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-12",
+          "explanation": "В т. 12 (Lead) новых атак — 4. Мелодия помещается между ладами 9 и 12.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 3, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-13",
+          "explanation": "В т. 13 (Lead) новых атак — 2. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-14",
+          "explanation": "В т. 14 (Lead) ноты продолжаются по лиге со стыка тактов. В отдельном примере начало этой ноты осталось за границей.",
+          "action": "Возьми партию с т. 13, досчитай до т. 14 и удерживай струну без нового удара до конца лиги.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-15",
+          "explanation": "В т. 15 (Lead) новых атак — 3. Мелодия помещается между ладами 9 и 12.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 3, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-16",
+          "explanation": "В т. 16 (Lead) новых атак — 6. На доле 3 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-17",
+          "explanation": "В т. 17 (Lead) новых атак — 1. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-18",
+          "explanation": "В т. 18 (Lead) новых атак — 5. Мелодия помещается между ладами 9 и 12.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 2, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-19",
+          "explanation": "В т. 19 (Lead) новых атак — 4. Мелодия помещается между ладами 9 и 12.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 1, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-20",
+          "explanation": "В т. 20 (Lead) новых атак — 6. Первый вход приходится на долю 1,5.",
+          "action": "Пропой начало после тишины, найди его на гитаре (струна 3, лад 11). В своей версии смени высоту первого звука, оставив его момент входа прежним.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-21",
+          "explanation": "В т. 21 (Lead) новых атак — 5. Мелодия помещается между ладами 9 и 12.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 3, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-22",
+          "explanation": "В т. 22 (Lead) новых атак — 3. На доле 3 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-23",
+          "explanation": "В т. 23 (Lead) новых атак — 5. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-24",
+          "explanation": "В т. 24 (Lead) новых атак — 9. На доле 3,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-25",
+          "explanation": "В т. 25 (Lead) новых атак — 1. Все новые атаки здесь приходятся на одну высоту. На карте тот же такт этой партии встречается ещё в т. 45.",
+          "action": "Удерживай этот ориентир (струна 4, лад 11) и проговори счёт. В своём проходе сравни более короткое и более протяжное окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-29",
+          "explanation": "В т. 29 (Lead) новых атак — 3. Первый вход приходится на долю 3,5. На карте тот же такт этой партии встречается ещё в т. 49.",
+          "action": "Пропой начало после тишины, найди его на гитаре (струна 4, лад 9). В своей версии смени высоту первого звука, оставив его момент входа прежним.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-30",
+          "explanation": "В т. 30 (Lead) новых атак — 6. На доле 1 записана подтяжка. На карте тот же такт этой партии встречается ещё в т. 50.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-31",
+          "explanation": "В т. 31 (Lead) ноты продолжаются по лиге со стыка тактов. В отдельном примере начало этой ноты осталось за границей.",
+          "action": "Возьми партию с т. 30, досчитай до т. 31 и удерживай струну без нового удара до конца лиги.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-33",
+          "explanation": "В т. 33 (Lead) новых атак — 3. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-34",
+          "explanation": "В т. 34 (Lead) новых атак — 2. Все новые атаки здесь приходятся на одну высоту. На карте тот же такт этой партии встречается ещё в т. 54.",
+          "action": "Удерживай этот ориентир (струна 4, лад 9) и проговори счёт. В своём проходе сравни более короткое и более протяжное окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-35",
+          "explanation": "В т. 35 (Lead) новых атак — 8. На доле 3 записана подтяжка. На карте тот же такт этой партии встречается ещё в т. 55.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-36",
+          "explanation": "В т. 36 (Lead) новых атак — 6. На доле 2 записана подтяжка. На карте тот же такт этой партии встречается ещё в т. 56.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-37",
+          "explanation": "В т. 37 (Lead) ноты продолжаются по лиге со стыка тактов. В отдельном примере начало этой ноты осталось за границей.",
+          "action": "Возьми партию с т. 36, досчитай до т. 37 и удерживай струну без нового удара до конца лиги.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-38",
+          "explanation": "В т. 38 (Lead) новых атак — 4. На доле 4,5 записана подтяжка. На карте тот же такт этой партии встречается ещё в т. 58.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-39",
+          "explanation": "В т. 39 (Lead) новых атак — 3. На доле 3 несколько нот звучат вместе. На карте тот же такт этой партии встречается ещё в т. 59.",
+          "action": "Подбери сначала нижний голос созвучия на доле 3, затем пропой самый верхний и соедини их. Сыграй второй раз с одним нижним голосом.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-40",
+          "explanation": "В т. 40 (Lead) новых атак — 7. На доле 1,5 записана подтяжка. На карте тот же такт этой партии встречается ещё в т. 60.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-42",
+          "explanation": "В т. 42 (Lead) новых атак — 3. На доле 3,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 12. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-43",
+          "explanation": "В т. 43 (Lead) новых атак — 4. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 12. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-44",
+          "explanation": "В т. 44 (Lead) новых атак — 3. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-53",
+          "explanation": "В т. 53 (Lead) новых атак — 3. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-62",
+          "explanation": "В т. 62 (Lead) новых атак — 4. На доле 1 несколько нот звучат вместе.",
+          "action": "Подбери сначала нижний голос созвучия на доле 1, затем пропой самый верхний и соедини их. Сыграй второй раз с одним нижним голосом.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-63",
+          "explanation": "В т. 63 (Lead) новых атак — 5. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-66",
+          "explanation": "В т. 66 (Lead) новых атак — 4. На доле 2 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-67",
+          "explanation": "В т. 67 (Lead) новых атак — 5. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-68",
+          "explanation": "В т. 68 (Lead) новых атак — 3. На доле 2 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-69",
+          "explanation": "В т. 69 (Lead) новых атак — 5. На доле 2 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-70",
+          "explanation": "В т. 70 (Lead) новых атак — 7. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-71",
+          "explanation": "В т. 71 (Lead) новых атак — 7. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-72",
+          "explanation": "В т. 72 (Lead) новых атак — 7. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-74",
+          "explanation": "В т. 74 (Lead) новых атак — 4. На доле 3 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-76",
+          "explanation": "В т. 76 (Lead) новых атак — 7. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-78",
+          "explanation": "В т. 78 (Lead) новых атак — 7. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 12. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-79",
+          "explanation": "В т. 79 (Lead) новых атак — 5. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-80",
+          "explanation": "В т. 80 (Lead) новых атак — 5. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-81",
+          "explanation": "В т. 81 (Lead) новых атак — 6. На доле 2 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-82",
+          "explanation": "В т. 82 (Lead) новых атак — 4. Первый вход приходится на долю 1,5.",
+          "action": "Пропой начало после тишины, найди его на гитаре (струна 3, лад 9). В своей версии смени высоту первого звука, оставив его момент входа прежним.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-83",
+          "explanation": "В т. 83 (Lead) новых атак — 2. Мелодия помещается между ладами 9 и 11.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 3, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-86",
+          "explanation": "В т. 86 (Lead) новых атак — 3. На доле 2 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-87",
+          "explanation": "В т. 87 (Lead) новых атак — 4. На доле 2 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-88",
+          "explanation": "В т. 88 (Lead) новых атак — 6. На доле 2 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-89",
+          "explanation": "В т. 89 (Lead) новых атак — 2. Мелодия помещается между ладами 9 и 11.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 4, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-90",
+          "explanation": "В т. 90 (Lead) новых атак — 3. Мелодия помещается между ладами 9 и 11.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 3, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-91",
+          "explanation": "В т. 91 (Lead) новых атак — 5. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-92",
+          "explanation": "В т. 92 (Lead) новых атак — 8. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-93",
+          "explanation": "В т. 93 (Lead) новых атак — 1. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-94",
+          "explanation": "В т. 94 (Lead) новых атак — 4. Возле доли 1 есть пометка легато.",
+          "action": "Найди связанную группу около струны 4, лада 9. Сравни раздельные удары и связное движение. Удержи пульс при смене способа звукоизвлечения.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-96",
+          "explanation": "В т. 96 (Lead) новых атак — 8. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-105",
+          "explanation": "В т. 105 (Lead) новых атак — 3. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-109",
+          "explanation": "В т. 109 (Lead) новых атак — 1. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 1, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-110",
+          "explanation": "В т. 110 (Lead) новых атак — 3. Мелодия помещается между ладами 9 и 11.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 1, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-112",
+          "explanation": "В т. 112 (Lead) новых атак — 8. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 4, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-113",
+          "explanation": "В т. 113 (Lead) новых атак — 5. На доле 2 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-114",
+          "explanation": "В т. 114 (Lead) новых атак — 6. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-115",
+          "explanation": "В т. 115 (Lead) новых атак — 6. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-116",
+          "explanation": "В т. 116 (Lead) новых атак — 5. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-117",
+          "explanation": "В т. 117 (Lead) новых атак — 4. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-118",
+          "explanation": "В т. 118 (Lead) новых атак — 5. Мелодия помещается между ладами 9 и 11.",
+          "action": "Пропой направление линии, начиная с ориентира (струна 3, лад 9). Подбери последний звук отдельно и соедини границы собственной короткой репликой.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-119",
+          "explanation": "В т. 119 (Lead) новых атак — 7. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-120",
+          "explanation": "В т. 120 (Lead) новых атак — 7. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-121",
+          "explanation": "В т. 121 (Lead) новых атак — 4. Возле доли 4,5 есть пометка легато.",
+          "action": "Найди связанную группу около струны 4, лада 9. Сравни раздельные удары и связное движение. Удержи пульс при смене способа звукоизвлечения.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-122",
+          "explanation": "В т. 122 (Lead) новых атак — 8. На доле 4,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-123",
+          "explanation": "В т. 123 (Lead) новых атак — 4. На доле 1,5 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 3, ладу 11. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-125",
+          "explanation": "В т. 125 (Lead) новых атак — 4. На доле 1 записана подтяжка.",
+          "action": "Сыграй исходный звук на струне 2, ладу 12. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-126",
+          "explanation": "В т. 126 (Lead) новых атак — 5. Возле доли 2,5 есть пометка легато.",
+          "action": "Найди связанную группу около струны 3, лада 11. Сравни раздельные удары и связное движение. Удержи пульс при смене способа звукоизвлечения.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-127",
+          "explanation": "В т. 127 (Lead) новых атак — 5. Возле доли 1,5 есть пометка легато.",
+          "action": "Найди связанную группу около струны 4, лада 9. Сравни раздельные удары и связное движение. Удержи пульс при смене способа звукоизвлечения.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-1-128",
+          "explanation": "В т. 128 (Lead) новых атак — 8. На доле 2 записана подтяжка. На карте тот же такт этой партии встречается ещё в т. 129.",
+          "action": "Сыграй исходный звук на струне 3, ладу 9. Проверь его отдельно с подтяжкой по GP3. В своём ответе сохрани время входа и измени одно окончание.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-3",
+          "explanation": "В т. 3 (rythm) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 5). Добавь верхние звуки и переключись на группу 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-4",
+          "explanation": "В т. 4 (rythm) новых атак — 8. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 8.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 7). Добавь верхние звуки и переключись на группу 5 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-5",
+          "explanation": "В т. 5 (rythm) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-6",
+          "explanation": "В т. 6 (rythm) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-7",
+          "explanation": "В т. 7 (rythm) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 11.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 5). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-9",
+          "explanation": "В т. 9 (rythm) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-10",
+          "explanation": "В т. 10 (rythm) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-13",
+          "explanation": "В т. 13 (rythm) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 17.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 9). Добавь верхние звуки и переключись на группу 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-14",
+          "explanation": "В т. 14 (rythm) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 18.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 7). Добавь верхние звуки и переключись на группу 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-15",
+          "explanation": "В т. 15 (rythm) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 19.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 5). Добавь верхние звуки и переключись на группу 2 и 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-16",
+          "explanation": "В т. 16 (rythm) новых атак — 8. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 20.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 3, лад 7). Добавь верхние звуки и переключись на группу 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-21",
+          "explanation": "В т. 21 (rythm) новых атак — 6. К доле 2 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 9). Добавь верхние звуки и переключись на группу 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-22",
+          "explanation": "В т. 22 (rythm) новых атак — 6. К доле 2 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 7). Добавь верхние звуки и переключись на группу 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-23",
+          "explanation": "В т. 23 (rythm) новых атак — 7. К доле 2 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 5). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-24",
+          "explanation": "В т. 24 (rythm) новых атак — 8. Среди зажатых форм появляются открытые струны. На карте тот же такт этой партии встречается ещё в т. 36.",
+          "action": "Сравни первую открытую группу с ближайшей зажатой. Сохрани точки ударов, а во второй попытке сократи число звучащих струн в зажатой группе.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-27",
+          "explanation": "В т. 27 (rythm) новых атак — 3. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 47.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-28",
+          "explanation": "В т. 28 (rythm) новых атак — 7. У отдельной ноты есть пометка let ring — ей дают продолжать звучать.",
+          "action": "Найди отмеченную струну в GP3 и послушай её отдельно. В цикле верни соседние струны и проверь, сохраняется ли протяжный голос.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-29",
+          "explanation": "В т. 29 (rythm) новых атак — 5. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 49.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-30",
+          "explanation": "В т. 30 (rythm) новых атак — 7. У отдельной ноты есть пометка let ring — ей дают продолжать звучать.",
+          "action": "Найди отмеченную струну в GP3 и послушай её отдельно. В цикле верни соседние струны и проверь, сохраняется ли протяжный голос.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-31",
+          "explanation": "В т. 31 (rythm) новых атак — 7. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 51.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-32",
+          "explanation": "В т. 32 (rythm) новых атак — 7. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 52.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-33",
+          "explanation": "В т. 33 (rythm) новых атак — 6. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 53.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-34",
+          "explanation": "В т. 34 (rythm) новых атак — 7. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 54.",
+          "action": "Возьми нижний ориентир (струна 6, лад 7), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-35",
+          "explanation": "В т. 35 (rythm) новых атак — 7. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 55.",
+          "action": "Возьми нижний ориентир (струна 6, лад 5), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-37",
+          "explanation": "В т. 37 (rythm) новых атак — 7. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 57.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-38",
+          "explanation": "В т. 38 (rythm) новых атак — 7. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 58.",
+          "action": "Возьми нижний ориентир (струна 6, лад 7), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-39",
+          "explanation": "В т. 39 (rythm) новых атак — 6. К доле 4,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 59.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 5). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-40",
+          "explanation": "В т. 40 (rythm) новых атак — 8. У отдельной ноты есть пометка let ring — ей дают продолжать звучать.",
+          "action": "Найди отмеченную струну в GP3 и послушай её отдельно. В цикле верни соседние струны и проверь, сохраняется ли протяжный голос.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-42",
+          "explanation": "В т. 42 (rythm) новых атак — 7. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 46.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-43",
+          "explanation": "В т. 43 (rythm) новых атак — 4. Повторяется группа струн 4, 5, 6.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-44",
+          "explanation": "В т. 44 (rythm) новых атак — 7. У отдельной ноты есть пометка let ring — ей дают продолжать звучать.",
+          "action": "Найди отмеченную струну в GP3 и послушай её отдельно. В цикле верни соседние струны и проверь, сохраняется ли протяжный голос.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-48",
+          "explanation": "В т. 48 (rythm) новых атак — 7. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 64.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-50",
+          "explanation": "В т. 50 (rythm) новых атак — 7. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 66.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-60",
+          "explanation": "В т. 60 (rythm) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 5). Добавь верхние звуки и переключись на группу 5 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-63",
+          "explanation": "В т. 63 (rythm) новых атак — 3. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 95.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-69",
+          "explanation": "В т. 69 (rythm) новых атак — 6. К доле 2 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-70",
+          "explanation": "В т. 70 (rythm) новых атак — 6. Повторяется группа струн 3, 4, 5, 6.",
+          "action": "Возьми нижний ориентир (струна 6, лад 7), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-71",
+          "explanation": "В т. 71 (rythm) новых атак — 8. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 75.",
+          "action": "Возьми нижний ориентир (струна 6, лад 5), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-73",
+          "explanation": "В т. 73 (rythm) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 77.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-74",
+          "explanation": "В т. 74 (rythm) новых атак — 8. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 78.",
+          "action": "Возьми нижний ориентир (струна 6, лад 7), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-85",
+          "explanation": "В т. 85 (rythm) новых атак — 6. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 89.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-86",
+          "explanation": "В т. 86 (rythm) новых атак — 6. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 90.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-87",
+          "explanation": "В т. 87 (rythm) новых атак — 7. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 91.",
+          "action": "Возьми нижний ориентир (струна 6, лад 5), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-109",
+          "explanation": "В т. 109 (rythm) новых атак — 8. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 113.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-121",
+          "explanation": "В т. 121 (rythm) новых атак — 7. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 125.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-2-122",
+          "explanation": "В т. 122 (rythm) новых атак — 7. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 126.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-1",
+          "explanation": "В т. 1 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 9). Добавь верхние звуки и переключись на группу 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-2",
+          "explanation": "В т. 2 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-3",
+          "explanation": "В т. 3 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 5). Добавь верхние звуки и переключись на группу 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-4",
+          "explanation": "В т. 4 (rythm (dbl track)) новых атак — 8. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 8.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 7). Добавь верхние звуки и переключись на группу 5 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-5",
+          "explanation": "В т. 5 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-6",
+          "explanation": "В т. 6 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-7",
+          "explanation": "В т. 7 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 11.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 5). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-9",
+          "explanation": "В т. 9 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-10",
+          "explanation": "В т. 10 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 5, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-13",
+          "explanation": "В т. 13 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 17.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 9). Добавь верхние звуки и переключись на группу 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-14",
+          "explanation": "В т. 14 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 18.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 7). Добавь верхние звуки и переключись на группу 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-15",
+          "explanation": "В т. 15 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 19.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 5). Добавь верхние звуки и переключись на группу 2 и 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-16",
+          "explanation": "В т. 16 (rythm (dbl track)) новых атак — 8. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 20.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 3, лад 7). Добавь верхние звуки и переключись на группу 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-21",
+          "explanation": "В т. 21 (rythm (dbl track)) новых атак — 6. К доле 2 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 9). Добавь верхние звуки и переключись на группу 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-22",
+          "explanation": "В т. 22 (rythm (dbl track)) новых атак — 6. К доле 2 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 7). Добавь верхние звуки и переключись на группу 3 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-23",
+          "explanation": "В т. 23 (rythm (dbl track)) новых атак — 7. К доле 2 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 5). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-24",
+          "explanation": "В т. 24 (rythm (dbl track)) новых атак — 8. Среди зажатых форм появляются открытые струны. На карте тот же такт этой партии встречается ещё в т. 36.",
+          "action": "Сравни первую открытую группу с ближайшей зажатой. Сохрани точки ударов, а во второй попытке сократи число звучащих струн в зажатой группе.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-25",
+          "explanation": "В т. 25 (rythm (dbl track)) новых атак — 3. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 41.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-26",
+          "explanation": "В т. 26 (rythm (dbl track)) новых атак — 7. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 42.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-27",
+          "explanation": "В т. 27 (rythm (dbl track)) новых атак — 3. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 47.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-28",
+          "explanation": "В т. 28 (rythm (dbl track)) новых атак — 7. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 48.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-29",
+          "explanation": "В т. 29 (rythm (dbl track)) новых атак — 5. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 49.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-30",
+          "explanation": "В т. 30 (rythm (dbl track)) новых атак — 7. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 50.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-31",
+          "explanation": "В т. 31 (rythm (dbl track)) новых атак — 7. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 51.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-32",
+          "explanation": "В т. 32 (rythm (dbl track)) новых атак — 7. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 52.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-33",
+          "explanation": "В т. 33 (rythm (dbl track)) новых атак — 6. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 53.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-34",
+          "explanation": "В т. 34 (rythm (dbl track)) новых атак — 7. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 54.",
+          "action": "Возьми нижний ориентир (струна 6, лад 7), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-35",
+          "explanation": "В т. 35 (rythm (dbl track)) новых атак — 7. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 55.",
+          "action": "Возьми нижний ориентир (струна 6, лад 5), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-37",
+          "explanation": "В т. 37 (rythm (dbl track)) новых атак — 7. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 57.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-38",
+          "explanation": "В т. 38 (rythm (dbl track)) новых атак — 7. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 58.",
+          "action": "Возьми нижний ориентир (струна 6, лад 7), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-39",
+          "explanation": "В т. 39 (rythm (dbl track)) новых атак — 6. К доле 4,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 59.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 5). Добавь верхние звуки и переключись на группу 3 и 4 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-40",
+          "explanation": "В т. 40 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 60.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 4, лад 5). Добавь верхние звуки и переключись на группу 5 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-43",
+          "explanation": "В т. 43 (rythm (dbl track)) новых атак — 4. Повторяется группа струн 4, 5, 6.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-63",
+          "explanation": "В т. 63 (rythm (dbl track)) новых атак — 3. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 95.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-69",
+          "explanation": "В т. 69 (rythm (dbl track)) новых атак — 6. К доле 2 меняется группа струн.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-70",
+          "explanation": "В т. 70 (rythm (dbl track)) новых атак — 6. Повторяется группа струн 3, 4, 5, 6.",
+          "action": "Возьми нижний ориентир (струна 6, лад 7), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-71",
+          "explanation": "В т. 71 (rythm (dbl track)) новых атак — 8. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 75.",
+          "action": "Возьми нижний ориентир (струна 6, лад 5), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-73",
+          "explanation": "В т. 73 (rythm (dbl track)) новых атак — 8. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 77.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-74",
+          "explanation": "В т. 74 (rythm (dbl track)) новых атак — 8. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 78.",
+          "action": "Возьми нижний ориентир (струна 6, лад 7), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-85",
+          "explanation": "В т. 85 (rythm (dbl track)) новых атак — 6. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 89.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-86",
+          "explanation": "В т. 86 (rythm (dbl track)) новых атак — 6. К доле 2 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 90.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-87",
+          "explanation": "В т. 87 (rythm (dbl track)) новых атак — 7. Повторяется группа струн 3, 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 91.",
+          "action": "Возьми нижний ориентир (струна 6, лад 5), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-88",
+          "explanation": "В т. 88 (rythm (dbl track)) новых атак — 8. Среди зажатых форм появляются открытые струны. На карте тот же такт этой партии встречается ещё в т. 92.",
+          "action": "Сравни первую открытую группу с ближайшей зажатой. Сохрани точки ударов, а во второй попытке сократи число звучащих струн в зажатой группе.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-109",
+          "explanation": "В т. 109 (rythm (dbl track)) новых атак — 8. Повторяется группа струн 4, 5, 6. На карте тот же такт этой партии встречается ещё в т. 113.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-121",
+          "explanation": "В т. 121 (rythm (dbl track)) новых атак — 7. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 125.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 9). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-122",
+          "explanation": "В т. 122 (rythm (dbl track)) новых атак — 7. К доле 1,5 меняется группа струн. На карте тот же такт этой партии встречается ещё в т. 126.",
+          "action": "Сыграй нижний ориентир первого созвучия (струна 6, лад 7). Добавь верхние звуки и переключись на группу 3 и 4 и 5 и 6 в отмеченной точке. Попробуй убрать один верхний звук.",
+          "hints": []
+        },
+        {
+          "fragment_id": "workshop-3-130",
+          "explanation": "В т. 130 (rythm (dbl track)) новых атак — 1. Повторяется группа струн 4, 5, 6.",
+          "action": "Возьми нижний ориентир (струна 6, лад 9), дострой форму по слуху. Во втором проходе оставь один удар звучать дольше и сравни, как он ложится на бас.",
+          "hints": []
+        }
+      ]
+    }
+  },
+  "alignment": "unverified"
+}

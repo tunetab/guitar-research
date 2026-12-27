@@ -1,0 +1,29 @@
+{
+  "id": "offline-001",
+  "trackId": "living-loving-maid",
+  "status": "COMPLETED",
+  "configuration": {
+    "mode": "offline_research",
+    "authoring_environment": "Codex research agent",
+    "provider": null,
+    "model": "SOL role requested; runtime model usage metrics unavailable",
+    "external_api_called": false,
+    "max_tool_calls": 12,
+    "max_distinct_note_fragments": 3,
+    "note_event_limit": 24,
+    "context_path": "workspace/living-loving-maid/analysis/musical-context.json",
+    "prepared_lesson": true,
+    "automatic_sync": false
+  },
+  "createdAt": "2026-12-27T08:14:10.434971+00:00",
+  "startedAt": null,
+  "finishedAt": "2026-12-27T08:14:10.434971+00:00",
+  "metrics": {
+    "inputTokens": null,
+    "outputTokens": null,
+    "toolCalls": 1,
+    "durationMs": null,
+    "estimatedCostUsd": null
+  },
+  "error": null
+}

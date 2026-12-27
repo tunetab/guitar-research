@@ -1,0 +1,1231 @@
+{
+  "reference": "Guitar I written measure 1",
+  "blocks": [
+    {
+      "start_tick": 0,
+      "end_tick": 3840,
+      "function": "опорное созвучие и повторные атаки"
+    },
+    {
+      "start_tick": 3840,
+      "end_tick": 5760,
+      "function": "движение отдельных звуков"
+    },
+    {
+      "start_tick": 5760,
+      "end_tick": 9600,
+      "function": "возврат к повторным атакам"
+    },
+    {
+      "start_tick": 9600,
+      "end_tick": 11520,
+      "function": "пауза и завершающие созвучия"
+    }
+  ],
+  "comparisons": [
+    {
+      "measure": 4,
+      "source_attacks": 31,
+      "other_attacks": 39,
+      "differences": [
+        {
+          "tick": 0,
+          "source_event": "2:1:0:0",
+          "other_event": "2:4:0:0",
+          "kind": "changed"
+        },
+        {
+          "tick": 240,
+          "source_event": null,
+          "other_event": "2:4:0:1",
+          "kind": "added"
+        },
+        {
+          "tick": 480,
+          "source_event": null,
+          "other_event": "2:4:0:2",
+          "kind": "added"
+        },
+        {
+          "tick": 720,
+          "source_event": null,
+          "other_event": "2:4:0:3",
+          "kind": "added"
+        },
+        {
+          "tick": 960,
+          "source_event": null,
+          "other_event": "2:4:0:4",
+          "kind": "added"
+        },
+        {
+          "tick": 1200,
+          "source_event": null,
+          "other_event": "2:4:0:5",
+          "kind": "added"
+        },
+        {
+          "tick": 1440,
+          "source_event": null,
+          "other_event": "2:4:0:6",
+          "kind": "added"
+        },
+        {
+          "tick": 1680,
+          "source_event": null,
+          "other_event": "2:4:0:7",
+          "kind": "added"
+        },
+        {
+          "tick": 1920,
+          "source_event": null,
+          "other_event": "2:4:0:8",
+          "kind": "added"
+        },
+        {
+          "tick": 2160,
+          "source_event": "2:1:0:2",
+          "other_event": "2:4:0:9",
+          "kind": "changed"
+        },
+        {
+          "tick": 2400,
+          "source_event": "2:1:0:3",
+          "other_event": "2:4:0:10",
+          "kind": "changed"
+        },
+        {
+          "tick": 2640,
+          "source_event": "2:1:0:4",
+          "other_event": "2:4:0:11",
+          "kind": "changed"
+        },
+        {
+          "tick": 2880,
+          "source_event": "2:1:0:5",
+          "other_event": "2:4:0:12",
+          "kind": "changed"
+        },
+        {
+          "tick": 3120,
+          "source_event": "2:1:0:6",
+          "other_event": "2:4:0:13",
+          "kind": "changed"
+        },
+        {
+          "tick": 3360,
+          "source_event": "2:1:0:7",
+          "other_event": "2:4:0:14",
+          "kind": "changed"
+        },
+        {
+          "tick": 3600,
+          "source_event": "2:1:0:8",
+          "other_event": "2:4:0:15",
+          "kind": "changed"
+        }
+      ]
+    },
+    {
+      "measure": 5,
+      "source_attacks": 31,
+      "other_attacks": 26,
+      "differences": [
+        {
+          "tick": 0,
+          "source_event": "2:1:0:0",
+          "other_event": "2:5:0:0",
+          "kind": "changed"
+        },
+        {
+          "tick": 480,
+          "source_event": null,
+          "other_event": "2:5:0:1",
+          "kind": "added"
+        },
+        {
+          "tick": 720,
+          "source_event": null,
+          "other_event": "2:5:0:2",
+          "kind": "added"
+        },
+        {
+          "tick": 960,
+          "source_event": null,
+          "other_event": "2:5:0:3",
+          "kind": "added"
+        },
+        {
+          "tick": 1200,
+          "source_event": null,
+          "other_event": "2:5:0:4",
+          "kind": "added"
+        },
+        {
+          "tick": 1440,
+          "source_event": null,
+          "other_event": "2:5:0:5",
+          "kind": "added"
+        },
+        {
+          "tick": 1680,
+          "source_event": null,
+          "other_event": "2:5:0:6",
+          "kind": "added"
+        },
+        {
+          "tick": 1920,
+          "source_event": null,
+          "other_event": "2:5:0:7",
+          "kind": "added"
+        },
+        {
+          "tick": 2160,
+          "source_event": "2:1:0:2",
+          "other_event": "2:5:0:8",
+          "kind": "changed"
+        },
+        {
+          "tick": 2400,
+          "source_event": "2:1:0:3",
+          "other_event": "2:5:0:9",
+          "kind": "changed"
+        },
+        {
+          "tick": 2640,
+          "source_event": "2:1:0:4",
+          "other_event": "2:5:0:10",
+          "kind": "changed"
+        },
+        {
+          "tick": 2880,
+          "source_event": "2:1:0:5",
+          "other_event": "2:5:0:11",
+          "kind": "changed"
+        },
+        {
+          "tick": 3840,
+          "source_event": "2:1:0:9",
+          "other_event": "2:5:0:15",
+          "kind": "changed"
+        },
+        {
+          "tick": 4080,
+          "source_event": null,
+          "other_event": "2:5:0:16",
+          "kind": "added"
+        },
+        {
+          "tick": 4320,
+          "source_event": "2:1:0:10",
+          "other_event": "2:5:0:17",
+          "kind": "changed"
+        },
+        {
+          "tick": 4560,
+          "source_event": "2:1:0:11",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 4800,
+          "source_event": "2:1:0:12",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 5040,
+          "source_event": "2:1:0:13",
+          "other_event": "2:5:0:19",
+          "kind": "changed"
+        },
+        {
+          "tick": 5280,
+          "source_event": "2:1:0:14",
+          "other_event": "2:5:0:20",
+          "kind": "changed"
+        },
+        {
+          "tick": 5520,
+          "source_event": "2:1:0:15",
+          "other_event": "2:5:0:21",
+          "kind": "changed"
+        },
+        {
+          "tick": 6000,
+          "source_event": "2:1:0:16",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 6240,
+          "source_event": "2:1:0:17",
+          "other_event": "2:5:0:23",
+          "kind": "changed"
+        },
+        {
+          "tick": 6480,
+          "source_event": "2:1:0:18",
+          "other_event": "2:5:0:24",
+          "kind": "changed"
+        },
+        {
+          "tick": 6720,
+          "source_event": "2:1:0:19",
+          "other_event": "2:5:0:25",
+          "kind": "changed"
+        },
+        {
+          "tick": 6960,
+          "source_event": null,
+          "other_event": "2:5:0:26",
+          "kind": "added"
+        },
+        {
+          "tick": 7200,
+          "source_event": "2:1:0:20",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 7440,
+          "source_event": null,
+          "other_event": "2:5:0:27",
+          "kind": "added"
+        },
+        {
+          "tick": 7680,
+          "source_event": "2:1:0:21",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 7920,
+          "source_event": "2:1:0:22",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 8160,
+          "source_event": "2:1:0:23",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 8880,
+          "source_event": "2:1:0:25",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 9120,
+          "source_event": "2:1:0:26",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 9360,
+          "source_event": "2:1:0:27",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10080,
+          "source_event": "2:1:0:29",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10320,
+          "source_event": "2:1:0:30",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10560,
+          "source_event": "2:1:0:31",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10800,
+          "source_event": "2:1:0:32",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 11280,
+          "source_event": "2:1:0:33",
+          "other_event": null,
+          "kind": "removed"
+        }
+      ]
+    },
+    {
+      "measure": 8,
+      "source_attacks": 31,
+      "other_attacks": 39,
+      "differences": [
+        {
+          "tick": 0,
+          "source_event": "2:1:0:0",
+          "other_event": "2:8:0:0",
+          "kind": "changed"
+        },
+        {
+          "tick": 240,
+          "source_event": null,
+          "other_event": "2:8:0:1",
+          "kind": "added"
+        },
+        {
+          "tick": 480,
+          "source_event": null,
+          "other_event": "2:8:0:2",
+          "kind": "added"
+        },
+        {
+          "tick": 720,
+          "source_event": null,
+          "other_event": "2:8:0:3",
+          "kind": "added"
+        },
+        {
+          "tick": 960,
+          "source_event": null,
+          "other_event": "2:8:0:4",
+          "kind": "added"
+        },
+        {
+          "tick": 1200,
+          "source_event": null,
+          "other_event": "2:8:0:5",
+          "kind": "added"
+        },
+        {
+          "tick": 1440,
+          "source_event": null,
+          "other_event": "2:8:0:6",
+          "kind": "added"
+        },
+        {
+          "tick": 1680,
+          "source_event": null,
+          "other_event": "2:8:0:7",
+          "kind": "added"
+        },
+        {
+          "tick": 1920,
+          "source_event": null,
+          "other_event": "2:8:0:8",
+          "kind": "added"
+        },
+        {
+          "tick": 2160,
+          "source_event": "2:1:0:2",
+          "other_event": "2:8:0:9",
+          "kind": "changed"
+        },
+        {
+          "tick": 2400,
+          "source_event": "2:1:0:3",
+          "other_event": "2:8:0:10",
+          "kind": "changed"
+        },
+        {
+          "tick": 2640,
+          "source_event": "2:1:0:4",
+          "other_event": "2:8:0:11",
+          "kind": "changed"
+        },
+        {
+          "tick": 2880,
+          "source_event": "2:1:0:5",
+          "other_event": "2:8:0:12",
+          "kind": "changed"
+        },
+        {
+          "tick": 3120,
+          "source_event": "2:1:0:6",
+          "other_event": "2:8:0:13",
+          "kind": "changed"
+        },
+        {
+          "tick": 3360,
+          "source_event": "2:1:0:7",
+          "other_event": "2:8:0:14",
+          "kind": "changed"
+        },
+        {
+          "tick": 3600,
+          "source_event": "2:1:0:8",
+          "other_event": "2:8:0:15",
+          "kind": "changed"
+        }
+      ]
+    },
+    {
+      "measure": 9,
+      "source_attacks": 31,
+      "other_attacks": 39,
+      "differences": [
+        {
+          "tick": 0,
+          "source_event": "2:1:0:0",
+          "other_event": "2:9:0:0",
+          "kind": "changed"
+        },
+        {
+          "tick": 240,
+          "source_event": null,
+          "other_event": "2:9:0:1",
+          "kind": "added"
+        },
+        {
+          "tick": 480,
+          "source_event": null,
+          "other_event": "2:9:0:2",
+          "kind": "added"
+        },
+        {
+          "tick": 720,
+          "source_event": null,
+          "other_event": "2:9:0:3",
+          "kind": "added"
+        },
+        {
+          "tick": 960,
+          "source_event": null,
+          "other_event": "2:9:0:4",
+          "kind": "added"
+        },
+        {
+          "tick": 1200,
+          "source_event": null,
+          "other_event": "2:9:0:5",
+          "kind": "added"
+        },
+        {
+          "tick": 1440,
+          "source_event": null,
+          "other_event": "2:9:0:6",
+          "kind": "added"
+        },
+        {
+          "tick": 1680,
+          "source_event": null,
+          "other_event": "2:9:0:7",
+          "kind": "added"
+        },
+        {
+          "tick": 1920,
+          "source_event": null,
+          "other_event": "2:9:0:8",
+          "kind": "added"
+        },
+        {
+          "tick": 2160,
+          "source_event": "2:1:0:2",
+          "other_event": "2:9:0:9",
+          "kind": "changed"
+        },
+        {
+          "tick": 2400,
+          "source_event": "2:1:0:3",
+          "other_event": "2:9:0:10",
+          "kind": "changed"
+        },
+        {
+          "tick": 2640,
+          "source_event": "2:1:0:4",
+          "other_event": "2:9:0:11",
+          "kind": "changed"
+        },
+        {
+          "tick": 2880,
+          "source_event": "2:1:0:5",
+          "other_event": "2:9:0:12",
+          "kind": "changed"
+        },
+        {
+          "tick": 3120,
+          "source_event": "2:1:0:6",
+          "other_event": "2:9:0:13",
+          "kind": "changed"
+        },
+        {
+          "tick": 3360,
+          "source_event": "2:1:0:7",
+          "other_event": "2:9:0:14",
+          "kind": "changed"
+        },
+        {
+          "tick": 3600,
+          "source_event": "2:1:0:8",
+          "other_event": "2:9:0:15",
+          "kind": "changed"
+        }
+      ]
+    },
+    {
+      "measure": 12,
+      "source_attacks": 31,
+      "other_attacks": 33,
+      "differences": [
+        {
+          "tick": 0,
+          "source_event": "2:1:0:0",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 1440,
+          "source_event": null,
+          "other_event": "2:12:0:6",
+          "kind": "added"
+        },
+        {
+          "tick": 1680,
+          "source_event": null,
+          "other_event": "2:12:0:7",
+          "kind": "added"
+        },
+        {
+          "tick": 1920,
+          "source_event": null,
+          "other_event": "2:12:0:8",
+          "kind": "added"
+        },
+        {
+          "tick": 2160,
+          "source_event": "2:1:0:2",
+          "other_event": "2:12:0:9",
+          "kind": "changed"
+        },
+        {
+          "tick": 2400,
+          "source_event": "2:1:0:3",
+          "other_event": "2:12:0:10",
+          "kind": "changed"
+        },
+        {
+          "tick": 2640,
+          "source_event": "2:1:0:4",
+          "other_event": "2:12:0:11",
+          "kind": "changed"
+        },
+        {
+          "tick": 2880,
+          "source_event": "2:1:0:5",
+          "other_event": "2:12:0:12",
+          "kind": "changed"
+        },
+        {
+          "tick": 3120,
+          "source_event": "2:1:0:6",
+          "other_event": "2:12:0:13",
+          "kind": "changed"
+        },
+        {
+          "tick": 3360,
+          "source_event": "2:1:0:7",
+          "other_event": "2:12:0:14",
+          "kind": "changed"
+        },
+        {
+          "tick": 3600,
+          "source_event": "2:1:0:8",
+          "other_event": "2:12:0:15",
+          "kind": "changed"
+        }
+      ]
+    },
+    {
+      "measure": 13,
+      "source_attacks": 31,
+      "other_attacks": 26,
+      "differences": [
+        {
+          "tick": 0,
+          "source_event": "2:1:0:0",
+          "other_event": "2:13:0:0",
+          "kind": "changed"
+        },
+        {
+          "tick": 480,
+          "source_event": null,
+          "other_event": "2:13:0:1",
+          "kind": "added"
+        },
+        {
+          "tick": 720,
+          "source_event": null,
+          "other_event": "2:13:0:2",
+          "kind": "added"
+        },
+        {
+          "tick": 960,
+          "source_event": null,
+          "other_event": "2:13:0:3",
+          "kind": "added"
+        },
+        {
+          "tick": 1200,
+          "source_event": null,
+          "other_event": "2:13:0:4",
+          "kind": "added"
+        },
+        {
+          "tick": 1440,
+          "source_event": null,
+          "other_event": "2:13:0:5",
+          "kind": "added"
+        },
+        {
+          "tick": 1680,
+          "source_event": null,
+          "other_event": "2:13:0:6",
+          "kind": "added"
+        },
+        {
+          "tick": 1920,
+          "source_event": null,
+          "other_event": "2:13:0:7",
+          "kind": "added"
+        },
+        {
+          "tick": 2160,
+          "source_event": "2:1:0:2",
+          "other_event": "2:13:0:8",
+          "kind": "changed"
+        },
+        {
+          "tick": 2400,
+          "source_event": "2:1:0:3",
+          "other_event": "2:13:0:9",
+          "kind": "changed"
+        },
+        {
+          "tick": 2640,
+          "source_event": "2:1:0:4",
+          "other_event": "2:13:0:10",
+          "kind": "changed"
+        },
+        {
+          "tick": 2880,
+          "source_event": "2:1:0:5",
+          "other_event": "2:13:0:11",
+          "kind": "changed"
+        },
+        {
+          "tick": 3840,
+          "source_event": "2:1:0:9",
+          "other_event": "2:13:0:15",
+          "kind": "changed"
+        },
+        {
+          "tick": 4080,
+          "source_event": null,
+          "other_event": "2:13:0:16",
+          "kind": "added"
+        },
+        {
+          "tick": 4320,
+          "source_event": "2:1:0:10",
+          "other_event": "2:13:0:17",
+          "kind": "changed"
+        },
+        {
+          "tick": 4560,
+          "source_event": "2:1:0:11",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 4800,
+          "source_event": "2:1:0:12",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 5040,
+          "source_event": "2:1:0:13",
+          "other_event": "2:13:0:19",
+          "kind": "changed"
+        },
+        {
+          "tick": 5280,
+          "source_event": "2:1:0:14",
+          "other_event": "2:13:0:20",
+          "kind": "changed"
+        },
+        {
+          "tick": 5520,
+          "source_event": "2:1:0:15",
+          "other_event": "2:13:0:21",
+          "kind": "changed"
+        },
+        {
+          "tick": 6000,
+          "source_event": "2:1:0:16",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 6240,
+          "source_event": "2:1:0:17",
+          "other_event": "2:13:0:23",
+          "kind": "changed"
+        },
+        {
+          "tick": 6480,
+          "source_event": "2:1:0:18",
+          "other_event": "2:13:0:24",
+          "kind": "changed"
+        },
+        {
+          "tick": 6720,
+          "source_event": "2:1:0:19",
+          "other_event": "2:13:0:25",
+          "kind": "changed"
+        },
+        {
+          "tick": 6960,
+          "source_event": null,
+          "other_event": "2:13:0:26",
+          "kind": "added"
+        },
+        {
+          "tick": 7200,
+          "source_event": "2:1:0:20",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 7440,
+          "source_event": null,
+          "other_event": "2:13:0:27",
+          "kind": "added"
+        },
+        {
+          "tick": 7680,
+          "source_event": "2:1:0:21",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 7920,
+          "source_event": "2:1:0:22",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 8160,
+          "source_event": "2:1:0:23",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 8880,
+          "source_event": "2:1:0:25",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 9120,
+          "source_event": "2:1:0:26",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 9360,
+          "source_event": "2:1:0:27",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10080,
+          "source_event": "2:1:0:29",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10320,
+          "source_event": "2:1:0:30",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10560,
+          "source_event": "2:1:0:31",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10800,
+          "source_event": "2:1:0:32",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 11280,
+          "source_event": "2:1:0:33",
+          "other_event": null,
+          "kind": "removed"
+        }
+      ]
+    },
+    {
+      "measure": 16,
+      "source_attacks": 31,
+      "other_attacks": 39,
+      "differences": [
+        {
+          "tick": 0,
+          "source_event": "2:1:0:0",
+          "other_event": "2:16:0:0",
+          "kind": "changed"
+        },
+        {
+          "tick": 240,
+          "source_event": null,
+          "other_event": "2:16:0:1",
+          "kind": "added"
+        },
+        {
+          "tick": 480,
+          "source_event": null,
+          "other_event": "2:16:0:2",
+          "kind": "added"
+        },
+        {
+          "tick": 720,
+          "source_event": null,
+          "other_event": "2:16:0:3",
+          "kind": "added"
+        },
+        {
+          "tick": 960,
+          "source_event": null,
+          "other_event": "2:16:0:4",
+          "kind": "added"
+        },
+        {
+          "tick": 1200,
+          "source_event": null,
+          "other_event": "2:16:0:5",
+          "kind": "added"
+        },
+        {
+          "tick": 1440,
+          "source_event": null,
+          "other_event": "2:16:0:6",
+          "kind": "added"
+        },
+        {
+          "tick": 1680,
+          "source_event": null,
+          "other_event": "2:16:0:7",
+          "kind": "added"
+        },
+        {
+          "tick": 1920,
+          "source_event": null,
+          "other_event": "2:16:0:8",
+          "kind": "added"
+        },
+        {
+          "tick": 2160,
+          "source_event": "2:1:0:2",
+          "other_event": "2:16:0:9",
+          "kind": "changed"
+        },
+        {
+          "tick": 2400,
+          "source_event": "2:1:0:3",
+          "other_event": "2:16:0:10",
+          "kind": "changed"
+        },
+        {
+          "tick": 2640,
+          "source_event": "2:1:0:4",
+          "other_event": "2:16:0:11",
+          "kind": "changed"
+        },
+        {
+          "tick": 2880,
+          "source_event": "2:1:0:5",
+          "other_event": "2:16:0:12",
+          "kind": "changed"
+        },
+        {
+          "tick": 3120,
+          "source_event": "2:1:0:6",
+          "other_event": "2:16:0:13",
+          "kind": "changed"
+        },
+        {
+          "tick": 3360,
+          "source_event": "2:1:0:7",
+          "other_event": "2:16:0:14",
+          "kind": "changed"
+        },
+        {
+          "tick": 3600,
+          "source_event": "2:1:0:8",
+          "other_event": "2:16:0:15",
+          "kind": "changed"
+        }
+      ]
+    },
+    {
+      "measure": 17,
+      "source_attacks": 31,
+      "other_attacks": 23,
+      "differences": [
+        {
+          "tick": 0,
+          "source_event": "2:1:0:0",
+          "other_event": "2:17:0:0",
+          "kind": "changed"
+        },
+        {
+          "tick": 480,
+          "source_event": null,
+          "other_event": "2:17:0:1",
+          "kind": "added"
+        },
+        {
+          "tick": 720,
+          "source_event": null,
+          "other_event": "2:17:0:2",
+          "kind": "added"
+        },
+        {
+          "tick": 960,
+          "source_event": null,
+          "other_event": "2:17:0:3",
+          "kind": "added"
+        },
+        {
+          "tick": 1200,
+          "source_event": null,
+          "other_event": "2:17:0:4",
+          "kind": "added"
+        },
+        {
+          "tick": 1440,
+          "source_event": null,
+          "other_event": "2:17:0:5",
+          "kind": "added"
+        },
+        {
+          "tick": 1680,
+          "source_event": null,
+          "other_event": "2:17:0:6",
+          "kind": "added"
+        },
+        {
+          "tick": 2160,
+          "source_event": "2:1:0:2",
+          "other_event": "2:17:0:7",
+          "kind": "changed"
+        },
+        {
+          "tick": 2400,
+          "source_event": "2:1:0:3",
+          "other_event": "2:17:0:8",
+          "kind": "changed"
+        },
+        {
+          "tick": 2640,
+          "source_event": "2:1:0:4",
+          "other_event": "2:17:0:9",
+          "kind": "changed"
+        },
+        {
+          "tick": 2880,
+          "source_event": "2:1:0:5",
+          "other_event": "2:17:0:10",
+          "kind": "changed"
+        },
+        {
+          "tick": 3120,
+          "source_event": "2:1:0:6",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 3360,
+          "source_event": "2:1:0:7",
+          "other_event": "2:17:0:11",
+          "kind": "changed"
+        },
+        {
+          "tick": 3600,
+          "source_event": "2:1:0:8",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 3840,
+          "source_event": "2:1:0:9",
+          "other_event": "2:17:0:12",
+          "kind": "changed"
+        },
+        {
+          "tick": 4080,
+          "source_event": null,
+          "other_event": "2:17:0:13",
+          "kind": "added"
+        },
+        {
+          "tick": 4320,
+          "source_event": "2:1:0:10",
+          "other_event": "2:17:0:14",
+          "kind": "changed"
+        },
+        {
+          "tick": 4560,
+          "source_event": "2:1:0:11",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 4800,
+          "source_event": "2:1:0:12",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 5040,
+          "source_event": "2:1:0:13",
+          "other_event": "2:17:0:16",
+          "kind": "changed"
+        },
+        {
+          "tick": 5280,
+          "source_event": "2:1:0:14",
+          "other_event": "2:17:0:17",
+          "kind": "changed"
+        },
+        {
+          "tick": 5520,
+          "source_event": "2:1:0:15",
+          "other_event": "2:17:0:18",
+          "kind": "changed"
+        },
+        {
+          "tick": 6000,
+          "source_event": "2:1:0:16",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 6240,
+          "source_event": "2:1:0:17",
+          "other_event": "2:17:0:20",
+          "kind": "changed"
+        },
+        {
+          "tick": 6480,
+          "source_event": "2:1:0:18",
+          "other_event": "2:17:0:21",
+          "kind": "changed"
+        },
+        {
+          "tick": 6720,
+          "source_event": "2:1:0:19",
+          "other_event": "2:17:0:22",
+          "kind": "changed"
+        },
+        {
+          "tick": 6960,
+          "source_event": null,
+          "other_event": "2:17:0:23",
+          "kind": "added"
+        },
+        {
+          "tick": 7200,
+          "source_event": "2:1:0:20",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 7440,
+          "source_event": null,
+          "other_event": "2:17:0:24",
+          "kind": "added"
+        },
+        {
+          "tick": 7680,
+          "source_event": "2:1:0:21",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 7920,
+          "source_event": "2:1:0:22",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 8160,
+          "source_event": "2:1:0:23",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 8880,
+          "source_event": "2:1:0:25",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 9120,
+          "source_event": "2:1:0:26",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 9360,
+          "source_event": "2:1:0:27",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10080,
+          "source_event": "2:1:0:29",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10320,
+          "source_event": "2:1:0:30",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10560,
+          "source_event": "2:1:0:31",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 10800,
+          "source_event": "2:1:0:32",
+          "other_event": null,
+          "kind": "removed"
+        },
+        {
+          "tick": 11280,
+          "source_event": "2:1:0:33",
+          "other_event": null,
+          "kind": "removed"
+        }
+      ]
+    }
+  ],
+  "classification": "analytical interpretation",
+  "ensemble_context": "ensemble-context.json"
+}

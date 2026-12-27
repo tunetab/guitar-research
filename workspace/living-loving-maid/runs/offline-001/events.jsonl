@@ -1,0 +1,1 @@
+{"id": "offline-artifact-validated", "runId": "offline-001", "timestamp": "2026-12-27T08:14:10.434971+00:00", "type": "ARTIFACT_CREATED", "payload": {"artifact": "lesson.json", "validation": "Lesson.model_validate_json passed", "mode": "offline_research", "note": "Artifact log records validation at publication; earlier authoring and tool operations were not timestamped."}}

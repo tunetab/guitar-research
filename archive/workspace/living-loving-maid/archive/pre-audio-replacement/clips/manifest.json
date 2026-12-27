@@ -1,0 +1,35 @@
+{
+  "source_sha256": "7e947f854b915b8ebe893e5d2958622263622b1742042962e4b497c32fa5d7c4",
+  "catalog_sha256": "55570489c3ac25da9abfdf49a8ecf56dca11862012364cb343b00a82882595d8",
+  "status": "unverified_candidate",
+  "clips": {
+    "riff": {
+      "file": "riff.wav",
+      "start_seconds": 2.06,
+      "end_seconds": 11.53,
+      "occurrence": 1,
+      "status": "unverified_candidate"
+    },
+    "rhythm": {
+      "file": "rhythm.wav",
+      "start_seconds": 21.0,
+      "end_seconds": 30.47,
+      "occurrence": 1,
+      "status": "unverified_candidate"
+    },
+    "solo-a": {
+      "file": "solo-a.wav",
+      "start_seconds": 85.712,
+      "end_seconds": 95.182,
+      "occurrence": 1,
+      "status": "unverified_candidate"
+    },
+    "solo-b": {
+      "file": "solo-b.wav",
+      "start_seconds": 95.182,
+      "end_seconds": 98.338,
+      "occurrence": 1,
+      "status": "unverified_candidate"
+    }
+  }
+}

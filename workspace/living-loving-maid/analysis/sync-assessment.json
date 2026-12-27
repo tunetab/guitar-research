@@ -1,0 +1,94 @@
+{
+  "status": "unverified",
+  "audio_sha256": "18bf614036fedbcf703ab0714bfbc91ccab76aa6d0d44ef3daf24df6edb642fb",
+  "score_sha256": "dc31a60ee57c6638e8bb544231d6195d04c67037566b4a7bb7307d54731adf99",
+  "written_measures": 19,
+  "playback_visits": 29,
+  "unfolded_ticks": 185520,
+  "score_initial_bpm": 72,
+  "global_candidate": {
+    "scale": 0.95,
+    "offset_seconds": 1.7400000000000033,
+    "fit": 0.3134969404985673
+  },
+  "windows": [
+    {
+      "window_start_seconds": 2.0,
+      "residual_lag_seconds": 0.98,
+      "peak_correlation": 0.423,
+      "alternative_peak": 0.415
+    },
+    {
+      "window_start_seconds": 14.0,
+      "residual_lag_seconds": -1.0,
+      "peak_correlation": 0.411,
+      "alternative_peak": 0.364
+    },
+    {
+      "window_start_seconds": 26.0,
+      "residual_lag_seconds": 1.0,
+      "peak_correlation": 0.327,
+      "alternative_peak": 0.291
+    },
+    {
+      "window_start_seconds": 38.0,
+      "residual_lag_seconds": 0.42,
+      "peak_correlation": 0.512,
+      "alternative_peak": 0.509
+    },
+    {
+      "window_start_seconds": 50.0,
+      "residual_lag_seconds": -0.94,
+      "peak_correlation": 0.273,
+      "alternative_peak": 0.257
+    },
+    {
+      "window_start_seconds": 62.0,
+      "residual_lag_seconds": 0.04,
+      "peak_correlation": 0.338,
+      "alternative_peak": 0.306
+    },
+    {
+      "window_start_seconds": 74.0,
+      "residual_lag_seconds": -0.96,
+      "peak_correlation": 0.158,
+      "alternative_peak": 0.148
+    },
+    {
+      "window_start_seconds": 86.0,
+      "residual_lag_seconds": -0.74,
+      "peak_correlation": 0.248,
+      "alternative_peak": 0.219
+    },
+    {
+      "window_start_seconds": 98.0,
+      "residual_lag_seconds": -0.56,
+      "peak_correlation": 0.361,
+      "alternative_peak": 0.341
+    },
+    {
+      "window_start_seconds": 110.0,
+      "residual_lag_seconds": -0.42,
+      "peak_correlation": 0.504,
+      "alternative_peak": 0.489
+    },
+    {
+      "window_start_seconds": 122.0,
+      "residual_lag_seconds": -0.62,
+      "peak_correlation": 0.065,
+      "alternative_peak": 0.055
+    },
+    {
+      "window_start_seconds": 134.0,
+      "residual_lag_seconds": 0.8,
+      "peak_correlation": 0.413,
+      "alternative_peak": 0.387
+    }
+  ],
+  "limitations": [
+    "Drum-onset correlation can match periodic patterns at wrong bars.",
+    "Local peaks are uncalibrated; no guitar or song-form alignment is verified.",
+    "Constant score tempo assumed; alternate endings and nested repeats rejected.",
+    "Manual anchor validation is required before publishing audio ranges."
+  ]
+}

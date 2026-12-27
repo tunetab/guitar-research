@@ -1,3 +1,7 @@
-# Local workspace
+# Рабочие данные уроков
 
-Private source files and generated research runs live here. Contents are ignored by Git. Supply your own GP3 and MP3 paths to the research import command. Never commit source music.
+Здесь хранятся актуальные структурированные данные уроков и результаты анализа.
+Исторические эксперименты находятся в `archive/workspace/`.
+
+Исходные MP3 и GP3 двух исследовательских уроков включены в Git по отдельным исключениям. Остальные записи и аудиорендеры исключены.
+Для воспроизведения нужно предоставить исходные файлы отдельно. Секреты в Git не добавляются.

@@ -1,0 +1,74 @@
+{
+  "fingerprint": "f6110f71c1a0d870f84bcc746653ff46ad584544d05d2e123e206daebbf9b2f3",
+  "result": {
+    "summary": "Во вступлении одна гитара держит частые ровные удары, вторая вступает после паузы. В куплетной части попробуй услышать, как меняется плотность созвучий, а в двух соло сравни длину реплик. Карта охватывает все 130 написанных тактов Lead и обеих ритм-гитар. Разделы названы по меткам GP3. Каждый пример звучит при учебных 118 уд/мин. В финале партитуры есть альтернативные окончания и переход к 100 уд/мин. Слушай полную запись отдельно: границы тактов на MP3 не сверены.",
+    "fragments": [
+      {
+        "id": "intro-weave",
+        "track_id": "2",
+        "start_measure": 1,
+        "end_measure": 2,
+        "title": "Вступление · рисунок меняет высоту",
+        "role": "riff"
+      },
+      {
+        "id": "lead-entry",
+        "track_id": "1",
+        "start_measure": 4,
+        "end_measure": 5,
+        "title": "Вступление · дождаться своей реплики",
+        "role": "melody"
+      },
+      {
+        "id": "verse-grip",
+        "track_id": "2",
+        "start_measure": 25,
+        "end_measure": 26,
+        "title": "Куплет · одна форма, разная плотность",
+        "role": "chords"
+      },
+      {
+        "id": "double-register",
+        "track_id": "3",
+        "start_measure": 44,
+        "end_measure": 44,
+        "title": "Ритмический дубль · ответ наверху",
+        "role": "phrase"
+      },
+      {
+        "id": "solo-space",
+        "track_id": "1",
+        "start_measure": 64,
+        "end_measure": 65,
+        "title": "Первое соло · звук, лига и воздух",
+        "role": "melody"
+      },
+      {
+        "id": "late-bends",
+        "track_id": "1",
+        "start_measure": 124,
+        "end_measure": 124,
+        "title": "Второе соло · одна позиция, разные подтяжки",
+        "role": "phrase"
+      },
+      {
+        "id": "ending",
+        "track_id": "2",
+        "start_measure": 129,
+        "end_measure": 130,
+        "title": "Окончание · открытые струны и последний удар",
+        "role": "chords"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "model": "gpt-6.2-astra",
+      "execution": "offline_codex_subagent_authorship",
+      "input_tokens": null,
+      "output_tokens": null,
+      "cost": null,
+      "external_api_calls": 0
+    }
+  ]
+}

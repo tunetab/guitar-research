@@ -5,6 +5,7 @@ services:
     build: ./backend
     environment:
       GUITAR_LAB_RESEARCH_DIR: /workspace
+      GUITAR_LAB_IMPROVISATION_PROMPT: /workspace/prompts/improvisation-mentor.md
     volumes:
       - type: bind
         source: ${GUITAR_LAB_WORKSPACE:-./workspace/living-loving-maid}

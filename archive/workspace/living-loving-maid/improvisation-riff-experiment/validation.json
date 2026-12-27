@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "id": "original",
+      "errors": [],
+      "max_suggested_span": 3,
+      "finger_review_count": 0
+    },
+    {
+      "id": "melodic-hook",
+      "errors": [],
+      "max_suggested_span": 3,
+      "finger_review_count": 0
+    },
+    {
+      "id": "blues-variation",
+      "errors": [],
+      "max_suggested_span": 3,
+      "finger_review_count": 0
+    },
+    {
+      "id": "chord-embellishment",
+      "errors": [],
+      "max_suggested_span": 3,
+      "finger_review_count": 0
+    },
+    {
+      "id": "rhythmic-variation",
+      "errors": [],
+      "max_suggested_span": 3,
+      "finger_review_count": 0
+    },
+    {
+      "id": "free-variation",
+      "errors": [],
+      "max_suggested_span": 3,
+      "finger_review_count": 0
+    }
+  ],
+  "elapsed_seconds": 1.4044447500491515,
+  "visits": 29,
+  "sample_rate": 22050,
+  "limitations": [
+    "Finger assignments are heuristic.",
+    "Synth uses simplified plucked tones and noise; effects are not fully rendered.",
+    "No audio-to-score alignment or human listening validation."
+  ]
+}

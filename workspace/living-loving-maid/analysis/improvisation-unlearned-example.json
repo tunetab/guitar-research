@@ -1,0 +1,6585 @@
+{
+  "id": "f072f55686bc8a65",
+  "track_id": "3",
+  "kind": "chords",
+  "coverage": "unlearned",
+  "fragment_id": null,
+  "measures": [
+    2
+  ],
+  "needs_study": true,
+  "analysis": {
+    "duration_ticks": 11520,
+    "bars": [
+      {
+        "measure": 2,
+        "start": 0,
+        "end": 11520,
+        "meter": [
+          6,
+          2
+        ]
+      }
+    ],
+    "center": "A",
+    "center_status": "hypothesis",
+    "scales": [
+      {
+        "name": "A · миксолидийский лад",
+        "root": "A",
+        "root_pc": 9,
+        "intervals": [
+          0,
+          2,
+          4,
+          5,
+          7,
+          9,
+          10
+        ],
+        "notes": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#",
+          "G"
+        ],
+        "degrees": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "♭7"
+        ],
+        "coverage": 1.0,
+        "reason": "Сопоставление высот участка с басом и созвучиями. Проверяй дополнительные звуки в момент смены гармонии."
+      },
+      {
+        "name": "A · мажор",
+        "root": "A",
+        "root_pc": 9,
+        "intervals": [
+          0,
+          2,
+          4,
+          5,
+          7,
+          9,
+          11
+        ],
+        "notes": [
+          "A",
+          "B",
+          "C#",
+          "D",
+          "E",
+          "F#",
+          "G#"
+        ],
+        "degrees": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "coverage": 1.0,
+        "reason": "Сопоставление высот участка с басом и созвучиями. Проверяй дополнительные звуки в момент смены гармонии."
+      },
+      {
+        "name": "D · мажор",
+        "root": "D",
+        "root_pc": 2,
+        "intervals": [
+          0,
+          2,
+          4,
+          5,
+          7,
+          9,
+          11
+        ],
+        "notes": [
+          "D",
+          "E",
+          "F#",
+          "G",
+          "A",
+          "B",
+          "C#"
+        ],
+        "degrees": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "coverage": 1.0,
+        "reason": "Сопоставление высот участка с басом и созвучиями. Проверяй дополнительные звуки в момент смены гармонии."
+      },
+      {
+        "name": "Локальный словарь",
+        "root": "A",
+        "root_pc": 9,
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "F#",
+          "A"
+        ],
+        "degrees": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "1"
+        ],
+        "intervals": [
+          4,
+          5,
+          7,
+          9,
+          0
+        ],
+        "reason": "Высоты непосредственно встречаются в выбранной партии."
+      }
+    ],
+    "boards": [
+      {
+        "scale": "A · миксолидийский лад",
+        "range": [
+          0,
+          4
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 0,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 3,
+            "midi": 67,
+            "name": "G4",
+            "degree": "♭7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 0,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 2,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 2,
+            "fret": 3,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 0,
+            "midi": 55,
+            "name": "G3",
+            "degree": "♭7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 2,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 4,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 0,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 2,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 4,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 0,
+            "midi": 45,
+            "name": "A2",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 2,
+            "midi": 47,
+            "name": "B2",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 0,
+            "midi": 40,
+            "name": "E2",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 2,
+            "midi": 42,
+            "name": "F#2",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 3,
+            "midi": 43,
+            "name": "G2",
+            "degree": "♭7",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "A · миксолидийский лад",
+        "range": [
+          4,
+          9
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 5,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 7,
+            "midi": 71,
+            "name": "B4",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 9,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 5,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 7,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 2,
+            "fret": 8,
+            "midi": 67,
+            "name": "G4",
+            "degree": "♭7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 4,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 6,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 7,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 9,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 4,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 5,
+            "midi": 55,
+            "name": "G3",
+            "degree": "♭7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 9,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 9,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "name": "A2",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 7,
+            "midi": 47,
+            "name": "B2",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 9,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "A · миксолидийский лад",
+        "range": [
+          9,
+          14
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 9,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 10,
+            "midi": 74,
+            "name": "D5",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 12,
+            "midi": 76,
+            "name": "E5",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 14,
+            "midi": 78,
+            "name": "F#5",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 10,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 12,
+            "midi": 71,
+            "name": "B4",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 14,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 9,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 11,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 12,
+            "midi": 67,
+            "name": "G4",
+            "degree": "♭7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 14,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 9,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 11,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 12,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 14,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 5,
+            "fret": 9,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 10,
+            "midi": 55,
+            "name": "G3",
+            "degree": "♭7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 12,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 14,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 9,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 10,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 12,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 14,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "A · мажор",
+        "range": [
+          0,
+          4
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 0,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 4,
+            "midi": 68,
+            "name": "G#4",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 0,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 2,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 2,
+            "fret": 3,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 1,
+            "midi": 56,
+            "name": "G#3",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 2,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 4,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 0,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 2,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 4,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 0,
+            "midi": 45,
+            "name": "A2",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 2,
+            "midi": 47,
+            "name": "B2",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 0,
+            "midi": 40,
+            "name": "E2",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 2,
+            "midi": 42,
+            "name": "F#2",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 4,
+            "midi": 44,
+            "name": "G#2",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "A · мажор",
+        "range": [
+          4,
+          9
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 4,
+            "midi": 68,
+            "name": "G#4",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 5,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 7,
+            "midi": 71,
+            "name": "B4",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 9,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 5,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 7,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 2,
+            "fret": 9,
+            "midi": 68,
+            "name": "G#4",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 4,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 6,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 7,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 9,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 4,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 6,
+            "midi": 56,
+            "name": "G#3",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 9,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 9,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 4,
+            "midi": 44,
+            "name": "G#2",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "name": "A2",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 7,
+            "midi": 47,
+            "name": "B2",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 9,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "A · мажор",
+        "range": [
+          9,
+          14
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 9,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 10,
+            "midi": 74,
+            "name": "D5",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 12,
+            "midi": 76,
+            "name": "E5",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 14,
+            "midi": 78,
+            "name": "F#5",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 9,
+            "midi": 68,
+            "name": "G#4",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 10,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 12,
+            "midi": 71,
+            "name": "B4",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 14,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 9,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 11,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 13,
+            "midi": 68,
+            "name": "G#4",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 14,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 9,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 11,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 12,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 14,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 5,
+            "fret": 9,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 11,
+            "midi": 56,
+            "name": "G#3",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 12,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 14,
+            "midi": 59,
+            "name": "B3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 9,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 10,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 12,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 14,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "D · мажор",
+        "range": [
+          0,
+          4
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 0,
+            "midi": 64,
+            "name": "E4",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 3,
+            "midi": 67,
+            "name": "G4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 0,
+            "midi": 59,
+            "name": "B3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 2,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "7",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 2,
+            "fret": 3,
+            "midi": 62,
+            "name": "D4",
+            "degree": "1",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 0,
+            "midi": 55,
+            "name": "G3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 2,
+            "midi": 57,
+            "name": "A3",
+            "degree": "5",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 4,
+            "midi": 59,
+            "name": "B3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 0,
+            "midi": 50,
+            "name": "D3",
+            "degree": "1",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 2,
+            "midi": 52,
+            "name": "E3",
+            "degree": "2",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 4,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 0,
+            "midi": 45,
+            "name": "A2",
+            "degree": "5",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 2,
+            "midi": 47,
+            "name": "B2",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 0,
+            "midi": 40,
+            "name": "E2",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 2,
+            "midi": 42,
+            "name": "F#2",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 3,
+            "midi": 43,
+            "name": "G2",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "D · мажор",
+        "range": [
+          4,
+          9
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 5,
+            "midi": 69,
+            "name": "A4",
+            "degree": "5",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 7,
+            "midi": 71,
+            "name": "B4",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 9,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 5,
+            "midi": 64,
+            "name": "E4",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 7,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "3",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 2,
+            "fret": 8,
+            "midi": 67,
+            "name": "G4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 4,
+            "midi": 59,
+            "name": "B3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 6,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 7,
+            "midi": 62,
+            "name": "D4",
+            "degree": "1",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 9,
+            "midi": 64,
+            "name": "E4",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 4,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 5,
+            "midi": 55,
+            "name": "G3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "name": "A3",
+            "degree": "5",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 9,
+            "midi": 59,
+            "name": "B3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "name": "D3",
+            "degree": "1",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "name": "E3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 9,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "name": "A2",
+            "degree": "5",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 7,
+            "midi": 47,
+            "name": "B2",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 9,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "D · мажор",
+        "range": [
+          9,
+          14
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 9,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 10,
+            "midi": 74,
+            "name": "D5",
+            "degree": "1",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 12,
+            "midi": 76,
+            "name": "E5",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 14,
+            "midi": 78,
+            "name": "F#5",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 10,
+            "midi": 69,
+            "name": "A4",
+            "degree": "5",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 12,
+            "midi": 71,
+            "name": "B4",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 14,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "7",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 9,
+            "midi": 64,
+            "name": "E4",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 11,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 12,
+            "midi": 67,
+            "name": "G4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 14,
+            "midi": 69,
+            "name": "A4",
+            "degree": "5",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 9,
+            "midi": 59,
+            "name": "B3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 11,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 12,
+            "midi": 62,
+            "name": "D4",
+            "degree": "1",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 14,
+            "midi": 64,
+            "name": "E4",
+            "degree": "2",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 5,
+            "fret": 9,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 10,
+            "midi": 55,
+            "name": "G3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 12,
+            "midi": 57,
+            "name": "A3",
+            "degree": "5",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 14,
+            "midi": 59,
+            "name": "B3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 9,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "7",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 10,
+            "midi": 50,
+            "name": "D3",
+            "degree": "1",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 12,
+            "midi": 52,
+            "name": "E3",
+            "degree": "2",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 14,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "Локальный словарь",
+        "range": [
+          0,
+          4
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 0,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 2,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 2,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 2,
+            "fret": 3,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 2,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 0,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 2,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 4,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 0,
+            "midi": 45,
+            "name": "A2",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 0,
+            "midi": 40,
+            "name": "E2",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 2,
+            "midi": 42,
+            "name": "F#2",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "Локальный словарь",
+        "range": [
+          4,
+          9
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 5,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 9,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 5,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 7,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 6,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 7,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 9,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 4,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 9,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "name": "A2",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 9,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      },
+      {
+        "scale": "Локальный словарь",
+        "range": [
+          9,
+          14
+        ],
+        "positions": [
+          {
+            "string": 1,
+            "fret": 9,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 10,
+            "midi": 74,
+            "name": "D5",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 12,
+            "midi": 76,
+            "name": "E5",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 1,
+            "fret": 14,
+            "midi": 78,
+            "name": "F#5",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 10,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 2,
+            "fret": 14,
+            "midi": 73,
+            "name": "C#5",
+            "degree": "3",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 3,
+            "fret": 9,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 11,
+            "midi": 66,
+            "name": "F#4",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 3,
+            "fret": 14,
+            "midi": 69,
+            "name": "A4",
+            "degree": "1",
+            "role": "anchor",
+            "source": true
+          },
+          {
+            "string": 4,
+            "fret": 11,
+            "midi": 61,
+            "name": "C#4",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 12,
+            "midi": 62,
+            "name": "D4",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 4,
+            "fret": 14,
+            "midi": 64,
+            "name": "E4",
+            "degree": "5",
+            "role": "chord",
+            "source": true
+          },
+          {
+            "string": 5,
+            "fret": 9,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 5,
+            "fret": 12,
+            "midi": 57,
+            "name": "A3",
+            "degree": "1",
+            "role": "anchor",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 9,
+            "midi": 49,
+            "name": "C#3",
+            "degree": "3",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 10,
+            "midi": 50,
+            "name": "D3",
+            "degree": "4",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 12,
+            "midi": 52,
+            "name": "E3",
+            "degree": "5",
+            "role": "chord",
+            "source": false
+          },
+          {
+            "string": 6,
+            "fret": 14,
+            "midi": 54,
+            "name": "F#3",
+            "degree": "6",
+            "role": "chord",
+            "source": false
+          }
+        ]
+      }
+    ],
+    "harmony": [
+      {
+        "start": 0,
+        "end": 960,
+        "chord": "D",
+        "bass": "D",
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 960,
+        "end": 1200,
+        "chord": "D",
+        "bass": "G",
+        "notes": [
+          "D",
+          "F#",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "start": 1200,
+        "end": 1440,
+        "chord": null,
+        "bass": "A",
+        "notes": [
+          "A"
+        ]
+      },
+      {
+        "start": 1440,
+        "end": 1920,
+        "chord": "D",
+        "bass": "D",
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 1920,
+        "end": 2160,
+        "chord": null,
+        "bass": "D",
+        "notes": [
+          "D"
+        ]
+      },
+      {
+        "start": 2160,
+        "end": 2640,
+        "chord": "D",
+        "bass": "G",
+        "notes": [
+          "D",
+          "F#",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "start": 2640,
+        "end": 2880,
+        "chord": "D",
+        "bass": "G#",
+        "notes": [
+          "D",
+          "F#",
+          "G#",
+          "A"
+        ]
+      },
+      {
+        "start": 2880,
+        "end": 3120,
+        "chord": "D",
+        "bass": "A",
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 3120,
+        "end": 3360,
+        "chord": "D",
+        "bass": "E",
+        "notes": [
+          "D",
+          "E",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 3360,
+        "end": 3600,
+        "chord": "D",
+        "bass": "D",
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 3600,
+        "end": 3840,
+        "chord": "D#dim",
+        "bass": "D#",
+        "notes": [
+          "D",
+          "D#",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 3840,
+        "end": 4320,
+        "chord": "A",
+        "bass": "A",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 4320,
+        "end": 4560,
+        "chord": "A",
+        "bass": "A",
+        "notes": [
+          "C#",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 4560,
+        "end": 5040,
+        "chord": "A",
+        "bass": "A",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 5040,
+        "end": 5280,
+        "chord": null,
+        "bass": "A",
+        "notes": [
+          "A"
+        ]
+      },
+      {
+        "start": 5280,
+        "end": 5520,
+        "chord": "A",
+        "bass": "A",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 5520,
+        "end": 5640,
+        "chord": "A",
+        "bass": null,
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 5640,
+        "end": 5760,
+        "chord": "F#m",
+        "bass": "F#",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 5760,
+        "end": 5880,
+        "chord": null,
+        "bass": "F#",
+        "notes": [
+          "F#"
+        ]
+      },
+      {
+        "start": 5880,
+        "end": 6000,
+        "chord": null,
+        "bass": "G",
+        "notes": [
+          "G"
+        ]
+      },
+      {
+        "start": 6000,
+        "end": 6120,
+        "chord": "C#dim",
+        "bass": "G",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "start": 6120,
+        "end": 6240,
+        "chord": "A",
+        "bass": null,
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 6240,
+        "end": 6720,
+        "chord": "A",
+        "bass": "E",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 6720,
+        "end": 6960,
+        "chord": "A",
+        "bass": null,
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 6960,
+        "end": 7200,
+        "chord": "A",
+        "bass": "D",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 7200,
+        "end": 7440,
+        "chord": "A",
+        "bass": "A",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 7440,
+        "end": 7680,
+        "chord": "A",
+        "bass": "C#",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "start": 7680,
+        "end": 7920,
+        "chord": "D",
+        "bass": "D",
+        "notes": [
+          "C#",
+          "D",
+          "E",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 7920,
+        "end": 8160,
+        "chord": "D",
+        "bass": "F#",
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 8160,
+        "end": 8400,
+        "chord": "D",
+        "bass": "G",
+        "notes": [
+          "D",
+          "F#",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "start": 8400,
+        "end": 8640,
+        "chord": "D",
+        "bass": "G#",
+        "notes": [
+          "D",
+          "F#",
+          "G#",
+          "A"
+        ]
+      },
+      {
+        "start": 8640,
+        "end": 8880,
+        "chord": "D",
+        "bass": "A",
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 8880,
+        "end": 9120,
+        "chord": null,
+        "bass": "A",
+        "notes": [
+          "A"
+        ]
+      },
+      {
+        "start": 9120,
+        "end": 9240,
+        "chord": "D",
+        "bass": null,
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 9240,
+        "end": 9480,
+        "chord": "Bm",
+        "bass": "B",
+        "notes": [
+          "D",
+          "F#",
+          "A",
+          "B"
+        ]
+      },
+      {
+        "start": 9480,
+        "end": 9600,
+        "chord": "D7",
+        "bass": "C",
+        "notes": [
+          "C",
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 9600,
+        "end": 9720,
+        "chord": null,
+        "bass": "C",
+        "notes": [
+          "C"
+        ]
+      },
+      {
+        "start": 9720,
+        "end": 9840,
+        "chord": null,
+        "bass": "C#",
+        "notes": [
+          "C#"
+        ]
+      },
+      {
+        "start": 9840,
+        "end": 10200,
+        "chord": "D",
+        "bass": "C#",
+        "notes": [
+          "C#",
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 10200,
+        "end": 10680,
+        "chord": "D",
+        "bass": "A",
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 10680,
+        "end": 10920,
+        "chord": "D",
+        "bass": "D",
+        "notes": [
+          "D",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 10920,
+        "end": 11160,
+        "chord": "D#dim",
+        "bass": "D#",
+        "notes": [
+          "D",
+          "D#",
+          "F#",
+          "A"
+        ]
+      },
+      {
+        "start": 11160,
+        "end": 11520,
+        "chord": "D",
+        "bass": "E",
+        "notes": [
+          "D",
+          "E",
+          "F#",
+          "A"
+        ]
+      }
+    ],
+    "bass_motion": [
+      {
+        "tick": 0,
+        "notes": [
+          "D2"
+        ]
+      },
+      {
+        "tick": 960,
+        "notes": [
+          "G2"
+        ]
+      },
+      {
+        "tick": 1200,
+        "notes": [
+          "A2"
+        ]
+      },
+      {
+        "tick": 1440,
+        "notes": [
+          "D3"
+        ]
+      },
+      {
+        "tick": 2160,
+        "notes": [
+          "G2"
+        ]
+      },
+      {
+        "tick": 2640,
+        "notes": [
+          "G#2"
+        ]
+      },
+      {
+        "tick": 2880,
+        "notes": [
+          "A2"
+        ]
+      },
+      {
+        "tick": 3120,
+        "notes": [
+          "E2"
+        ]
+      },
+      {
+        "tick": 3360,
+        "notes": [
+          "D2"
+        ]
+      },
+      {
+        "tick": 3600,
+        "notes": [
+          "D#2"
+        ]
+      },
+      {
+        "tick": 3840,
+        "notes": [
+          "A1"
+        ]
+      },
+      {
+        "tick": 4800,
+        "notes": [
+          "A1"
+        ]
+      },
+      {
+        "tick": 5040,
+        "notes": [
+          "A2"
+        ]
+      },
+      {
+        "tick": 5280,
+        "notes": [
+          "A2"
+        ]
+      },
+      {
+        "tick": 5520,
+        "notes": []
+      },
+      {
+        "tick": 5640,
+        "notes": [
+          "F#2"
+        ]
+      },
+      {
+        "tick": 5880,
+        "notes": [
+          "G2"
+        ]
+      },
+      {
+        "tick": 6120,
+        "notes": []
+      },
+      {
+        "tick": 6240,
+        "notes": [
+          "E2"
+        ]
+      },
+      {
+        "tick": 6480,
+        "notes": [
+          "E2"
+        ]
+      },
+      {
+        "tick": 6720,
+        "notes": []
+      },
+      {
+        "tick": 6960,
+        "notes": [
+          "D2"
+        ]
+      },
+      {
+        "tick": 7200,
+        "notes": [
+          "A1"
+        ]
+      },
+      {
+        "tick": 7440,
+        "notes": [
+          "C#2"
+        ]
+      },
+      {
+        "tick": 7680,
+        "notes": [
+          "D2"
+        ]
+      },
+      {
+        "tick": 7920,
+        "notes": [
+          "F#1"
+        ]
+      },
+      {
+        "tick": 8160,
+        "notes": [
+          "G1"
+        ]
+      },
+      {
+        "tick": 8400,
+        "notes": [
+          "G#1"
+        ]
+      },
+      {
+        "tick": 8640,
+        "notes": [
+          "A1"
+        ]
+      },
+      {
+        "tick": 8880,
+        "notes": [
+          "A1"
+        ]
+      },
+      {
+        "tick": 9120,
+        "notes": []
+      },
+      {
+        "tick": 9240,
+        "notes": [
+          "B1"
+        ]
+      },
+      {
+        "tick": 9480,
+        "notes": [
+          "C2"
+        ]
+      },
+      {
+        "tick": 9720,
+        "notes": [
+          "C#2"
+        ]
+      },
+      {
+        "tick": 10200,
+        "notes": [
+          "A1"
+        ]
+      },
+      {
+        "tick": 10680,
+        "notes": [
+          "D2"
+        ]
+      },
+      {
+        "tick": 10920,
+        "notes": [
+          "D#2"
+        ]
+      },
+      {
+        "tick": 11160,
+        "notes": [
+          "E2"
+        ]
+      }
+    ],
+    "shapes": [
+      {
+        "tick": 0,
+        "strings": [
+          {
+            "string": 2,
+            "fret": 7
+          },
+          {
+            "string": 3,
+            "fret": 7
+          },
+          {
+            "string": 4,
+            "fret": 7
+          }
+        ],
+        "notes": [
+          "F#4",
+          "D4",
+          "A3"
+        ]
+      },
+      {
+        "tick": 3840,
+        "strings": [
+          {
+            "string": 2,
+            "fret": 14
+          },
+          {
+            "string": 3,
+            "fret": 14
+          },
+          {
+            "string": 4,
+            "fret": 14
+          }
+        ],
+        "notes": [
+          "C#5",
+          "A4",
+          "E4"
+        ]
+      },
+      {
+        "tick": 7680,
+        "strings": [
+          {
+            "string": 2,
+            "fret": 2
+          },
+          {
+            "string": 3,
+            "fret": 2
+          },
+          {
+            "string": 4,
+            "fret": 2
+          }
+        ],
+        "notes": [
+          "C#4",
+          "A3",
+          "E3"
+        ]
+      }
+    ],
+    "rhythm": [
+      {
+        "tick": 0,
+        "duration": 960,
+        "attack": true,
+        "strings": [
+          2,
+          3,
+          4
+        ],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 960,
+        "duration": 1920,
+        "attack": false,
+        "strings": [],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 2880,
+        "duration": 480,
+        "attack": false,
+        "strings": [],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 3360,
+        "duration": 480,
+        "attack": false,
+        "strings": [],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 3840,
+        "duration": 960,
+        "attack": true,
+        "strings": [
+          2,
+          3,
+          4
+        ],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 4800,
+        "duration": 960,
+        "attack": false,
+        "strings": [],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 5760,
+        "duration": 960,
+        "attack": false,
+        "strings": [],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 6720,
+        "duration": 960,
+        "attack": true,
+        "strings": [
+          2,
+          3,
+          4
+        ],
+        "accent": false,
+        "muted": true,
+        "syncopation": false
+      },
+      {
+        "tick": 7680,
+        "duration": 240,
+        "attack": true,
+        "strings": [
+          2,
+          3,
+          4
+        ],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 7920,
+        "duration": 480,
+        "attack": true,
+        "strings": [
+          2,
+          3,
+          4
+        ],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 8400,
+        "duration": 480,
+        "attack": true,
+        "strings": [
+          2,
+          3,
+          4
+        ],
+        "accent": false,
+        "muted": true,
+        "syncopation": false
+      },
+      {
+        "tick": 8880,
+        "duration": 1920,
+        "attack": false,
+        "strings": [],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 10800,
+        "duration": 480,
+        "attack": false,
+        "strings": [],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      },
+      {
+        "tick": 11280,
+        "duration": 240,
+        "attack": false,
+        "strings": [],
+        "accent": false,
+        "muted": false,
+        "syncopation": false
+      }
+    ],
+    "preview": {
+      "id": "f072f55686bc8a65",
+      "label": "Исходная партия",
+      "source_track_id": "3",
+      "source_track_name": "Guitar II",
+      "measure_start": 2,
+      "measure_end": 2,
+      "tempo_bpm": 72,
+      "ticks_per_quarter": 960,
+      "duration_ticks": 11520,
+      "events_truncated": false,
+      "selection_evidence": "События исходной партитуры",
+      "events": [
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 0,
+          "start_tick": 0,
+          "duration_ticks": 960,
+          "string": 2,
+          "fret": 7,
+          "midi": 66,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 0,
+          "start_tick": 0,
+          "duration_ticks": 960,
+          "string": 3,
+          "fret": 7,
+          "midi": 62,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 0,
+          "start_tick": 0,
+          "duration_ticks": 960,
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 3840,
+          "start_tick": 3840,
+          "duration_ticks": 960,
+          "string": 2,
+          "fret": 14,
+          "midi": 73,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 3840,
+          "start_tick": 3840,
+          "duration_ticks": 960,
+          "string": 3,
+          "fret": 14,
+          "midi": 69,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 3840,
+          "start_tick": 3840,
+          "duration_ticks": 960,
+          "string": 4,
+          "fret": 14,
+          "midi": 64,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 6720,
+          "start_tick": 6720,
+          "duration_ticks": 960,
+          "string": 2,
+          "fret": 14,
+          "midi": 73,
+          "type": "normal",
+          "techniques": [
+            "ghostNote",
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 6720,
+          "start_tick": 6720,
+          "duration_ticks": 960,
+          "string": 3,
+          "fret": 14,
+          "midi": 69,
+          "type": "normal",
+          "techniques": [
+            "ghostNote",
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 6720,
+          "start_tick": 6720,
+          "duration_ticks": 960,
+          "string": 4,
+          "fret": 14,
+          "midi": 64,
+          "type": "normal",
+          "techniques": [
+            "ghostNote",
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 7680,
+          "start_tick": 7680,
+          "duration_ticks": 240,
+          "string": 2,
+          "fret": 2,
+          "midi": 61,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 7680,
+          "start_tick": 7680,
+          "duration_ticks": 240,
+          "string": 3,
+          "fret": 2,
+          "midi": 57,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 7680,
+          "start_tick": 7680,
+          "duration_ticks": 240,
+          "string": 4,
+          "fret": 2,
+          "midi": 52,
+          "type": "normal",
+          "techniques": [
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 7920,
+          "start_tick": 7920,
+          "duration_ticks": 480,
+          "string": 2,
+          "fret": 7,
+          "midi": 66,
+          "type": "normal",
+          "techniques": []
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 7920,
+          "start_tick": 7920,
+          "duration_ticks": 480,
+          "string": 3,
+          "fret": 7,
+          "midi": 62,
+          "type": "normal",
+          "techniques": []
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 7920,
+          "start_tick": 7920,
+          "duration_ticks": 480,
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "type": "normal",
+          "techniques": []
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 8400,
+          "start_tick": 8400,
+          "duration_ticks": 480,
+          "string": 2,
+          "fret": 7,
+          "midi": 66,
+          "type": "normal",
+          "techniques": [
+            "ghostNote",
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 8400,
+          "start_tick": 8400,
+          "duration_ticks": 480,
+          "string": 3,
+          "fret": 7,
+          "midi": 62,
+          "type": "normal",
+          "techniques": [
+            "ghostNote",
+            "slides"
+          ]
+        },
+        {
+          "measure": 2,
+          "voice": 0,
+          "beat_index": 8400,
+          "start_tick": 8400,
+          "duration_ticks": 480,
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "type": "normal",
+          "techniques": [
+            "ghostNote",
+            "slides"
+          ]
+        }
+      ],
+      "accompaniment": [
+        {
+          "source_track_id": "1",
+          "percussion": false,
+          "events": [
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 960,
+              "string": 3,
+              "fret": 5,
+              "midi": 38,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 960,
+              "start_tick": 960,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 5,
+              "midi": 43,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1200,
+              "start_tick": 1200,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 45,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1440,
+              "start_tick": 1440,
+              "duration_ticks": 720,
+              "string": 1,
+              "fret": 7,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2160,
+              "start_tick": 2160,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 5,
+              "midi": 43,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2640,
+              "start_tick": 2640,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 6,
+              "midi": 44,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2880,
+              "start_tick": 2880,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 45,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3120,
+              "start_tick": 3120,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 7,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3360,
+              "start_tick": 3360,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 5,
+              "midi": 38,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3600,
+              "start_tick": 3600,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 6,
+              "midi": 39,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3840,
+              "start_tick": 3840,
+              "duration_ticks": 960,
+              "string": 4,
+              "fret": 5,
+              "midi": 33,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4800,
+              "start_tick": 4800,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 5,
+              "midi": 33,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5040,
+              "start_tick": 5040,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 45,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5280,
+              "start_tick": 5280,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 45,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5520,
+              "start_tick": 5520,
+              "duration_ticks": 120,
+              "string": 2,
+              "fret": 7,
+              "midi": 45,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5640,
+              "start_tick": 5640,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 4,
+              "midi": 42,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5880,
+              "start_tick": 5880,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 5,
+              "midi": 43,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6120,
+              "start_tick": 6120,
+              "duration_ticks": 120,
+              "string": 2,
+              "fret": 5,
+              "midi": 43,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6240,
+              "start_tick": 6240,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 7,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6480,
+              "start_tick": 6480,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 7,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6720,
+              "start_tick": 6720,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 7,
+              "midi": 40,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6960,
+              "start_tick": 6960,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 5,
+              "midi": 38,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7200,
+              "start_tick": 7200,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 5,
+              "midi": 33,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7440,
+              "start_tick": 7440,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 4,
+              "midi": 37,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7680,
+              "start_tick": 7680,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 5,
+              "midi": 38,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7920,
+              "start_tick": 7920,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 2,
+              "midi": 30,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8160,
+              "start_tick": 8160,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 3,
+              "midi": 31,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8400,
+              "start_tick": 8400,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 4,
+              "midi": 32,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8640,
+              "start_tick": 8640,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 5,
+              "midi": 33,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8880,
+              "start_tick": 8880,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 5,
+              "midi": 33,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9120,
+              "start_tick": 9120,
+              "duration_ticks": 120,
+              "string": 4,
+              "fret": 5,
+              "midi": 33,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9240,
+              "start_tick": 9240,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 2,
+              "midi": 35,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9480,
+              "start_tick": 9480,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 3,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9720,
+              "start_tick": 9720,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 4,
+              "midi": 37,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10200,
+              "start_tick": 10200,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 5,
+              "midi": 33,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10680,
+              "start_tick": 10680,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 5,
+              "midi": 38,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10920,
+              "start_tick": 10920,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 6,
+              "midi": 39,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11160,
+              "start_tick": 11160,
+              "duration_ticks": 360,
+              "string": 3,
+              "fret": 7,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            }
+          ]
+        },
+        {
+          "source_track_id": "2",
+          "percussion": false,
+          "events": [
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 480,
+              "start_tick": 480,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 480,
+              "start_tick": 480,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 480,
+              "start_tick": 480,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 480,
+              "start_tick": 480,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 720,
+              "start_tick": 720,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 720,
+              "start_tick": 720,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 720,
+              "start_tick": 720,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 720,
+              "start_tick": 720,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1200,
+              "start_tick": 1200,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 0,
+              "midi": 59,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1200,
+              "start_tick": 1200,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1200,
+              "start_tick": 1200,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1200,
+              "start_tick": 1200,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1440,
+              "start_tick": 1440,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1440,
+              "start_tick": 1440,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1440,
+              "start_tick": 1440,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1440,
+              "start_tick": 1440,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1920,
+              "start_tick": 1920,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 0,
+              "midi": 59,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1920,
+              "start_tick": 1920,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1920,
+              "start_tick": 1920,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1920,
+              "start_tick": 1920,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2160,
+              "start_tick": 2160,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2160,
+              "start_tick": 2160,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2160,
+              "start_tick": 2160,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2160,
+              "start_tick": 2160,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2640,
+              "start_tick": 2640,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2640,
+              "start_tick": 2640,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2640,
+              "start_tick": 2640,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2640,
+              "start_tick": 2640,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2880,
+              "start_tick": 2880,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2880,
+              "start_tick": 2880,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2880,
+              "start_tick": 2880,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2880,
+              "start_tick": 2880,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3120,
+              "start_tick": 3120,
+              "duration_ticks": 720,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3120,
+              "start_tick": 3120,
+              "duration_ticks": 720,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3120,
+              "start_tick": 3120,
+              "duration_ticks": 720,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3120,
+              "start_tick": 3120,
+              "duration_ticks": 720,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3840,
+              "start_tick": 3840,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 5,
+              "midi": 64,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3840,
+              "start_tick": 3840,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 6,
+              "midi": 61,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3840,
+              "start_tick": 3840,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3840,
+              "start_tick": 3840,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4320,
+              "start_tick": 4320,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 0,
+              "midi": 59,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4320,
+              "start_tick": 4320,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4320,
+              "start_tick": 4320,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4320,
+              "start_tick": 4320,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4560,
+              "start_tick": 4560,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 5,
+              "midi": 64,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4560,
+              "start_tick": 4560,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 6,
+              "midi": 61,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4560,
+              "start_tick": 4560,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4560,
+              "start_tick": 4560,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5040,
+              "start_tick": 5040,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 0,
+              "midi": 59,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5040,
+              "start_tick": 5040,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5040,
+              "start_tick": 5040,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5040,
+              "start_tick": 5040,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5280,
+              "start_tick": 5280,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 5,
+              "midi": 64,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5280,
+              "start_tick": 5280,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 6,
+              "midi": 61,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5280,
+              "start_tick": 5280,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5280,
+              "start_tick": 5280,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5760,
+              "start_tick": 5760,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 0,
+              "midi": 59,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5760,
+              "start_tick": 5760,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5760,
+              "start_tick": 5760,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5760,
+              "start_tick": 5760,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6000,
+              "start_tick": 6000,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 5,
+              "midi": 64,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6000,
+              "start_tick": 6000,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 6,
+              "midi": 61,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6000,
+              "start_tick": 6000,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6000,
+              "start_tick": 6000,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6480,
+              "start_tick": 6480,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 5,
+              "midi": 64,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6480,
+              "start_tick": 6480,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 6,
+              "midi": 61,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6480,
+              "start_tick": 6480,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6480,
+              "start_tick": 6480,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6720,
+              "start_tick": 6720,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 5,
+              "midi": 64,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6720,
+              "start_tick": 6720,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 6,
+              "midi": 61,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6720,
+              "start_tick": 6720,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6720,
+              "start_tick": 6720,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6960,
+              "start_tick": 6960,
+              "duration_ticks": 720,
+              "string": 2,
+              "fret": 5,
+              "midi": 64,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6960,
+              "start_tick": 6960,
+              "duration_ticks": 720,
+              "string": 3,
+              "fret": 6,
+              "midi": 61,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6960,
+              "start_tick": 6960,
+              "duration_ticks": 720,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6960,
+              "start_tick": 6960,
+              "duration_ticks": 720,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7680,
+              "start_tick": 7680,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7680,
+              "start_tick": 7680,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7680,
+              "start_tick": 7680,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7680,
+              "start_tick": 7680,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8160,
+              "start_tick": 8160,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 0,
+              "midi": 59,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8160,
+              "start_tick": 8160,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8160,
+              "start_tick": 8160,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8160,
+              "start_tick": 8160,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8400,
+              "start_tick": 8400,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8400,
+              "start_tick": 8400,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8400,
+              "start_tick": 8400,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8400,
+              "start_tick": 8400,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8880,
+              "start_tick": 8880,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 0,
+              "midi": 59,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8880,
+              "start_tick": 8880,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8880,
+              "start_tick": 8880,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8880,
+              "start_tick": 8880,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9120,
+              "start_tick": 9120,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9120,
+              "start_tick": 9120,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9120,
+              "start_tick": 9120,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9120,
+              "start_tick": 9120,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9600,
+              "start_tick": 9600,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 0,
+              "midi": 59,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9600,
+              "start_tick": 9600,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 0,
+              "midi": 55,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9600,
+              "start_tick": 9600,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 0,
+              "midi": 50,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9600,
+              "start_tick": 9600,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 0,
+              "midi": 45,
+              "type": "dead",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9840,
+              "start_tick": 9840,
+              "duration_ticks": 480,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9840,
+              "start_tick": 9840,
+              "duration_ticks": 480,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9840,
+              "start_tick": 9840,
+              "duration_ticks": 480,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9840,
+              "start_tick": 9840,
+              "duration_ticks": 480,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10320,
+              "start_tick": 10320,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10320,
+              "start_tick": 10320,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10320,
+              "start_tick": 10320,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10320,
+              "start_tick": 10320,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10560,
+              "start_tick": 10560,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10560,
+              "start_tick": 10560,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10560,
+              "start_tick": 10560,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10560,
+              "start_tick": 10560,
+              "duration_ticks": 240,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10800,
+              "start_tick": 10800,
+              "duration_ticks": 360,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10800,
+              "start_tick": 10800,
+              "duration_ticks": 360,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10800,
+              "start_tick": 10800,
+              "duration_ticks": 360,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10800,
+              "start_tick": 10800,
+              "duration_ticks": 360,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11160,
+              "start_tick": 11160,
+              "duration_ticks": 360,
+              "string": 2,
+              "fret": 7,
+              "midi": 66,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11160,
+              "start_tick": 11160,
+              "duration_ticks": 360,
+              "string": 3,
+              "fret": 7,
+              "midi": 62,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11160,
+              "start_tick": 11160,
+              "duration_ticks": 360,
+              "string": 4,
+              "fret": 7,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11160,
+              "start_tick": 11160,
+              "duration_ticks": 360,
+              "string": 5,
+              "fret": 5,
+              "midi": 50,
+              "type": "normal",
+              "techniques": []
+            }
+          ]
+        },
+        {
+          "source_track_id": "4",
+          "percussion": true,
+          "events": [
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 49,
+              "midi": 49,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 49,
+              "midi": 49,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 49,
+              "midi": 49,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 0,
+              "start_tick": 0,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 240,
+              "start_tick": 240,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 240,
+              "start_tick": 240,
+              "duration_ticks": 240,
+              "string": 2,
+              "fret": 49,
+              "midi": 49,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 240,
+              "start_tick": 240,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 49,
+              "midi": 49,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 480,
+              "start_tick": 480,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 480,
+              "start_tick": 480,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 720,
+              "start_tick": 720,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 720,
+              "start_tick": 720,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 960,
+              "start_tick": 960,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 960,
+              "start_tick": 960,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1200,
+              "start_tick": 1200,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1440,
+              "start_tick": 1440,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1440,
+              "start_tick": 1440,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1680,
+              "start_tick": 1680,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1680,
+              "start_tick": 1680,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1920,
+              "start_tick": 1920,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 1920,
+              "start_tick": 1920,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2160,
+              "start_tick": 2160,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2400,
+              "start_tick": 2400,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2400,
+              "start_tick": 2400,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2640,
+              "start_tick": 2640,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2640,
+              "start_tick": 2640,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2880,
+              "start_tick": 2880,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 2880,
+              "start_tick": 2880,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3120,
+              "start_tick": 3120,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3360,
+              "start_tick": 3360,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3600,
+              "start_tick": 3600,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3840,
+              "start_tick": 3840,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 3840,
+              "start_tick": 3840,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4080,
+              "start_tick": 4080,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4320,
+              "start_tick": 4320,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4320,
+              "start_tick": 4320,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4560,
+              "start_tick": 4560,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4560,
+              "start_tick": 4560,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4800,
+              "start_tick": 4800,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 4800,
+              "start_tick": 4800,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5040,
+              "start_tick": 5040,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5280,
+              "start_tick": 5280,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5280,
+              "start_tick": 5280,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5520,
+              "start_tick": 5520,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5520,
+              "start_tick": 5520,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5760,
+              "start_tick": 5760,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 5760,
+              "start_tick": 5760,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6000,
+              "start_tick": 6000,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6240,
+              "start_tick": 6240,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6240,
+              "start_tick": 6240,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6480,
+              "start_tick": 6480,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6480,
+              "start_tick": 6480,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6720,
+              "start_tick": 6720,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6720,
+              "start_tick": 6720,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 6960,
+              "start_tick": 6960,
+              "duration_ticks": 120,
+              "string": 4,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7080,
+              "start_tick": 7080,
+              "duration_ticks": 120,
+              "string": 4,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7200,
+              "start_tick": 7200,
+              "duration_ticks": 120,
+              "string": 4,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7320,
+              "start_tick": 7320,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7560,
+              "start_tick": 7560,
+              "duration_ticks": 120,
+              "string": 1,
+              "fret": 57,
+              "midi": 57,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7560,
+              "start_tick": 7560,
+              "duration_ticks": 120,
+              "string": 4,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7680,
+              "start_tick": 7680,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 57,
+              "midi": 57,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7680,
+              "start_tick": 7680,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 7920,
+              "start_tick": 7920,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8160,
+              "start_tick": 8160,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8160,
+              "start_tick": 8160,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8400,
+              "start_tick": 8400,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8400,
+              "start_tick": 8400,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8640,
+              "start_tick": 8640,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8640,
+              "start_tick": 8640,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 8880,
+              "start_tick": 8880,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9120,
+              "start_tick": 9120,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9120,
+              "start_tick": 9120,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9360,
+              "start_tick": 9360,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9360,
+              "start_tick": 9360,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9600,
+              "start_tick": 9600,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9600,
+              "start_tick": 9600,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 9840,
+              "start_tick": 9840,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10080,
+              "start_tick": 10080,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10080,
+              "start_tick": 10080,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 36,
+              "midi": 36,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10320,
+              "start_tick": 10320,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10320,
+              "start_tick": 10320,
+              "duration_ticks": 240,
+              "string": 3,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10560,
+              "start_tick": 10560,
+              "duration_ticks": 240,
+              "string": 1,
+              "fret": 46,
+              "midi": 46,
+              "type": "tie",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10560,
+              "start_tick": 10560,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 35,
+              "midi": 35,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 10800,
+              "start_tick": 10800,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 35,
+              "midi": 35,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11040,
+              "start_tick": 11040,
+              "duration_ticks": 240,
+              "string": 4,
+              "fret": 35,
+              "midi": 35,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11280,
+              "start_tick": 11280,
+              "duration_ticks": 90,
+              "string": 4,
+              "fret": 35,
+              "midi": 35,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11370,
+              "start_tick": 11370,
+              "duration_ticks": 90,
+              "string": 3,
+              "fret": 38,
+              "midi": 38,
+              "type": "normal",
+              "techniques": []
+            },
+            {
+              "measure": 2,
+              "voice": 0,
+              "beat_index": 11370,
+              "start_tick": 11370,
+              "duration_ticks": 90,
+              "string": 4,
+              "fret": 40,
+              "midi": 40,
+              "type": "normal",
+              "techniques": []
+            }
+          ]
+        }
+      ]
+    },
+    "guidance": "Сохрани гармоническую форму. Сравни общий удар и раздельное извлечение струн.",
+    "theory": "Сравни выбранный звук с басом, затем со звуками созвучия. Совпадение или устойчивое сочетание помогает услышать опору. Ступени описывают расстояние от выбранного центра. При смене баса тот же звук может получить другую функцию.",
+    "techniques": [
+      "ghostNote",
+      "slides"
+    ],
+    "own": "Выбери опоры из локального словаря, сохрани пульс и сравни результат с басом. Оставь паузу перед следующим входом, если она помогает форме."
+  }
+}

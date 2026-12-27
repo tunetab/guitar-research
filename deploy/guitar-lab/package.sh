@@ -15,15 +15,20 @@ cp "$ROOT/web/Dockerfile" "$ROOT/web/.dockerignore" "$ROOT/web/nginx.conf" "$ROO
 cp -R "$ROOT/web/src" "$STAGE/app/web/"
 DATA="$ROOT/workspace/living-loving-maid"
 cp "$DATA/track.json" "$STAGE/workspace/"
-cp "$DATA/sources/drum-backing.mp3" "$DATA/sources/guitar.gp3" "$STAGE/workspace/sources/"
-cp "$DATA/sources/original.mp3" "$STAGE/workspace/sources/"
-cp "$DATA/analysis/drum-backing.json" "$DATA/analysis/musical-context.json" "$STAGE/workspace/analysis/"
-cp "$DATA/analysis/fragment-catalog.json" "$STAGE/workspace/analysis/"
+cp "$DATA/sources/drum-backing.mp3" "$DATA/sources/guitar.gp3" "$DATA/sources/original.mp3" "$STAGE/workspace/sources/"
+for name in drum-backing.json musical-context.json fragment-catalog.json improvisation-context.json improvisation-lesson.json improvisation-lesson-manifest.json sync-assessment.json; do
+  cp "$DATA/analysis/$name" "$STAGE/workspace/analysis/"
+done
+if [ -f "$DATA/analysis/improvisation-family-teaching.json" ]; then
+  cp "$DATA/analysis/improvisation-family-teaching.json" "$STAGE/workspace/analysis/"
+fi
 if [ -f "$DATA/clips/manifest.json" ]; then
   mkdir -p "$STAGE/workspace/clips"
-  cp "$DATA/clips/manifest.json" "$DATA/clips/riff.wav" "$DATA/clips/rhythm.wav" \
-    "$DATA/clips/solo-a.wav" "$DATA/clips/solo-b.wav" "$STAGE/workspace/clips/"
+  cp "$DATA/clips/manifest.json" "$STAGE/workspace/clips/"
+  find "$DATA/clips" -type f -name '*.wav' -exec cp {} "$STAGE/workspace/clips/" \;
 fi
+mkdir -p "$STAGE/workspace/prompts"
+cp "$ROOT/prompts/improvisation-mentor.md" "$STAGE/workspace/prompts/"
 cp "$ROOT/web/src/product/pedagogy.ts" "$ROOT/web/src/product/lesson.ts" "$STAGE/workspace/lessons/"
 chmod -R u+rwX,go+rX "$STAGE/workspace"
 umask 077

@@ -161,6 +161,9 @@ def get_explore_preview(track_id: str, start_tick: int, end_tick: int) -> dict:
 
 @app.get("/api/learning/improvisation")
 def get_learning_improvisation() -> dict:
+    import os
+    from pathlib import Path
+
     from .storage import ROOT, read_json, research_root
 
     analysis = research_root() / "analysis"
@@ -168,7 +171,10 @@ def get_learning_improvisation() -> dict:
         improvisation_lesson(), read_json(analysis / "improvisation-context.json"),
         read_json(analysis / "fragment-catalog.json")
     )
-    return load_family_interpretation(result, analysis, ROOT / "prompts/improvisation-mentor.md")
+    prompt = Path(os.environ.get(
+        "GUITAR_LAB_IMPROVISATION_PROMPT", ROOT / "prompts/improvisation-mentor.md"
+    ))
+    return load_family_interpretation(result, analysis, prompt)
 
 
 @app.get("/api/learning/ear")

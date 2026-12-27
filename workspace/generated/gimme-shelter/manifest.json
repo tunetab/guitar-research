@@ -1,0 +1,204 @@
+{
+  "version": "generation-1",
+  "run_id": "f4192494-f088-4f06-9473-fb61d680bae7",
+  "metadata": {
+    "title": "Gimme Shelter",
+    "artist": "The Rolling Stones"
+  },
+  "status": "completed",
+  "sources": {
+    "score": {
+      "name": "gimme-shelter-15926.gp3",
+      "sha256": "6d6a3576c0f83a146c26dfab21d0ce21658f12832de720e74ce7d16a4232343b"
+    },
+    "audio": {
+      "name": "The Rolling Stones - Gimme Shelter.mp3",
+      "sha256": "de05eaa0cea2dccd7821e72ebd042ed0f935b85e1902809dac692e2a88bfd942"
+    }
+  },
+  "alignment": "unverified",
+  "stages": {
+    "analysis": {
+      "status": "completed",
+      "fingerprint": "6da2de189cc99a0eb5462d1698edc4d9d17c6db8b814e1df9e618060e301d96c",
+      "duration_ms": 1415
+    },
+    "musical_analysis": {
+      "status": "completed",
+      "duration_ms": 181
+    },
+    "selection": {
+      "status": "completed",
+      "fingerprint": "f6110f71c1a0d870f84bcc746653ff46ad584544d05d2e123e206daebbf9b2f3",
+      "reused": false,
+      "calls_this_run": 1,
+      "attempts_this_run": 1,
+      "usage": [
+        {
+          "model": "gpt-6.2-astra",
+          "execution": "offline_codex_subagent_authorship",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost": null,
+          "external_api_calls": 0
+        }
+      ],
+      "duration_ms": 189
+    },
+    "explore": {
+      "status": "completed",
+      "fingerprint": "b2e015ff192d79187094fcb354e0442f97705687971990bd23c31350b48bc388",
+      "reused": false,
+      "calls_this_run": 1,
+      "attempts_this_run": 1,
+      "usage": [
+        {
+          "model": "gpt-6.2-astra",
+          "execution": "offline_codex_subagent_authorship",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost": null,
+          "external_api_calls": 0
+        }
+      ],
+      "duration_ms": 1
+    },
+    "ear": {
+      "status": "completed",
+      "fingerprint": "cae9602716d5065adfed16cc6b0e2186d01afba993ac8b12b24700377caacea9",
+      "reused": false,
+      "calls_this_run": 1,
+      "attempts_this_run": 1,
+      "usage": [
+        {
+          "model": "gpt-6.2-astra",
+          "execution": "offline_codex_subagent_authorship",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost": null,
+          "external_api_calls": 0
+        }
+      ],
+      "duration_ms": 1
+    },
+    "practice": {
+      "status": "completed",
+      "fingerprint": "a9e2a2197f38c37e600c3df01723b07f5c9662fff8c9a415cc7c8aa215686283",
+      "reused": false,
+      "calls_this_run": 1,
+      "attempts_this_run": 1,
+      "usage": [
+        {
+          "model": "gpt-6.2-astra",
+          "execution": "offline_codex_subagent_authorship",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost": null,
+          "external_api_calls": 0
+        }
+      ],
+      "duration_ms": 1
+    },
+    "improvisation": {
+      "status": "completed",
+      "fingerprint": "1fb568ac96fa24b81e5f22e220e8d018067ecf270e357d8476493e520c5472bf",
+      "reused": false,
+      "calls_this_run": 1,
+      "attempts_this_run": 1,
+      "usage": [
+        {
+          "model": "gpt-6.2-astra",
+          "execution": "offline_codex_subagent_authorship",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cost": null,
+          "external_api_calls": 0
+        }
+      ],
+      "duration_ms": 14
+    },
+    "audio_assets": {
+      "status": "completed",
+      "duration_ms": 350
+    },
+    "cross_validation": {
+      "status": "completed",
+      "duration_ms": 434
+    }
+  },
+  "warnings": [
+    "Audio/score alignment is unverified. Only score previews are synchronized.",
+    "The source files are unmodified. All three guitar tracks use written GP3 measure numbers.",
+    "The full MP3 has no verified mapping to the GP3. Practice excerpts use a constant 118 BPM.",
+    "GP3 repeat from measure 121 and alternate endings at 128 and 129 are recorded, not unfolded. The tempo instruction at measure 129 targets 100 BPM with transition_duration 4.",
+    "Reference synthesis does not reproduce performed bends or slides. A tie entering a detached excerpt has no fresh onset. A tie-only lead excerpt can therefore be silent in isolation.",
+    "Coverage compares local note events, parameters, timing, dynamics, and rests on each track. A repeat does not establish that the surrounding arrangement or incoming sustain is identical."
+  ],
+  "validation": {
+    "structural": "passed",
+    "score_coordinates": "passed",
+    "pedagogical": "not_reviewed",
+    "audio_alignment": "unverified"
+  },
+  "model": "gpt-6.2-astra",
+  "contract_version": "generated-lesson-1",
+  "prompt_versions": {
+    "selection": "7d6a545a0427b5b10efa5c7b467f77296e75a5afcffeb0569485cf4959412757",
+    "explore": "c8f2e438eb6fc5c45cec58039b7a05fa0173d7b04625bf4a63b6d9c45843b310",
+    "ear": "d168fcb16407270db12ecd6e8b0f94daf7509d45af7ace889af2573a7e0a74f2",
+    "practice": "0119f173626f9216a129e95791d76bfe5a107030ec9d76a93c0b327ffc967b8b",
+    "improvisation": "d51bc5ab21727bbae67b298107194adc042e58e24abf0484145258f5562d4433"
+  },
+  "authoring": {
+    "model": "gpt-6.2-astra",
+    "requested_model": "Astra 6.2",
+    "reasoning_effort": "high",
+    "provenance": "Codex spawn_agent model override confirmed by parent agent; no external Astra API call.",
+    "pedagogical_selection": "Seven agent-authored examples and four teaching stages. Additional workshop actions use agent-authored rules applied to measured score events.",
+    "external_api_calls": 0,
+    "input_tokens": null,
+    "output_tokens": null,
+    "token_usage_status": "unknown; no per-run usage supplied by the delegation tool",
+    "instructions": "Run authoring/generate.py with the original MP3 and GP3 paths using the project research environment.",
+    "score_adapter": "Local written-coordinate parsing and offline full-score coverage. Working tree code is unchanged by this run."
+  },
+  "coverage_summary": {
+    "written_measures": 130,
+    "guitar_tracks": [
+      "1",
+      "2",
+      "3"
+    ],
+    "selected_fragments": 7,
+    "workshop_fragments": 174,
+    "map_counts": {
+      "rest": 18,
+      "selected": 12,
+      "new": 174,
+      "repeat": 186
+    }
+  },
+  "independent_verification": {
+    "status": "passed",
+    "verified_source_notes": 10530,
+    "full_api_payload_bytes": 3485644,
+    "written_track_measures": 390,
+    "previews": 181,
+    "tie_only_silent_previews": [
+      "workshop-1-7",
+      "workshop-1-14",
+      "workshop-1-31",
+      "workshop-1-37"
+    ],
+    "audio_duration_seconds": 270.144,
+    "validated": [
+      "generated contract",
+      "stage references",
+      "all normalized source notes and ticks",
+      "all emitted preview notes and coordinates",
+      "source SHA-256",
+      "WAV headers, length and signal",
+      "local full-app catalog, lesson, original audio range and preview HTTP endpoints"
+    ]
+  }
+}

@@ -1,0 +1,3813 @@
+[
+  {
+    "id": "melodic-hook",
+    "written_measure": 1,
+    "playback_occurrence": 2,
+    "start_tick": 3840,
+    "end_tick": 5760,
+    "duration_ticks": 1920,
+    "duration_seconds_at_score_tempo": 1.6666666666666667,
+    "start_quarter": 4.0,
+    "end_quarter": 6.0,
+    "previous": {
+      "event_id": "2:1:0:8",
+      "tick": 3600,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 9,
+          "midi": 64,
+          "pitch": "E4",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "hand_fret_range": [
+        7,
+        9
+      ]
+    },
+    "next": {
+      "event_id": "2:1:0:16",
+      "tick": 6000,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43,
+          "pitch": "G2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "hand_fret_range": [
+        3,
+        3
+      ]
+    },
+    "original_events": [
+      {
+        "id": "2:1:0:9",
+        "tick": 3840,
+        "quarter_position": 4.0,
+        "duration_ticks": 480,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:10",
+        "tick": 4320,
+        "quarter_position": 4.5,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 3,
+            "midi": 48,
+            "pitch": "C3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:11",
+        "tick": 4560,
+        "quarter_position": 4.75,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:12",
+        "tick": 4800,
+        "quarter_position": 5.0,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 3,
+            "midi": 48,
+            "pitch": "C3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:13",
+        "tick": 5040,
+        "quarter_position": 5.25,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "pitch": "C#3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:14",
+        "tick": 5280,
+        "quarter_position": 5.5,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "pitch": "D3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:15",
+        "tick": 5520,
+        "quarter_position": 5.75,
+        "duration_ticks": 480,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 3,
+            "midi": 43,
+            "pitch": "G2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      }
+    ],
+    "rationale": "Верхний голос выделен из исходных событий, атаки перераспределены.",
+    "change_type": "replace_within_existing_window",
+    "harmonic_context_at_edited_attacks": [
+      {
+        "tick": 3840,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:10",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:1",
+            "notes": [
+              {
+                "string": 6,
+                "fret": 5,
+                "midi": 45,
+                "pitch": "A2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:16",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 4320,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:11",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 3,
+                "midi": 36,
+                "pitch": "C2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:2",
+            "notes": [
+              {
+                "string": 5,
+                "fret": 3,
+                "midi": 48,
+                "pitch": "C3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:18",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 4800,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:13",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 3,
+                "midi": 36,
+                "pitch": "C2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:4",
+            "notes": [
+              {
+                "string": 5,
+                "fret": 3,
+                "midi": 48,
+                "pitch": "C3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:20",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 5280,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:15",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 5,
+                "midi": 38,
+                "pitch": "D2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:6",
+            "notes": [
+              {
+                "string": 5,
+                "fret": 5,
+                "midi": 50,
+                "pitch": "D3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:22",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blues-variation",
+    "written_measure": 1,
+    "playback_occurrence": 2,
+    "start_tick": 3840,
+    "end_tick": 5760,
+    "duration_ticks": 1920,
+    "duration_seconds_at_score_tempo": 1.6666666666666667,
+    "start_quarter": 4.0,
+    "end_quarter": 6.0,
+    "previous": {
+      "event_id": "2:1:0:8",
+      "tick": 3600,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 9,
+          "midi": 64,
+          "pitch": "E4",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "hand_fret_range": [
+        7,
+        9
+      ]
+    },
+    "next": {
+      "event_id": "2:1:0:16",
+      "tick": 6000,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43,
+          "pitch": "G2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "hand_fret_range": [
+        3,
+        3
+      ]
+    },
+    "original_events": [
+      {
+        "id": "2:1:0:9",
+        "tick": 3840,
+        "quarter_position": 4.0,
+        "duration_ticks": 480,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:10",
+        "tick": 4320,
+        "quarter_position": 4.5,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 3,
+            "midi": 48,
+            "pitch": "C3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:11",
+        "tick": 4560,
+        "quarter_position": 4.75,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:12",
+        "tick": 4800,
+        "quarter_position": 5.0,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 3,
+            "midi": 48,
+            "pitch": "C3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:13",
+        "tick": 5040,
+        "quarter_position": 5.25,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "pitch": "C#3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:14",
+        "tick": 5280,
+        "quarter_position": 5.5,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "pitch": "D3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:15",
+        "tick": 5520,
+        "quarter_position": 5.75,
+        "duration_ticks": 480,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 3,
+            "midi": 43,
+            "pitch": "G2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      }
+    ],
+    "rationale": "C и C♯ выделены из исходного окна, длительности изменены.",
+    "change_type": "replace_within_existing_window",
+    "harmonic_context_at_edited_attacks": [
+      {
+        "tick": 3840,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:10",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:1",
+            "notes": [
+              {
+                "string": 6,
+                "fret": 5,
+                "midi": 45,
+                "pitch": "A2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:16",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 4320,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:11",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 3,
+                "midi": 36,
+                "pitch": "C2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:2",
+            "notes": [
+              {
+                "string": 5,
+                "fret": 3,
+                "midi": 48,
+                "pitch": "C3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:18",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 4560,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:12",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:3",
+            "notes": [
+              {
+                "string": 6,
+                "fret": 5,
+                "midi": 45,
+                "pitch": "A2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:19",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 40,
+                "midi": 40,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 5280,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:15",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 5,
+                "midi": 38,
+                "pitch": "D2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:6",
+            "notes": [
+              {
+                "string": 5,
+                "fret": 5,
+                "midi": 50,
+                "pitch": "D3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:22",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chord-embellishment",
+    "written_measure": 1,
+    "playback_occurrence": 2,
+    "start_tick": 10080,
+    "end_tick": 11520,
+    "duration_ticks": 1440,
+    "duration_seconds_at_score_tempo": 1.25,
+    "start_quarter": 10.5,
+    "end_quarter": 12.0,
+    "previous": {
+      "event_id": "2:1:0:27",
+      "tick": 9360,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "tie",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "hand_fret_range": null
+    },
+    "next": null,
+    "original_events": [
+      {
+        "id": "2:1:0:29",
+        "tick": 10080,
+        "quarter_position": 10.5,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "pitch": "E3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:30",
+        "tick": 10320,
+        "quarter_position": 10.75,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "pitch": "E3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:31",
+        "tick": 10560,
+        "quarter_position": 11.0,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "pitch": "E3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:32",
+        "tick": 10800,
+        "quarter_position": 11.25,
+        "duration_ticks": 480,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 3,
+            "fret": 7,
+            "midi": 62,
+            "pitch": "D4",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "pitch": "D3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:33",
+        "tick": 11280,
+        "quarter_position": 11.75,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "pitch": "E3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      }
+    ],
+    "rationale": "Исходное созвучие разложено по струнам.",
+    "change_type": "replace_within_existing_window",
+    "harmonic_context_at_edited_attacks": [
+      {
+        "tick": 10080,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:30",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:21",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 6,
+                "midi": 61,
+                "pitch": "C#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 7,
+                "midi": 52,
+                "pitch": "E3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:42",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 40,
+                "midi": 40,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 10200,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:30",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:21",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 6,
+                "midi": 61,
+                "pitch": "C#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 7,
+                "midi": 52,
+                "pitch": "E3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:42",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 40,
+                "midi": 40,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 10320,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:31",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:22",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 6,
+                "midi": 61,
+                "pitch": "C#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 7,
+                "midi": 52,
+                "pitch": "E3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:43",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 11280,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:34",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:25",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 6,
+                "midi": 61,
+                "pitch": "C#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 7,
+                "midi": 52,
+                "pitch": "E3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:47",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 40,
+                "midi": 40,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rhythmic-variation",
+    "written_measure": 1,
+    "playback_occurrence": 2,
+    "start_tick": 10080,
+    "end_tick": 11520,
+    "duration_ticks": 1440,
+    "duration_seconds_at_score_tempo": 1.25,
+    "start_quarter": 10.5,
+    "end_quarter": 12.0,
+    "previous": {
+      "event_id": "2:1:0:27",
+      "tick": 9360,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "tie",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "hand_fret_range": null
+    },
+    "next": null,
+    "original_events": [
+      {
+        "id": "2:1:0:29",
+        "tick": 10080,
+        "quarter_position": 10.5,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "pitch": "E3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:30",
+        "tick": 10320,
+        "quarter_position": 10.75,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "pitch": "E3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:31",
+        "tick": 10560,
+        "quarter_position": 11.0,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "pitch": "E3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:32",
+        "tick": 10800,
+        "quarter_position": 11.25,
+        "duration_ticks": 480,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 3,
+            "fret": 7,
+            "midi": 62,
+            "pitch": "D4",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "pitch": "D3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:33",
+        "tick": 11280,
+        "quarter_position": 11.75,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 4,
+            "fret": 7,
+            "midi": 57,
+            "pitch": "A3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 5,
+            "fret": 7,
+            "midi": 52,
+            "pitch": "E3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          },
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      }
+    ],
+    "rationale": "Часть атак сдвинута на 1/8 четверти (120 тиков).",
+    "change_type": "replace_within_existing_window",
+    "harmonic_context_at_edited_attacks": [
+      {
+        "tick": 10080,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:30",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:21",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 6,
+                "midi": 61,
+                "pitch": "C#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 7,
+                "midi": 52,
+                "pitch": "E3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:42",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 40,
+                "midi": 40,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 10440,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:31",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:22",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 6,
+                "midi": 61,
+                "pitch": "C#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 7,
+                "midi": 52,
+                "pitch": "E3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:43",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 10560,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:32",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:23",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 6,
+                "midi": 61,
+                "pitch": "C#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 7,
+                "midi": 52,
+                "pitch": "E3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:44",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 10920,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:33",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 5,
+                "midi": 38,
+                "pitch": "D2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:24",
+            "notes": [
+              {
+                "string": 2,
+                "fret": 7,
+                "midi": 66,
+                "pitch": "F#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 7,
+                "midi": 62,
+                "pitch": "D4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 5,
+                "midi": 50,
+                "pitch": "D3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:45",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 40,
+                "midi": 40,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 11280,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:34",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:25",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 6,
+                "midi": 61,
+                "pitch": "C#4",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 7,
+                "midi": 57,
+                "pitch": "A3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 5,
+                "fret": 7,
+                "midi": 52,
+                "pitch": "E3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:47",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 40,
+                "midi": 40,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free-variation",
+    "written_measure": 1,
+    "playback_occurrence": 2,
+    "start_tick": 3840,
+    "end_tick": 5760,
+    "duration_ticks": 1920,
+    "duration_seconds_at_score_tempo": 1.6666666666666667,
+    "start_quarter": 4.0,
+    "end_quarter": 6.0,
+    "previous": {
+      "event_id": "2:1:0:8",
+      "tick": 3600,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 9,
+          "midi": 64,
+          "pitch": "E4",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "hand_fret_range": [
+        7,
+        9
+      ]
+    },
+    "next": {
+      "event_id": "2:1:0:16",
+      "tick": 6000,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43,
+          "pitch": "G2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "hand_fret_range": [
+        3,
+        3
+      ]
+    },
+    "original_events": [
+      {
+        "id": "2:1:0:9",
+        "tick": 3840,
+        "quarter_position": 4.0,
+        "duration_ticks": 480,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:10",
+        "tick": 4320,
+        "quarter_position": 4.5,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 3,
+            "midi": 48,
+            "pitch": "C3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:11",
+        "tick": 4560,
+        "quarter_position": 4.75,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 5,
+            "midi": 45,
+            "pitch": "A2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:12",
+        "tick": 4800,
+        "quarter_position": 5.0,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 3,
+            "midi": 48,
+            "pitch": "C3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:13",
+        "tick": 5040,
+        "quarter_position": 5.25,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 4,
+            "midi": 49,
+            "pitch": "C#3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:14",
+        "tick": 5280,
+        "quarter_position": 5.5,
+        "duration_ticks": 240,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 5,
+            "fret": 5,
+            "midi": 50,
+            "pitch": "D3",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 240,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      },
+      {
+        "id": "2:1:0:15",
+        "tick": 5520,
+        "quarter_position": 5.75,
+        "duration_ticks": 480,
+        "rest": false,
+        "voice": 0,
+        "notes": [
+          {
+            "string": 6,
+            "fret": 3,
+            "midi": 43,
+            "pitch": "G2",
+            "type": "normal",
+            "velocity": 95,
+            "duration_ticks": 480,
+            "effects": [],
+            "effect_parameters": {
+              "bend_points": [],
+              "slides": [],
+              "left_finger": "open",
+              "right_finger": "open"
+            },
+            "left_finger_source": "open"
+          }
+        ]
+      }
+    ],
+    "rationale": "Чередование созвучия, верхнего голоса и пауз.",
+    "change_type": "replace_within_existing_window",
+    "harmonic_context_at_edited_attacks": [
+      {
+        "tick": 3840,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:10",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 5,
+                "midi": 33,
+                "pitch": "A1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:1",
+            "notes": [
+              {
+                "string": 6,
+                "fret": 5,
+                "midi": 45,
+                "pitch": "A2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:16",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 4320,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:11",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 3,
+                "midi": 36,
+                "pitch": "C2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:2",
+            "notes": [
+              {
+                "string": 5,
+                "fret": 3,
+                "midi": 48,
+                "pitch": "C3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:18",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "tie",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 4,
+                "fret": 36,
+                "midi": 36,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 5160,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:14",
+            "notes": [
+              {
+                "string": 3,
+                "fret": 4,
+                "midi": 37,
+                "pitch": "C#2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:5",
+            "notes": [
+              {
+                "string": 5,
+                "fret": 4,
+                "midi": 49,
+                "pitch": "C#3",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:21",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tick": 5520,
+        "ensemble": [
+          {
+            "track": "Bass",
+            "event_id": "1:1:0:16",
+            "notes": [
+              {
+                "string": 4,
+                "fret": 3,
+                "midi": 31,
+                "pitch": "G1",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Guitar II",
+            "event_id": "3:1:0:7",
+            "notes": [
+              {
+                "string": 6,
+                "fret": 3,
+                "midi": 43,
+                "pitch": "G2",
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 480,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          },
+          {
+            "track": "Drums",
+            "event_id": "4:1:0:23",
+            "notes": [
+              {
+                "string": 1,
+                "fret": 46,
+                "midi": 46,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              },
+              {
+                "string": 3,
+                "fret": 40,
+                "midi": 40,
+                "pitch": null,
+                "type": "normal",
+                "velocity": 95,
+                "duration_ticks": 240,
+                "effects": [],
+                "effect_parameters": {
+                  "bend_points": [],
+                  "slides": [],
+                  "left_finger": "open",
+                  "right_finger": "open"
+                },
+                "left_finger_source": "open"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

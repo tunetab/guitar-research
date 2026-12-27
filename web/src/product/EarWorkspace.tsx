@@ -9,21 +9,16 @@ import {emptyEarProgress,guidedHints,readEarProgress,writeEarProgress,type EarFr
  type EarProgress,type EarProgressMap} from './earTypes';
 import './ear-workspace.css';
 
-type Loaded={lessons:EarFragment[];scores:Record<string,ScoreFragment>;titles:Record<string,string>;
+export type Loaded={lessons:EarFragment[];scores:Record<string,ScoreFragment>;titles:Record<string,string>;
  original:Record<string,boolean>};
-const directions=[
- {id:'riff',label:'Риффы',ids:['riff']},
- {id:'rhythm',label:'Ритм-гитара',ids:['rhythm']},
- {id:'solo',label:'Соло',ids:['solo-a','solo-b']},
-];
 const solfege=['до','до-диез','ре','ми-бемоль','ми','фа','фа-диез','соль','ля-бемоль','ля','си-бемоль','си'];
 function hintPitches(h:EarHint):number[] {
  if(h.scale)return h.scale.pitch_classes.map(pc=>h.scale!.root_midi+((pc-h.scale!.root_midi%12+12)%12)).sort((a,b)=>a-b);
  return [...new Set((h.snapshot?.view?.positions??h.snapshot?.positions??[]).map(p=>p.midi))].sort((a,b)=>a-b);
 }
 
-export function EarWorkspace({selected,select,onCompletion,onPractice}:{
- selected:string;select:(id:string)=>void;onCompletion:(all:boolean)=>void;onPractice:(id:string)=>void
+export function EarWorkspace({selected,select,onCompletion,onPractice,provided}:{
+ selected:string;select:(id:string)=>void;onCompletion:(all:boolean)=>void;onPractice:(id:string)=>void;provided?:Loaded
 }) {
  const [data,setData]=useState<Loaded|null>(null);
  const [error,setError]=useState(false),[retry,setRetry]=useState(0);
@@ -31,6 +26,7 @@ export function EarWorkspace({selected,select,onCompletion,onPractice}:{
  const [assessing,setAssessing]=useState(false);
  const examples=useEarExample();
  useEffect(()=>{
+  if(provided){setData(provided);return;}
   const controller=new AbortController();
   const get=async<T,>(url:string):Promise<T>=>{
    const r=await fetch(url,{signal:controller.signal});
@@ -50,7 +46,7 @@ export function EarWorkspace({selected,select,onCompletion,onPractice}:{
    setData({lessons:ear.fragments,scores,titles,original});setError(false);
   }).catch(()=>{if(!controller.signal.aborted)setError(true);});
   return ()=>controller.abort();
- },[retry]);
+ },[retry,provided]);
  const lesson=data?.lessons.find(f=>f.id===selected)??data?.lessons[0];
  const current=lesson?(progress[lesson.id]??emptyEarProgress()):emptyEarProgress();
  function save(next:EarProgress) {
@@ -74,7 +70,7 @@ export function EarWorkspace({selected,select,onCompletion,onPractice}:{
  }
  if(error)return <p role="status">Урок недоступен. <button onClick={()=>{setError(false);setRetry(n=>n+1);}}>Повторить</button></p>;
  if(!data||!lesson)return <p role="status">Загружаем урок…</p>;
- const groups=directions.map(g=>({...g,items:g.ids.flatMap(id=>data.lessons.filter(f=>f.id===id))})).filter(g=>g.items.length);
+ const groups=[{id:'all',label:'Фрагменты',items:data.lessons}];
  const group=groups.find(g=>g.items.some(f=>f.id===lesson.id))??groups[0];
  const steps=lesson.parts.flatMap(p=>p.hints.filter(h=>h.type!=='LISTENING_FOCUS')
   .map(h=>({key:p.id+':'+h.id,hint:h,part:p})));

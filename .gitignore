@@ -7,11 +7,26 @@ node_modules/
 dist/
 .env
 .DS_Store
-workspace/*
-!workspace/README.md
-!workspace/.gitkeep
 *.mp3
 *.gp3
 *.gp4
 *.gp5
 *.tsbuildinfo
+
+# Private recordings, rendered audio and credentials
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.aiff
+.env.*
+!.env.example
+
+# Historical patches may embed binary audio
+archive/workspace/**/*.patch
+
+# Research inputs explicitly versioned for reproducibility
+!workspace/living-loving-maid/sources/original.mp3
+!workspace/living-loving-maid/sources/guitar.gp3
+!workspace/generated/gimme-shelter/sources/original.mp3
+!workspace/generated/gimme-shelter/sources/score.gp3

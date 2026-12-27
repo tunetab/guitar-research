@@ -1,0 +1,439 @@
+{
+  "schema_version": "research-sync-1",
+  "provenance": "algorithmic_estimate",
+  "repeat_interpretation": "Each explicit repeat start and end occurs on one written measure; repeatClose is additional plays. No alternate endings.",
+  "score_unfolded_duration_seconds": 161.04166666666666,
+  "limitations": [
+    "Global tempo model cannot track drift. Correlation is a fit score, not calibrated confidence.",
+    "Source filenames do not establish original recording or arrangement identity.",
+    "Percussive matching does not establish pitched-content agreement or section labels."
+  ],
+  "sources": [
+    {
+      "source": "original.mp3",
+      "sha256": "7e947f854b915b8ebe893e5d2958622263622b1742042962e4b497c32fa5d7c4",
+      "duration_seconds": 162.5338775510204,
+      "method": "Global linear score drum-onset / audio spectral-flux correlation; 50Hz grid; scale .940\u20131.040, offset -2 to +3sec. No manual auditory validation.",
+      "status": "algorithmic_estimate_unverified",
+      "score_seconds_scale": 0.947,
+      "audio_offset_seconds": 2.0600000000000036,
+      "correlation": 0.5288918327103552,
+      "top_candidates": [
+        [
+          0.5288918327103552,
+          0.947,
+          2.0600000000000036
+        ],
+        [
+          0.5250873287567073,
+          0.947,
+          2.260000000000004
+        ],
+        [
+          0.5247197477774797,
+          0.947,
+          1.8600000000000034
+        ],
+        [
+          0.5167206330150288,
+          0.947,
+          2.460000000000004
+        ],
+        [
+          0.515230223868691,
+          0.947,
+          2.8400000000000043
+        ]
+      ],
+      "mapping": [
+        {
+          "measure": 1,
+          "occurrence": 1,
+          "start_seconds": 2.06,
+          "end_seconds": 11.53
+        },
+        {
+          "measure": 1,
+          "occurrence": 2,
+          "start_seconds": 11.53,
+          "end_seconds": 21.0
+        },
+        {
+          "measure": 2,
+          "occurrence": 1,
+          "start_seconds": 21.0,
+          "end_seconds": 30.47
+        },
+        {
+          "measure": 3,
+          "occurrence": 1,
+          "start_seconds": 30.47,
+          "end_seconds": 31.259
+        },
+        {
+          "measure": 3,
+          "occurrence": 2,
+          "start_seconds": 31.259,
+          "end_seconds": 32.048
+        },
+        {
+          "measure": 3,
+          "occurrence": 3,
+          "start_seconds": 32.048,
+          "end_seconds": 32.838
+        },
+        {
+          "measure": 4,
+          "occurrence": 1,
+          "start_seconds": 32.838,
+          "end_seconds": 42.307
+        },
+        {
+          "measure": 5,
+          "occurrence": 1,
+          "start_seconds": 42.307,
+          "end_seconds": 48.621
+        },
+        {
+          "measure": 5,
+          "occurrence": 2,
+          "start_seconds": 48.621,
+          "end_seconds": 54.934
+        },
+        {
+          "measure": 6,
+          "occurrence": 1,
+          "start_seconds": 54.934,
+          "end_seconds": 64.404
+        },
+        {
+          "measure": 7,
+          "occurrence": 1,
+          "start_seconds": 64.404,
+          "end_seconds": 65.193
+        },
+        {
+          "measure": 7,
+          "occurrence": 2,
+          "start_seconds": 65.193,
+          "end_seconds": 65.983
+        },
+        {
+          "measure": 7,
+          "occurrence": 3,
+          "start_seconds": 65.983,
+          "end_seconds": 66.772
+        },
+        {
+          "measure": 8,
+          "occurrence": 1,
+          "start_seconds": 66.772,
+          "end_seconds": 76.242
+        },
+        {
+          "measure": 9,
+          "occurrence": 1,
+          "start_seconds": 76.242,
+          "end_seconds": 85.712
+        },
+        {
+          "measure": 10,
+          "occurrence": 1,
+          "start_seconds": 85.712,
+          "end_seconds": 95.182
+        },
+        {
+          "measure": 11,
+          "occurrence": 1,
+          "start_seconds": 95.182,
+          "end_seconds": 98.338
+        },
+        {
+          "measure": 12,
+          "occurrence": 1,
+          "start_seconds": 98.338,
+          "end_seconds": 107.808
+        },
+        {
+          "measure": 13,
+          "occurrence": 1,
+          "start_seconds": 107.808,
+          "end_seconds": 114.122
+        },
+        {
+          "measure": 13,
+          "occurrence": 2,
+          "start_seconds": 114.122,
+          "end_seconds": 120.435
+        },
+        {
+          "measure": 14,
+          "occurrence": 1,
+          "start_seconds": 120.435,
+          "end_seconds": 129.905
+        },
+        {
+          "measure": 15,
+          "occurrence": 1,
+          "start_seconds": 129.905,
+          "end_seconds": 130.694
+        },
+        {
+          "measure": 15,
+          "occurrence": 2,
+          "start_seconds": 130.694,
+          "end_seconds": 131.483
+        },
+        {
+          "measure": 15,
+          "occurrence": 3,
+          "start_seconds": 131.483,
+          "end_seconds": 132.273
+        },
+        {
+          "measure": 16,
+          "occurrence": 1,
+          "start_seconds": 132.273,
+          "end_seconds": 141.743
+        },
+        {
+          "measure": 17,
+          "occurrence": 1,
+          "start_seconds": 141.743,
+          "end_seconds": 148.056
+        },
+        {
+          "measure": 17,
+          "occurrence": 2,
+          "start_seconds": 148.056,
+          "end_seconds": 154.369
+        },
+        {
+          "measure": 18,
+          "occurrence": 1,
+          "start_seconds": 154.369,
+          "end_seconds": 154.468
+        },
+        {
+          "measure": 19,
+          "occurrence": 1,
+          "start_seconds": 154.468,
+          "end_seconds": 154.566
+        }
+      ]
+    },
+    {
+      "source": "drum-backing.mp3",
+      "sha256": "18bf614036fedbcf703ab0714bfbc91ccab76aa6d0d44ef3daf24df6edb642fb",
+      "duration_seconds": 159.384,
+      "method": "Global linear score drum-onset / audio spectral-flux correlation; 50Hz grid; scale .940\u20131.040, offset -2 to +3sec. No manual auditory validation.",
+      "status": "algorithmic_estimate_unverified",
+      "score_seconds_scale": 0.95,
+      "audio_offset_seconds": 1.7400000000000033,
+      "correlation": 0.31349693517213084,
+      "top_candidates": [
+        [
+          0.31349693517213084,
+          0.95,
+          1.7400000000000033
+        ],
+        [
+          0.31127551679702387,
+          0.95,
+          1.9400000000000035
+        ],
+        [
+          0.3096842964977448,
+          0.95,
+          1.5400000000000031
+        ],
+        [
+          0.30857762663739746,
+          0.95,
+          1.340000000000003
+        ],
+        [
+          0.3026863443004605,
+          0.95,
+          2.720000000000004
+        ]
+      ],
+      "mapping": [
+        {
+          "measure": 1,
+          "occurrence": 1,
+          "start_seconds": 1.74,
+          "end_seconds": 11.24
+        },
+        {
+          "measure": 1,
+          "occurrence": 2,
+          "start_seconds": 11.24,
+          "end_seconds": 20.74
+        },
+        {
+          "measure": 2,
+          "occurrence": 1,
+          "start_seconds": 20.74,
+          "end_seconds": 30.24
+        },
+        {
+          "measure": 3,
+          "occurrence": 1,
+          "start_seconds": 30.24,
+          "end_seconds": 31.032
+        },
+        {
+          "measure": 3,
+          "occurrence": 2,
+          "start_seconds": 31.032,
+          "end_seconds": 31.823
+        },
+        {
+          "measure": 3,
+          "occurrence": 3,
+          "start_seconds": 31.823,
+          "end_seconds": 32.615
+        },
+        {
+          "measure": 4,
+          "occurrence": 1,
+          "start_seconds": 32.615,
+          "end_seconds": 42.115
+        },
+        {
+          "measure": 5,
+          "occurrence": 1,
+          "start_seconds": 42.115,
+          "end_seconds": 48.448
+        },
+        {
+          "measure": 5,
+          "occurrence": 2,
+          "start_seconds": 48.448,
+          "end_seconds": 54.782
+        },
+        {
+          "measure": 6,
+          "occurrence": 1,
+          "start_seconds": 54.782,
+          "end_seconds": 64.282
+        },
+        {
+          "measure": 7,
+          "occurrence": 1,
+          "start_seconds": 64.282,
+          "end_seconds": 65.073
+        },
+        {
+          "measure": 7,
+          "occurrence": 2,
+          "start_seconds": 65.073,
+          "end_seconds": 65.865
+        },
+        {
+          "measure": 7,
+          "occurrence": 3,
+          "start_seconds": 65.865,
+          "end_seconds": 66.657
+        },
+        {
+          "measure": 8,
+          "occurrence": 1,
+          "start_seconds": 66.657,
+          "end_seconds": 76.157
+        },
+        {
+          "measure": 9,
+          "occurrence": 1,
+          "start_seconds": 76.157,
+          "end_seconds": 85.657
+        },
+        {
+          "measure": 10,
+          "occurrence": 1,
+          "start_seconds": 85.657,
+          "end_seconds": 95.157
+        },
+        {
+          "measure": 11,
+          "occurrence": 1,
+          "start_seconds": 95.157,
+          "end_seconds": 98.323
+        },
+        {
+          "measure": 12,
+          "occurrence": 1,
+          "start_seconds": 98.323,
+          "end_seconds": 107.823
+        },
+        {
+          "measure": 13,
+          "occurrence": 1,
+          "start_seconds": 107.823,
+          "end_seconds": 114.157
+        },
+        {
+          "measure": 13,
+          "occurrence": 2,
+          "start_seconds": 114.157,
+          "end_seconds": 120.49
+        },
+        {
+          "measure": 14,
+          "occurrence": 1,
+          "start_seconds": 120.49,
+          "end_seconds": 129.99
+        },
+        {
+          "measure": 15,
+          "occurrence": 1,
+          "start_seconds": 129.99,
+          "end_seconds": 130.782
+        },
+        {
+          "measure": 15,
+          "occurrence": 2,
+          "start_seconds": 130.782,
+          "end_seconds": 131.573
+        },
+        {
+          "measure": 15,
+          "occurrence": 3,
+          "start_seconds": 131.573,
+          "end_seconds": 132.365
+        },
+        {
+          "measure": 16,
+          "occurrence": 1,
+          "start_seconds": 132.365,
+          "end_seconds": 141.865
+        },
+        {
+          "measure": 17,
+          "occurrence": 1,
+          "start_seconds": 141.865,
+          "end_seconds": 148.198
+        },
+        {
+          "measure": 17,
+          "occurrence": 2,
+          "start_seconds": 148.198,
+          "end_seconds": 154.532
+        },
+        {
+          "measure": 18,
+          "occurrence": 1,
+          "start_seconds": 154.532,
+          "end_seconds": 154.631
+        },
+        {
+          "measure": 19,
+          "occurrence": 1,
+          "start_seconds": 154.631,
+          "end_seconds": 154.73
+        }
+      ]
+    }
+  ]
+}

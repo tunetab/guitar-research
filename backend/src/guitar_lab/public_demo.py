@@ -3,6 +3,7 @@
 from fastapi import FastAPI
 
 from .main import (
+    get_explore_preview,
     get_learning_catalog,
     get_learning_ear,
     get_learning_explore,
@@ -18,6 +19,7 @@ app.add_api_route("/api/learning/catalog", get_learning_catalog, methods=["GET"]
 app.add_api_route("/api/learning/improvisation", get_learning_improvisation, methods=["GET"])
 app.add_api_route("/api/learning/ear", get_learning_ear, methods=["GET"])
 app.add_api_route("/api/learning/explore", get_learning_explore, methods=["GET"])
+app.add_api_route("/api/learning/explore-preview", get_explore_preview, methods=["GET"])
 app.add_api_route("/api/learning/track-audio", get_learning_track_audio, methods=["GET", "HEAD"])
 
 app.add_api_route(

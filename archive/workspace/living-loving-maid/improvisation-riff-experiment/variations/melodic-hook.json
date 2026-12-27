@@ -1,0 +1,1650 @@
+{
+  "id": "melodic-hook",
+  "source_measure": 1,
+  "playback_occurrence": 2,
+  "edit_window_ticks": [
+    3840,
+    5760
+  ],
+  "rationale": "Верхний голос выделен из исходных событий, атаки перераспределены.",
+  "events": [
+    {
+      "id": "2:1:0:0",
+      "tick": 0,
+      "quarter_position": 0.0,
+      "duration_ticks": 1920,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 2,
+          "fret": 10,
+          "midi": 69,
+          "pitch": "A4",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 1920,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 3,
+          "fret": 9,
+          "midi": 64,
+          "pitch": "E4",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 1920,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 1920,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 1920,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:1",
+      "tick": 1920,
+      "quarter_position": 2.0,
+      "duration_ticks": 240,
+      "rest": true,
+      "voice": 0,
+      "notes": []
+    },
+    {
+      "id": "2:1:0:2",
+      "tick": 2160,
+      "quarter_position": 2.25,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:3",
+      "tick": 2400,
+      "quarter_position": 2.5,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:4",
+      "tick": 2640,
+      "quarter_position": 2.75,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:5",
+      "tick": 2880,
+      "quarter_position": 3.0,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:6",
+      "tick": 3120,
+      "quarter_position": 3.25,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 9,
+          "midi": 64,
+          "pitch": "E4",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:7",
+      "tick": 3360,
+      "quarter_position": 3.5,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 9,
+          "midi": 64,
+          "pitch": "E4",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:8",
+      "tick": 3600,
+      "quarter_position": 3.75,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 9,
+          "midi": 64,
+          "pitch": "E4",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 63,
+          "duration_ticks": 240,
+          "effects": [
+            "ghostNote"
+          ],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:9",
+      "tick": 3840,
+      "quarter_position": 4.0,
+      "duration_ticks": 360,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 360,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "origin_id": "2:1:0:9",
+      "provenance": "edited_from_supplied_score"
+    },
+    {
+      "id": "2:1:0:11",
+      "tick": 4320,
+      "quarter_position": 4.5,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "origin_id": "2:1:0:11",
+      "provenance": "edited_from_supplied_score"
+    },
+    {
+      "id": "2:1:0:12",
+      "tick": 4800,
+      "quarter_position": 5.0,
+      "duration_ticks": 360,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 5,
+          "fret": 3,
+          "midi": 48,
+          "pitch": "C3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "origin_id": "2:1:0:12",
+      "provenance": "edited_from_supplied_score"
+    },
+    {
+      "id": "2:1:0:15",
+      "tick": 5280,
+      "quarter_position": 5.5,
+      "duration_ticks": 480,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43,
+          "pitch": "G2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 480,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ],
+      "origin_id": "2:1:0:15",
+      "provenance": "edited_from_supplied_score"
+    },
+    {
+      "id": "2:1:0:16",
+      "tick": 6000,
+      "quarter_position": 6.25,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43,
+          "pitch": "G2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:17",
+      "tick": 6240,
+      "quarter_position": 6.5,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43,
+          "pitch": "G2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:18",
+      "tick": 6480,
+      "quarter_position": 6.75,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:19",
+      "tick": 6720,
+      "quarter_position": 7.0,
+      "duration_ticks": 480,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 5,
+          "fret": 3,
+          "midi": 48,
+          "pitch": "C3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 480,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:20",
+      "tick": 7200,
+      "quarter_position": 7.5,
+      "duration_ticks": 480,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 480,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:21",
+      "tick": 7680,
+      "quarter_position": 8.0,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43,
+          "pitch": "G2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:22",
+      "tick": 7920,
+      "quarter_position": 8.25,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:23",
+      "tick": 8160,
+      "quarter_position": 8.5,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "tie",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:24",
+      "tick": 8400,
+      "quarter_position": 8.75,
+      "duration_ticks": 480,
+      "rest": true,
+      "voice": 0,
+      "notes": []
+    },
+    {
+      "id": "2:1:0:25",
+      "tick": 8880,
+      "quarter_position": 9.25,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43,
+          "pitch": "G2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:26",
+      "tick": 9120,
+      "quarter_position": 9.5,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:27",
+      "tick": 9360,
+      "quarter_position": 9.75,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "tie",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:28",
+      "tick": 9600,
+      "quarter_position": 10.0,
+      "duration_ticks": 480,
+      "rest": true,
+      "voice": 0,
+      "notes": []
+    },
+    {
+      "id": "2:1:0:29",
+      "tick": 10080,
+      "quarter_position": 10.5,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 7,
+          "midi": 52,
+          "pitch": "E3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:30",
+      "tick": 10320,
+      "quarter_position": 10.75,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 7,
+          "midi": 52,
+          "pitch": "E3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:31",
+      "tick": 10560,
+      "quarter_position": 11.0,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 7,
+          "midi": 52,
+          "pitch": "E3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:32",
+      "tick": 10800,
+      "quarter_position": 11.25,
+      "duration_ticks": 480,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 7,
+          "midi": 62,
+          "pitch": "D4",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 480,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 480,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 5,
+          "midi": 50,
+          "pitch": "D3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 480,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    },
+    {
+      "id": "2:1:0:33",
+      "tick": 11280,
+      "quarter_position": 11.75,
+      "duration_ticks": 240,
+      "rest": false,
+      "voice": 0,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57,
+          "pitch": "A3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 5,
+          "fret": 7,
+          "midi": 52,
+          "pitch": "E3",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        },
+        {
+          "string": 6,
+          "fret": 5,
+          "midi": 45,
+          "pitch": "A2",
+          "type": "normal",
+          "velocity": 95,
+          "duration_ticks": 240,
+          "effects": [],
+          "effect_parameters": {
+            "bend_points": [],
+            "slides": [],
+            "left_finger": "open",
+            "right_finger": "open"
+          },
+          "left_finger_source": "open"
+        }
+      ]
+    }
+  ],
+  "finger_recommendations": [
+    {
+      "tick": 0,
+      "position_fret": 7,
+      "span": 3,
+      "suggested_fingers": [
+        {
+          "string": 2,
+          "fret": 10,
+          "finger": 4
+        },
+        {
+          "string": 3,
+          "fret": 9,
+          "finger": 3
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 2160,
+      "position_fret": 7,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 2400,
+      "position_fret": 7,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 2640,
+      "position_fret": 7,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 2880,
+      "position_fret": 7,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 3120,
+      "position_fret": 7,
+      "span": 2,
+      "suggested_fingers": [
+        {
+          "string": 3,
+          "fret": 9,
+          "finger": 3
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 3360,
+      "position_fret": 7,
+      "span": 2,
+      "suggested_fingers": [
+        {
+          "string": 3,
+          "fret": 9,
+          "finger": 3
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 3600,
+      "position_fret": 7,
+      "span": 2,
+      "suggested_fingers": [
+        {
+          "string": 3,
+          "fret": 9,
+          "finger": 3
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 3840,
+      "position_fret": 5,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 4320,
+      "position_fret": 5,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 4800,
+      "position_fret": 3,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 5,
+          "fret": 3,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 5280,
+      "position_fret": 3,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 3,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 6000,
+      "position_fret": 3,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 3,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 6240,
+      "position_fret": 3,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 3,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 6480,
+      "position_fret": 5,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 6720,
+      "position_fret": 3,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 5,
+          "fret": 3,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 7200,
+      "position_fret": 5,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 7680,
+      "position_fret": 3,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 3,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 7920,
+      "position_fret": 5,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 8880,
+      "position_fret": 3,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 3,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 9120,
+      "position_fret": 5,
+      "span": 0,
+      "suggested_fingers": [
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 10080,
+      "position_fret": 5,
+      "span": 2,
+      "suggested_fingers": [
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 5,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 10320,
+      "position_fret": 5,
+      "span": 2,
+      "suggested_fingers": [
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 5,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 10560,
+      "position_fret": 5,
+      "span": 2,
+      "suggested_fingers": [
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 5,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 10800,
+      "position_fret": 5,
+      "span": 2,
+      "suggested_fingers": [
+        {
+          "string": 3,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 5,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    },
+    {
+      "tick": 11280,
+      "position_fret": 5,
+      "span": 2,
+      "suggested_fingers": [
+        {
+          "string": 4,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 5,
+          "fret": 7,
+          "finger": 3
+        },
+        {
+          "string": 6,
+          "fret": 5,
+          "finger": 1
+        }
+      ],
+      "needs_review": false
+    }
+  ],
+  "provenance": "source score with explicit edits; not performer fingering"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "living-loving-maid",
+  "title": "Living Loving Maid (She’s Just a Woman)",
+  "artist": "Led Zeppelin",
+  "sources": [
+    {
+      "id": "audio",
+      "type": "AUDIO",
+      "filename": "Led Zeppelin - Living Loving Maid .mp3",
+      "contentType": "audio/mpeg",
+      "storageKey": "sources/original.mp3"
+    },
+    {
+      "id": "guitar_pro",
+      "type": "GUITAR_PRO",
+      "filename": "led-zeppelin-living_loving_maid.gp3",
+      "contentType": "application/octet-stream",
+      "storageKey": "sources/guitar.gp3"
+    }
+  ],
+  "createdAt": "2026-12-27T08:11:35.847553+00:00"
+}

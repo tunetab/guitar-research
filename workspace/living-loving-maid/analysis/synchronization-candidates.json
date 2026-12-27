@@ -1,0 +1,195 @@
+{
+  "schema_version": "research-sync-1",
+  "provenance": "algorithmic_estimate",
+  "limitations": [
+    "Global linear fit cannot track drift.",
+    "Percussion correlation does not verify guitar or section identity."
+  ],
+  "sources": [
+    {
+      "source": "original.mp3",
+      "sha256": "18bf614036fedbcf703ab0714bfbc91ccab76aa6d0d44ef3daf24df6edb642fb",
+      "duration_seconds": 159.384,
+      "status": "algorithmic_estimate_unverified",
+      "score_seconds_scale": 0.95,
+      "audio_offset_seconds": 1.7400000000000033,
+      "correlation": 0.3134969404985673,
+      "mapping": [
+        {
+          "measure": 1,
+          "occurrence": 1,
+          "start_seconds": 1.74,
+          "end_seconds": 11.24
+        },
+        {
+          "measure": 1,
+          "occurrence": 2,
+          "start_seconds": 11.24,
+          "end_seconds": 20.74
+        },
+        {
+          "measure": 2,
+          "occurrence": 1,
+          "start_seconds": 20.74,
+          "end_seconds": 30.24
+        },
+        {
+          "measure": 3,
+          "occurrence": 1,
+          "start_seconds": 30.24,
+          "end_seconds": 31.032
+        },
+        {
+          "measure": 3,
+          "occurrence": 2,
+          "start_seconds": 31.032,
+          "end_seconds": 31.823
+        },
+        {
+          "measure": 3,
+          "occurrence": 3,
+          "start_seconds": 31.823,
+          "end_seconds": 32.615
+        },
+        {
+          "measure": 4,
+          "occurrence": 1,
+          "start_seconds": 32.615,
+          "end_seconds": 42.115
+        },
+        {
+          "measure": 5,
+          "occurrence": 1,
+          "start_seconds": 42.115,
+          "end_seconds": 48.448
+        },
+        {
+          "measure": 5,
+          "occurrence": 2,
+          "start_seconds": 48.448,
+          "end_seconds": 54.782
+        },
+        {
+          "measure": 6,
+          "occurrence": 1,
+          "start_seconds": 54.782,
+          "end_seconds": 64.282
+        },
+        {
+          "measure": 7,
+          "occurrence": 1,
+          "start_seconds": 64.282,
+          "end_seconds": 65.073
+        },
+        {
+          "measure": 7,
+          "occurrence": 2,
+          "start_seconds": 65.073,
+          "end_seconds": 65.865
+        },
+        {
+          "measure": 7,
+          "occurrence": 3,
+          "start_seconds": 65.865,
+          "end_seconds": 66.657
+        },
+        {
+          "measure": 8,
+          "occurrence": 1,
+          "start_seconds": 66.657,
+          "end_seconds": 76.157
+        },
+        {
+          "measure": 9,
+          "occurrence": 1,
+          "start_seconds": 76.157,
+          "end_seconds": 85.657
+        },
+        {
+          "measure": 10,
+          "occurrence": 1,
+          "start_seconds": 85.657,
+          "end_seconds": 95.157
+        },
+        {
+          "measure": 11,
+          "occurrence": 1,
+          "start_seconds": 95.157,
+          "end_seconds": 98.323
+        },
+        {
+          "measure": 12,
+          "occurrence": 1,
+          "start_seconds": 98.323,
+          "end_seconds": 107.823
+        },
+        {
+          "measure": 13,
+          "occurrence": 1,
+          "start_seconds": 107.823,
+          "end_seconds": 114.157
+        },
+        {
+          "measure": 13,
+          "occurrence": 2,
+          "start_seconds": 114.157,
+          "end_seconds": 120.49
+        },
+        {
+          "measure": 14,
+          "occurrence": 1,
+          "start_seconds": 120.49,
+          "end_seconds": 129.99
+        },
+        {
+          "measure": 15,
+          "occurrence": 1,
+          "start_seconds": 129.99,
+          "end_seconds": 130.782
+        },
+        {
+          "measure": 15,
+          "occurrence": 2,
+          "start_seconds": 130.782,
+          "end_seconds": 131.573
+        },
+        {
+          "measure": 15,
+          "occurrence": 3,
+          "start_seconds": 131.573,
+          "end_seconds": 132.365
+        },
+        {
+          "measure": 16,
+          "occurrence": 1,
+          "start_seconds": 132.365,
+          "end_seconds": 141.865
+        },
+        {
+          "measure": 17,
+          "occurrence": 1,
+          "start_seconds": 141.865,
+          "end_seconds": 148.198
+        },
+        {
+          "measure": 17,
+          "occurrence": 2,
+          "start_seconds": 148.198,
+          "end_seconds": 154.532
+        },
+        {
+          "measure": 18,
+          "occurrence": 1,
+          "start_seconds": 154.532,
+          "end_seconds": 154.631
+        },
+        {
+          "measure": 19,
+          "occurrence": 1,
+          "start_seconds": 154.631,
+          "end_seconds": 154.73
+        }
+      ]
+    }
+  ]
+}

@@ -26,12 +26,11 @@ prompts/
   guitar-tutor.md           полный Guitar Tutor
   ear-teacher.md            разделы 15–16 исходной спецификации
   improvisation-mentor.md   актуальный полный промпт Improvisation
-  improvisation-tutor.md    прежний полный промпт эксперимента
   specifications/           полные исходные задания по UX
 workspace/
   generated/<run-id>/        новые локальные результаты
   living-loving-maid/       существующий рабочий урок
-archive/                    история экспериментов
+archive/                    история экспериментов и старый Improvisation Tutor
 ```
 
 Перечень перенесённых материалов находится в [README архива](../archive/README.md). Исторические материалы, требуемые старым уроком, оставлены на месте.

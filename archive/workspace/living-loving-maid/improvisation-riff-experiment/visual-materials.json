@@ -1,0 +1,365 @@
+[
+  {
+    "id": "melodic-hook",
+    "window_ticks": [
+      3840,
+      5760
+    ],
+    "strings": 6,
+    "fret_range": [
+      3,
+      5
+    ],
+    "positions": [
+      {
+        "string": 5,
+        "fret": 3,
+        "midi": 48,
+        "pitch": "C3",
+        "interval_from_A_semitones": 3
+      },
+      {
+        "string": 6,
+        "fret": 3,
+        "midi": 43,
+        "pitch": "G2",
+        "interval_from_A_semitones": 10
+      },
+      {
+        "string": 6,
+        "fret": 5,
+        "midi": 45,
+        "pitch": "A2",
+        "interval_from_A_semitones": 0
+      }
+    ],
+    "rhythm": [
+      {
+        "tick": 3840,
+        "duration_ticks": 360,
+        "strings": [
+          6
+        ]
+      },
+      {
+        "tick": 4320,
+        "duration_ticks": 240,
+        "strings": [
+          6
+        ]
+      },
+      {
+        "tick": 4800,
+        "duration_ticks": 360,
+        "strings": [
+          5
+        ]
+      },
+      {
+        "tick": 5280,
+        "duration_ticks": 480,
+        "strings": [
+          6
+        ]
+      }
+    ],
+    "tab_file": "tablatures.md"
+  },
+  {
+    "id": "blues-variation",
+    "window_ticks": [
+      3840,
+      5760
+    ],
+    "strings": 6,
+    "fret_range": [
+      3,
+      5
+    ],
+    "positions": [
+      {
+        "string": 5,
+        "fret": 3,
+        "midi": 48,
+        "pitch": "C3",
+        "interval_from_A_semitones": 3
+      },
+      {
+        "string": 5,
+        "fret": 4,
+        "midi": 49,
+        "pitch": "C#3",
+        "interval_from_A_semitones": 4
+      },
+      {
+        "string": 6,
+        "fret": 3,
+        "midi": 43,
+        "pitch": "G2",
+        "interval_from_A_semitones": 10
+      },
+      {
+        "string": 6,
+        "fret": 5,
+        "midi": 45,
+        "pitch": "A2",
+        "interval_from_A_semitones": 0
+      }
+    ],
+    "rhythm": [
+      {
+        "tick": 3840,
+        "duration_ticks": 360,
+        "strings": [
+          6
+        ]
+      },
+      {
+        "tick": 4320,
+        "duration_ticks": 240,
+        "strings": [
+          5
+        ]
+      },
+      {
+        "tick": 4560,
+        "duration_ticks": 480,
+        "strings": [
+          5
+        ]
+      },
+      {
+        "tick": 5280,
+        "duration_ticks": 480,
+        "strings": [
+          6
+        ]
+      }
+    ],
+    "tab_file": "tablatures.md"
+  },
+  {
+    "id": "chord-embellishment",
+    "window_ticks": [
+      10080,
+      11520
+    ],
+    "strings": 6,
+    "fret_range": [
+      5,
+      7
+    ],
+    "positions": [
+      {
+        "string": 4,
+        "fret": 7,
+        "midi": 57,
+        "pitch": "A3",
+        "interval_from_A_semitones": 0
+      },
+      {
+        "string": 5,
+        "fret": 7,
+        "midi": 52,
+        "pitch": "E3",
+        "interval_from_A_semitones": 7
+      },
+      {
+        "string": 6,
+        "fret": 5,
+        "midi": 45,
+        "pitch": "A2",
+        "interval_from_A_semitones": 0
+      }
+    ],
+    "rhythm": [
+      {
+        "tick": 10080,
+        "duration_ticks": 120,
+        "strings": [
+          6
+        ]
+      },
+      {
+        "tick": 10200,
+        "duration_ticks": 120,
+        "strings": [
+          5
+        ]
+      },
+      {
+        "tick": 10320,
+        "duration_ticks": 120,
+        "strings": [
+          4
+        ]
+      },
+      {
+        "tick": 11280,
+        "duration_ticks": 240,
+        "strings": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "tab_file": "tablatures.md"
+  },
+  {
+    "id": "rhythmic-variation",
+    "window_ticks": [
+      10080,
+      11520
+    ],
+    "strings": 6,
+    "fret_range": [
+      5,
+      7
+    ],
+    "positions": [
+      {
+        "string": 3,
+        "fret": 7,
+        "midi": 62,
+        "pitch": "D4",
+        "interval_from_A_semitones": 5
+      },
+      {
+        "string": 4,
+        "fret": 7,
+        "midi": 57,
+        "pitch": "A3",
+        "interval_from_A_semitones": 0
+      },
+      {
+        "string": 5,
+        "fret": 5,
+        "midi": 50,
+        "pitch": "D3",
+        "interval_from_A_semitones": 5
+      },
+      {
+        "string": 5,
+        "fret": 7,
+        "midi": 52,
+        "pitch": "E3",
+        "interval_from_A_semitones": 7
+      },
+      {
+        "string": 6,
+        "fret": 5,
+        "midi": 45,
+        "pitch": "A2",
+        "interval_from_A_semitones": 0
+      }
+    ],
+    "rhythm": [
+      {
+        "tick": 10080,
+        "duration_ticks": 240,
+        "strings": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "tick": 10440,
+        "duration_ticks": 120,
+        "strings": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "tick": 10560,
+        "duration_ticks": 240,
+        "strings": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "tick": 10920,
+        "duration_ticks": 360,
+        "strings": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "tick": 11280,
+        "duration_ticks": 240,
+        "strings": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "tab_file": "tablatures.md"
+  },
+  {
+    "id": "free-variation",
+    "window_ticks": [
+      3840,
+      5760
+    ],
+    "strings": 6,
+    "fret_range": [
+      3,
+      5
+    ],
+    "positions": [
+      {
+        "string": 6,
+        "fret": 3,
+        "midi": 43,
+        "pitch": "G2",
+        "interval_from_A_semitones": 10
+      },
+      {
+        "string": 6,
+        "fret": 5,
+        "midi": 45,
+        "pitch": "A2",
+        "interval_from_A_semitones": 0
+      }
+    ],
+    "rhythm": [
+      {
+        "tick": 3840,
+        "duration_ticks": 240,
+        "strings": [
+          6
+        ]
+      },
+      {
+        "tick": 4320,
+        "duration_ticks": 240,
+        "strings": [
+          6
+        ]
+      },
+      {
+        "tick": 5160,
+        "duration_ticks": 240,
+        "strings": [
+          6
+        ]
+      },
+      {
+        "tick": 5520,
+        "duration_ticks": 240,
+        "strings": [
+          6
+        ]
+      }
+    ],
+    "tab_file": "tablatures.md"
+  }
+]

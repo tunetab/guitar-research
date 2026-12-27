@@ -1,0 +1,13 @@
+{
+  "mode": "offline_research",
+  "authoring_environment": "Codex research agent",
+  "provider": null,
+  "model": "SOL role requested; runtime model usage metrics unavailable",
+  "external_api_called": false,
+  "max_tool_calls": 12,
+  "max_distinct_note_fragments": 3,
+  "note_event_limit": 24,
+  "context_path": "workspace/living-loving-maid/analysis/musical-context.json",
+  "prepared_lesson": true,
+  "automatic_sync": false
+}

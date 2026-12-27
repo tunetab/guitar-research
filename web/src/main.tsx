@@ -21,9 +21,13 @@ class StartupBoundary extends React.Component<React.PropsWithChildren, {failed: 
   }
 }
 
+function LessonPage() {
+  return <Generated/>;
+}
+
 function App() {
   return <StartupBoundary><Suspense fallback={<main className="startup-message" role="status">Загрузка Guitar Lab…</main>}>
-    <BrowserRouter><Routes><Route path="/generated" element={<GeneratedIndex/>}/><Route path="/generated/:id" element={<Generated/>}/><Route path="/research/*" element={import.meta.env.VITE_PUBLIC_DEMO === 'true' ? <Navigate to="/" replace/> : <Research/>}/><Route path="/*" element={<LearningStudio/>}/></Routes></BrowserRouter>
+    <BrowserRouter><Routes><Route path="/lessons/:lessonId/:stage" element={<LessonPage/>}/><Route path="/generated" element={<GeneratedIndex/>}/><Route path="/generated/:id" element={<Generated/>}/><Route path="/generated/:id/explore" element={<Generated/>}/><Route path="/research/*" element={import.meta.env.VITE_PUBLIC_DEMO === 'true' ? <Navigate to="/" replace/> : <Research/>}/><Route path="/*" element={<LearningStudio/>}/></Routes></BrowserRouter>
   </Suspense></StartupBoundary>;
 }
 createRoot(document.getElementById('root')!).render(<App/>);
