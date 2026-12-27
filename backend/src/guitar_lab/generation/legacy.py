@@ -90,6 +90,7 @@ def reviewed_lesson():
     from ..main import get_learning_improvisation
 
     return {
+        "explore_ui": explore,
         "improv_ui": get_learning_improvisation(),
         "lesson": lesson,
         "previews": previews,

@@ -51,16 +51,18 @@ def get_lesson(lesson_id: str):
         raise HTTPException(409, "Lesson generation incomplete")
     lesson = read_json(directory / "lesson.json")
     score = read_json(directory / "analysis.json")["context"]["score"]
+    from .explore_view import explore_view
     from .improv_view import generated_improvisation
 
     previews = read_json(directory / "previews.json")
     analyses = read_json(directory / "musical-analysis.json")
+    mapping = score_map(score, lesson["coverage"],
+                        lesson["selection"]["fragments"] + lesson["workshop"])
     return {
         "lesson": lesson,
+        "explore_ui": explore_view(lesson, score, mapping),
         "improv_ui": generated_improvisation(lesson, score, previews, analyses),
-        "map": score_map(
-            score, lesson["coverage"], lesson["selection"]["fragments"] + lesson["workshop"]
-        ),
+        "map": mapping,
         "previews": previews,
         "musical_analysis": analyses,
     }
@@ -94,3 +96,39 @@ def get_preview(lesson_id: str, fragment_id: str):
     if fragment_id not in previews or not path.is_file():
         raise HTTPException(404, "Preview unavailable")
     return FileResponse(path, media_type="audio/wav")
+
+
+@router.get("/{lesson_id}/score-preview")
+def get_score_preview(lesson_id: str, track_id: str, start_tick: int, end_tick: int):
+    from ..storage import research_root
+    from .context import fragment_preview
+    from .legacy import LEGACY_IDS
+
+    if lesson_id in LEGACY_IDS:
+        score = read_json(research_root() / "analysis/improvisation-context.json")
+    else:
+        directory = lesson_dir(lesson_id)
+        if read_json(directory / "manifest.json").get("status") != "completed":
+            raise HTTPException(409, "Lesson generation incomplete")
+        score = read_json(directory / "analysis.json")["context"]["score"]
+    if not any(str(t["id"]) == track_id and not t["percussion"] for t in score["tracks"]):
+        raise HTTPException(404, "Track unavailable")
+    starts = [0]
+    for h in score["headers"]:
+        starts.append(starts[-1] + h["length_ticks"])
+    if not 0 <= start_tick < end_tick <= starts[-1]:
+        raise HTTPException(400, "Invalid score range")
+    first = next(i for i in range(len(starts) - 1) if starts[i + 1] > start_tick)
+    last = next(i for i in range(len(starts) - 1) if starts[i + 1] >= end_tick)
+    raw = fragment_preview(score, {"id": f"score-{track_id}-{start_tick}-{end_tick}",
+        "title": "Партия", "role": "phrase", "track_id": track_id,
+        "start_measure": first + 1, "end_measure": last + 1}, accompaniment=False)
+    offset = start_tick - starts[first]
+    length = end_tick - start_tick
+    raw["events"] = [
+        {**e, "start_tick": e["start_tick"] - offset,
+         "duration_ticks": min(e["duration_ticks"], length - (e["start_tick"] - offset))}
+        for e in raw["events"] if offset <= e["start_tick"] < offset + length
+    ]
+    raw["duration_ticks"] = length
+    return raw

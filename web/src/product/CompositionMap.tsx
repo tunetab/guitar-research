@@ -15,17 +15,17 @@ export type Part = {id:string;title:string;track_id?:string;occurrences?:(
 const roleClass=(role:string)=>['exact_reproduction','signature_phrase','improvisation'].includes(role.toLowerCase())?role.toLowerCase():'neutral';
 const shortLabel=(label:string)=>label.replace(/ · вариация (\d+)/g,(_,n:string)=>String.fromCharCode(0x430+Math.max(0,Number(n)-1)));
 
-export function CompositionMap({sections,parts,patterns=[],fragments,axis,duration,selection,select,recordingAvailable=false,showRecording=true}:{
+export function CompositionMap({sections,parts,patterns=[],fragments,axis,duration,selection,select,recordingAvailable=false,showRecording=true,recordingSrc}:{
  sections:MapSection[];parts:Part[];patterns?:Pattern[];fragments:MapFragment[];axis:{measure:number;tick:number}[];
- duration:number;selection:MapSelection|null;select:(value:MapSelection)=>void;recordingAvailable?:boolean;showRecording?:boolean;
+ duration:number;selection:MapSelection|null;select:(value:MapSelection)=>void;recordingAvailable?:boolean;showRecording?:boolean;recordingSrc?:string;
 }) {
  const visible=sections.filter(s=>s.display_on_map!==false);
- const end=Math.min(duration,Math.max(1,...visible.map(s=>s.end_tick)));
+ const end=duration;
  const ticks=axis.filter(a=>a.tick<end);
  const position=(range:MapRange):CSSProperties=>({left:`${range.start_tick/end*100}%`,width:`${(Math.min(end,range.end_tick)-range.start_tick)/end*100}%`});
  return <div className="composition-scroll" role="region" aria-label="Карта композиции" tabIndex={0}>
   <div className="composition-grid">
-   {showRecording&&<RecordingNavigator available={recordingAvailable}/>}
+   {showRecording&&<RecordingNavigator available={recordingAvailable} src={recordingSrc}/>}
    <div className="composition-score">
     <div className="composition-row"><span className="composition-label">Такты</span>
      <div className="composition-axis">{ticks.map((a,i)=><span key={a.measure} className={i===0?'axis-first':''}
