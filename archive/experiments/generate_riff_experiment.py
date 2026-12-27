@@ -359,7 +359,7 @@ for slug,bounds,edited,rationale in variants:
     tabs.append(f"## {slug}\n\n{rationale}\n\n    " + tab(result).replace("\n","\n    "))
 (OUT / "tablatures.md").write_text("\n\n".join(tabs) + "\n")
 
-template = ROOT / "research/experiments/riff-report-template.md"
+template = ROOT / "archive/experiments/riff-report-template.md"
 if template.exists():
     (OUT / "report.md").write_text(template.read_text())
 (OUT / "validation-report.md").write_text(

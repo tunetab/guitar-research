@@ -13,6 +13,7 @@ from .analysis.explore_preview import explore_preview
 from .analysis.fragment_audio import verified_clip_path
 from .analysis.improvisation import improvisation_lesson
 from .analysis.improvisation_families import family_lesson, load_family_interpretation
+from .generation.api import router as generated_router
 from .models import (
     AgentEvent,
     AnalysisRun,
@@ -34,6 +35,7 @@ from .storage import (
 )
 
 app = FastAPI(title="Guitar Lab", version="0.1.0")
+app.include_router(generated_router)
 
 
 @app.get("/api/health")

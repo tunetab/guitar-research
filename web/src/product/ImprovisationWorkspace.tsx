@@ -16,9 +16,9 @@ type Analysis={tuning:number[];bars:{measure:number;start:number;end:number;mete
  harmony:Harmony[];shapes:{tick:number;strings:{string:number;fret:number}[];positions:{string:number;fret:number;midi:number}[];notes:string[]}[];
  rhythm:RhythmEvent[];
  preview:RawCatalogFragment;guidance:string;theory:string;techniques:string[];own:string};
-type Tools=Omit<Analysis,'preview'>;
+export type Tools=Omit<Analysis,'preview'>;
 type Teaching={explanation:string;action:string};
-type Component='positions'|'position'|'chords'|'rhythm'|'technique'|'theory'|'listening'|'creation';
+export type Component='positions'|'position'|'chords'|'rhythm'|'technique'|'theory'|'listening'|'creation';
 type Instruction={type:'practice';practice_id:string}|{type:'rest'}|
  {type:'new';components:Component[]}|{type:'variation';components:Component[];tools:Tools & {base_rhythm:RhythmEvent[]}};
 type Material={instruction:Instruction;teaching?:Teaching;id:string;family_id:string;base_id:string|null;kind:Kind;covered:boolean;
@@ -131,7 +131,7 @@ function ChordDiagram({a}:{a:Tools}) {
  </div>;
 }
 
-function SelectedTools({a,components,tpq,tempo}:{a:Tools;components:Component[];tpq:number;tempo:number}) {
+export function SelectedTools({a,components,tpq,tempo}:{a:Tools;components:Component[];tpq:number;tempo:number}) {
  return <div className="iw-hints">
   {components.includes('positions')&&!!a.boards.length&&<details><summary>Отправная точка и гриф</summary><BoardView a={a}/></details>}
   {components.includes('chords')&&!!a.shapes.length&&<details><summary>Формы созвучий</summary><ChordDiagram a={a}/></details>}

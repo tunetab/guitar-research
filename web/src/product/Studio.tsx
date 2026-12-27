@@ -37,7 +37,8 @@ function Landing({progress}:{progress:Progress}){
    <Link className="start-button" to={'/learn/'+progress.current}>{progress.done.length?'Продолжить урок':'Начать урок'} <b>↗</b></Link>
   </div><Artwork/></section>
   <section className="landing-skills"><div><span className="micro">ПЛАН ЗАНЯТИЯ</span><h2>Что будем тренировать</h2></div><div className="skill-list">{lesson.skills.map((s,i)=><div key={s}><span>0{i+1}</span>{s}</div>)}</div></section>
-  <div className="landing-bottom"><span>Один урок · Пять режимов · Практика с гитарой</span><Link to="/learn/backing-track">Открыть Backing Track →</Link></div>
+  <div className="landing-bottom"><span>Один урок · Пять режимов · Практика с гитарой</span><Link to="/learn/backing-track">Открыть Backing Track →</Link>
+   {import.meta.env.VITE_PUBLIC_DEMO!=='true'&&<Link to="/generated">Сгенерированные уроки →</Link>}</div>
  </main>;
 }
 function StageRail({id,progress,go,close}:{id:string;progress:Progress;go:(id:string)=>void;close?:()=>void}){

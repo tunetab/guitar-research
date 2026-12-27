@@ -1,46 +1,59 @@
 # Guitar Lab
 
-A local research PoC for learning guitar through source backed musical analysis. The studio displays an offline Codex lesson, bounded GP3 evidence, the supplied recording and its measured waveform. No external model API is required.
+Локальное приложение для обучения гитариста самостоятельному пониманию музыки. Explore знакомит с композицией, Ear развивает подбор на слух, Practice помогает разучивать по табулатуре, Improvisation учит самостоятельно осваивать оставшийся материал. Backing Track находится в разработке.
 
-The current lesson uses the user-supplied drum backing. See [the drum-backed lesson](docs/drum-backing-lesson.md).
+## Запуск
 
-The regenerated teaching scenario is documented in [Lesson Regeneration](docs/lesson-regeneration.md), with [independent pedagogical review](docs/lesson-pedagogical-review.md) and the [previous source snapshot](archive/lesson-v1/README.md).
-
-The five-section learning demo is described in [the product guide](docs/product-experience.md). See the [independent review](docs/product-review-five-sections.md) and [screenshots](docs/screenshots/five-sections/).
-
-## Run locally
-
-Requirements are Python 3.12, uv, Node.js 22.13 or newer, and npm.
+Нужны Python 3.12, uv, Node.js 22.13+ и npm.
 
 ```sh
 make setup
 make research-setup
 ```
 
-The current workspace already contains the private research artifacts. Start the services in separate terminals.
+В двух терминалах запустите
 
 ```sh
 make backend
 make web
 ```
 
-Open [the studio](http://127.0.0.1:5173/) or [the research lesson](http://127.0.0.1:5173/lessons/research). API documentation is at http://127.0.0.1:8000/docs.
+Откройте [студию](http://127.0.0.1:5173/). API доступен на [порту 8000](http://127.0.0.1:8000/docs). Существующий урок Living Loving Maid открывается через студию. Новые уроки доступны в [каталоге](http://127.0.0.1:5173/generated).
 
-## Rebuild private artifacts
+## Генерация нового урока
 
-A fresh checkout needs the same user-supplied GP3 and MP3. They are deliberately excluded from Git. After installing the research group, run the following from the repository root with your local paths.
+Нужны предоставленные вами MP3 и GP3 одной композиции. Поддерживаются шестиструнные гитарные дорожки, постоянный темп и поддерживаемые партитурой повторы. Совпадение аудио и нот не устанавливается автоматически.
+
+Создайте локальный `.env` по примеру `.env.example`. Укажите фактические `ASTRA_MODEL_ID`, `ASTRA_CHAT_COMPLETIONS_URL` и `ASTRA_API_KEY`. Идентификатор и адрес должны быть подтверждены вашим провайдером. Ключ не добавляйте в Git. Живой Astra endpoint в этом окружении не проверен.
+
+После отдельного решения о платных вызовах выполните из корня
 
 ```sh
-uv run --no-sync --project backend python scripts/prepare_research.py \
-  --score /path/to/led-zeppelin-living_loving_maid.gp3 \
-  --audio '/path/to/Living Loving Maid (She’s Just a Woman) - Led Zeppelin.mp3'
+uv run --no-sync --project backend python -m guitar_lab.generation.cli \
+  --audio /path/to/song.mp3 --score /path/to/song.gp3 \
+  --artist "Artist" --title "Song" --run-id song-001 --allow-model-calls
 ```
 
-The script verifies source hashes against the reviewed annotations, copies the sources into the ignored workspace, computes Musical Context and publishes the authored offline lesson through a prepared provider. This replay records its own tool calls and local duration. It does not rerun Codex authorship. Choose a new `--destination` if the default directory already exists. Existing directories are never overwritten. For a different destination, set `GUITAR_LAB_RESEARCH_DIR` to its absolute path in `.env`.
+При необходимости добавьте `--guitar-track 2 --guitar-track 3` с номерами из GP3. Без этого аргумента дорожки определяются по имени и GM-программе. Команда не делает запросов без `--allow-model-calls`.
 
-The original offline experiment remains in `workspace/living-loving-maid/runs/offline-001`. Its API token counts, cost and total authoring duration are unknown. The tracked lesson draft contains educational text and references. The source excerpt is retrieved from the supplied GP3 when publishing.
+Для продолжения повторите ту же команду с тем же `--run-id`. Валидные этапы переиспользуются. Для принудительного повторения добавьте `--rerun ear` или другое имя из `selection`, `explore`, `ear`, `practice`, `improvisation`. Зависимые этапы будут выполнены заново.
 
-## Checks
+Результаты находятся в `workspace/generated/<run-id>/`. Там сохраняются `lesson.json`, `manifest.json`, `analysis.json`, `musical-analysis.json`, `stages/`, `previews/` и локальные исходники. В каталог попадают только завершённые уроки. Музыка и отчёты остаются локальными.
+
+## Как устроен проект
+
+- `backend/src/guitar_lab/analysis/` — музыкальный анализ и обработка источников.
+- `backend/src/guitar_lab/generation/` — оркестратор, контракты, Astra, проверки и публикация.
+- `web/src/` — React-приложение.
+- `prompts/` — полные промпты, дополнения этапов и исходные UX-спецификации.
+- `scripts/`, `research/` — материалы воспроизведения прежнего исследования.
+- `archive/` — история экспериментов, исключённая из нового генератора.
+
+Схема генерации — проверка входов, разбор GP3 и аудио, выбор фрагментов, музыкальный анализ, Explore, Ear, Practice, Improvisation, сквозная проверка, подготовка WAV и сохранение.
+
+Подробности находятся в [карте репозитория](docs/repository-inventory.md), [описании агентов](docs/agents.md), [концепции продукта](docs/product-concept.md) и [каталоге промптов](prompts/README.md).
+
+## Проверки и ограничения
 
 ```sh
 make test
@@ -48,8 +61,6 @@ make lint
 cd web && npm test && npm run build
 ```
 
-The backend exposes synthetic demo endpoints and read-only research endpoints. Local track uploads are supported. Starting a new automatic analysis from the setup page is not implemented. Audio ranges can be entered manually in the browser. They remain unverified and are not inferred from score measures.
+Новый генератор проверен на тестовом провайдере и локальном музыкальном материале без вызовов LLM. Реальная совместимость Astra и качество сгенерированного урока требуют контрольного запуска и музыкального ревью. Автоматическая синхронизация MP3 и GP3 не реализована. Синтез WAV следует партитуре и не подтверждает совпадение с записью. Изменения темпа и неподдерживаемые варианты повторов ограничивают обработку. Покрытие определяет точные повторы, а не все музыкальные вариации. При более чем 48 уникальных невыбранных тактах генератор останавливается.
 
-See [research status](research/task-status.md), [final review](research/findings/R7-final-review.md), [architecture](docs/architecture.md) and [contracts](docs/data-contracts.md). Private music and generated analysis stay in the ignored workspace.
-
-The optional provider adapter and its explicit activation requirements are documented in [tutor providers](backend/src/guitar_lab/tutor/README.md). No live provider is enabled by default. The full Russian report is in [research/final-report.md](research/final-report.md).
+Существующий урок Living Loving Maid не перегенерировался. Подготовка контрольного запуска не включает выбор новой песни или платную генерацию.

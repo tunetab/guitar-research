@@ -5,6 +5,8 @@ import './style.css';
 import './product/studio.css';
 
 const LearningStudio = lazy(() => import('./product/Studio').then(m => ({default: m.LearningStudio})));
+const Generated = lazy(() => import('./GeneratedLesson').then(m => ({default:m.GeneratedLesson})));
+const GeneratedIndex = lazy(() => import('./GeneratedLesson').then(m => ({default:m.GeneratedIndex})));
 const Research = lazy(() => import('./Research').then(m => ({default: m.Research})));
 
 class StartupBoundary extends React.Component<React.PropsWithChildren, {failed: boolean}> {
@@ -21,7 +23,7 @@ class StartupBoundary extends React.Component<React.PropsWithChildren, {failed: 
 
 function App() {
   return <StartupBoundary><Suspense fallback={<main className="startup-message" role="status">Загрузка Guitar Lab…</main>}>
-    <BrowserRouter><Routes><Route path="/research/*" element={import.meta.env.VITE_PUBLIC_DEMO === 'true' ? <Navigate to="/" replace/> : <Research/>}/><Route path="/*" element={<LearningStudio/>}/></Routes></BrowserRouter>
+    <BrowserRouter><Routes><Route path="/generated" element={<GeneratedIndex/>}/><Route path="/generated/:id" element={<Generated/>}/><Route path="/research/*" element={import.meta.env.VITE_PUBLIC_DEMO === 'true' ? <Navigate to="/" replace/> : <Research/>}/><Route path="/*" element={<LearningStudio/>}/></Routes></BrowserRouter>
   </Suspense></StartupBoundary>;
 }
 createRoot(document.getElementById('root')!).render(<App/>);

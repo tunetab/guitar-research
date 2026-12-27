@@ -1,30 +1,33 @@
-# Промпты генерации
+# Промпты Guitar Lab
 
-- [Guitar Tutor](guitar-tutor.md) — существующий промпт преподавателя.
-- [Improvisation Tutor](improvisation-tutor.md) — исходный промпт музыкального агента для экспериментального анализа всей композиции и подготовки педагогических рекомендаций.
+## Актуальные инструкции генератора
 
-Для прогона Improvisation передавайте полный GP3, доступный MP3 или результаты его инструментального анализа, музыкальный контекст и каталог выбранных фрагментов Ear/Practice. Проверяйте фактическую доступность источников и отмечайте неподтверждённые выводы. Промпт пока не подключён к production-пайплайну.
+Короткие файлы в [generation](generation/) — дополнения к полным педагогическим инструкциям. Оркестратор соединяет общую часть, инструкцию этапа, соответствующий полный промпт и схему ответа. Формат JSON Schema имеет приоритет над старыми форматами вывода.
 
-Пример результата — [экспериментальный отчёт](../research/experiments/living-loving-maid-improvisation.md).
+| Этап | Общая часть | Педагогический источник |
+| --- | --- | --- |
+| Выбор, Explore, Practice | [pedagogy](generation/pedagogy.md) | [Guitar Tutor](guitar-tutor.md) |
+| Ear | [pedagogy](generation/pedagogy.md) | [Ear Teacher](ear-teacher.md) |
+| Improvisation | [pedagogy](generation/pedagogy.md) | [Improvisation Mentor](improvisation-mentor.md) |
 
-## Ear и спецификации интерфейса
+Точные дополнения этапов находятся в `generation/selection.md`, `explore.md`, `ear.md`, `practice.md` и `improvisation.md`. Составление выполняет `backend/src/guitar_lab/generation/orchestrator.py`. Изменение любого подключённого текста инвалидирует соответствующие checkpoints.
 
-- [Ear Teacher](ear-teacher.md) — исходные инструкции из разделов 15–16 спецификации.
-- [explore-composition-map-curriculum](specifications/explore-composition-map-curriculum.md) — оригинал вложения.
-- [explore-complete-guitar-map](specifications/explore-complete-guitar-map.md) — оригинал вложения.
-- [explore-timeline-audio-polish](specifications/explore-timeline-audio-polish.md) — оригинал вложения.
-- [ear-guided-learning](specifications/ear-guided-learning.md) — оригинал вложения.
-- [ear-fretboard-theory](specifications/ear-fretboard-theory.md) — оригинал вложения.
-- [ear-ux-redesign](specifications/ear-ux-redesign.md) — оригинал вложения.
-- [practice-ux-redesign](specifications/practice-ux-redesign.md) — оригинал вложения.
-- [ear-right-hand-and-local-fretboard](specifications/ear-right-hand-and-local-fretboard.md) — оригинал вложения.
+Ear Teacher содержит извлечённые без сокращения разделы 15–16 исходной спецификации. Отдельный более длинный самостоятельный system prompt в доступных вложениях не найден. Полный текст исходной спецификации сохранён ниже. Guitar Tutor и Improvisation Mentor сохранены отдельными файлами. [Improvisation Tutor](improvisation-tutor.md) — более ранний полный промпт эксперимента, сохранённый для сравнения. Новый генератор использует Mentor.
 
-## Эксперименты Improvisation
+## Исходные спецификации интерфейса
 
-- [Разбор и вариации риффа](specifications/improvisation-riff-experiment.md) — исходное задание на эксперимент.
-- [Генератор артефактов](../research/experiments/generate_riff_experiment.py) — локальное извлечение событий, редактирование и синтез. Результаты сохраняются в `workspace/living-loving-maid/runs/improvisation-riff-experiment/`.
-- [Improvisation Mentor](improvisation-mentor.md) — актуальный системный промпт для экспериментального анализа. [Предыдущая версия](archive/improvisation-mentor-v1.md).
-- [Творческая мастерская Improvisation](specifications/improvisation-workshop.md) — спецификация интерфейса и подготовки анализа.
-- [Самостоятельное освоение материала](specifications/improvisation-unlearned-material.md) — актуальная спецификация Improvisation с приоритетом непроработанных блоков.
+Полные документы сохранены в [specifications](specifications/). Это задания на разработку интерфейса, они не передаются модели целиком.
 
-Эксперимент с новым промптом — [полный разбор Living Loving Maid](../research/experiments/living-loving-maid-improvisation-mentor-v2.md). Результат ожидает педагогического ревью.
+- [Explore — Composition Map & Curriculum](specifications/explore-composition-map-curriculum.md)
+- [Explore — Complete Guitar Arrangement Map](specifications/explore-complete-guitar-map.md)
+- [Explore — Timeline & Audio Player Visual Polish](specifications/explore-timeline-audio-polish.md)
+- [Ear — Guided Learning by Ear](specifications/ear-guided-learning.md)
+- [Ear — Fretboard Snapshots & Gentle Music Theory](specifications/ear-fretboard-theory.md)
+- [Ear — UX Redesign](specifications/ear-ux-redesign.md)
+- [Ear — Right Hand and Local Fretboard](specifications/ear-right-hand-and-local-fretboard.md)
+- [Practice — UX Redesign](specifications/practice-ux-redesign.md)
+- [Improvisation — Workshop](specifications/improvisation-workshop.md)
+- [Improvisation — Unlearned Material](specifications/improvisation-unlearned-material.md)
+- [Improvisation — Riff Experiment](specifications/improvisation-riff-experiment.md)
+
+Предыдущие версии и результаты находятся в [архиве](../archive/README.md).
