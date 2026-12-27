@@ -7,6 +7,7 @@ from fastapi.responses import FileResponse
 
 from . import demo
 from .analysis.catalog import learning_catalog, learning_clip_path
+from .analysis.ear import ear_lesson
 from .analysis.explore import explore_lesson
 from .analysis.fragment_audio import verified_clip_path
 from .models import (
@@ -146,6 +147,11 @@ def get_learning_catalog() -> dict:
 @app.get("/api/learning/explore")
 def get_learning_explore() -> dict:
     return explore_lesson()
+
+
+@app.get("/api/learning/ear")
+def get_learning_ear() -> dict:
+    return ear_lesson()
 
 
 @app.get("/api/learning/track-audio")

@@ -26,11 +26,11 @@ export async function renderGuitar(fragment:ScoreFragment):Promise<Blob> {
 type Mode = 'original'|'synth';
 export type FragmentTransportState = {
   mode: Mode; playing: boolean; position: number; duration: number;
-  loop: boolean; error: string; ready: boolean;
+  loop: boolean; speed:number; error: string; ready: boolean;
 };
 
 const initial: FragmentTransportState = {
-  mode:'synth', playing:false, position:0, duration:0, loop:false, error:'', ready:false,
+  mode:'synth', playing:false, position:0, duration:0, loop:false, speed:1, error:'', ready:false,
 };
 
 /** One transport per fragment, shared by the map detail and curriculum card. */
@@ -75,6 +75,8 @@ class FragmentTransport {
     this.audio=audio;
     audio.preload='metadata';
     audio.loop=this.state.loop;
+    audio.playbackRate=this.state.speed;
+    audio.preservesPitch=true;
     const sync=()=>{
       const state=this.read();
       this.update({...state,ready:state.duration>0});
@@ -136,6 +138,11 @@ class FragmentTransport {
     const src=mode==='synth'?this.synthUrl:`/api/learning/original-clips/${encodeURIComponent(this.fragment.id)}`;
     if(src)audio.src=src;
     else audio.removeAttribute('src');
+  };
+  setSpeed = (speed:number) => {
+    if(![.5,.75,1].includes(speed))return;
+    if(this.audio){this.audio.preservesPitch=true;this.audio.playbackRate=speed;}
+    this.update({speed});
   };
   toggleLoop = () => {
     const loop=!this.state.loop;

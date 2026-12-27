@@ -1,5 +1,6 @@
 import {useRef, useState, useEffect} from 'react';
 import {ChordDiagram} from '../visuals';
+import {FretboardRows} from './FretboardRows';
 
 const names=['C','C♯','D','E♭','E','F','F♯','G','A♭','A','B♭','B'];
 const tuning=[64,59,55,50,45,40];
@@ -28,10 +29,11 @@ export function Board({initial='free',compact=false, pitches, title}:{initial?:P
   {!compact&&!pitches&&<div className="palette-controls"><div className="segmented">{([['scale','Гамма'],['intervals','Интервалы'],['chord','Тоны аккорда']] as const).map(([v,l])=><button key={v} className={mode===v?'selected':''} onClick={()=>{setMode(v);setLabels(v==='intervals'?'interval':'note');}}>{l}</button>)}</div><small>{mode==='scale'?'Ля минорная пентатоника · проверь на выбранном участке':mode==='intervals'?'A, C, C♯, E · сравни интервалы на слух':mode==='chord'?'A мажор · учебное трезвучие':'Тоника A · учебная палитра'}</small></div>}
   <div className="board-scroll"><div className="interactive-board">
    <div className="fret-count"><span></span>{Array.from({length:21},(_,f)=><span key={f}>{f||'0'}</span>)}</div>
-   {tuning.map((m,s)=><div className="string-row" key={s}><span className="string-label">{names[m%12]}</span>{Array.from({length:21},(_,f)=>{
-    const p=(m+f)%12,interval=(p-root+12)%12,lit=allowed.includes(interval),active=selected?.s===s&&selected.f===f;
+   <FretboardRows tuning={tuning} frets={Array.from({length:21},(_,f)=>f)} rowClassName="string-row"
+    renderLabel={m=><span className="string-label">{names[m%12]}</span>} renderCell={(midi,s,f)=>{
+    const p=midi%12,interval=(p-root+12)%12,lit=allowed.includes(interval),active=selected?.s===s&&selected.f===f;
     return <button key={f} className={'fret-cell '+(f===0?'nut ':'')+(lit?'lit ':'')+(lit&&interval===0?'root-note ':'')+(active?'picked':'')} aria-label={names[p]+', струна '+(s+1)+', лад '+f} aria-pressed={active} onClick={()=>sound(s,f)}><span>{active||lit?(labels==='note'?names[p]:intervals[interval]):''}</span></button>;
-   })}</div>)}
+   }}/>
   </div></div>
   <div className="board-readout"><span className="legend-dot"/>{selected?`Выбрано ${names[pitch]} · струна ${selected.s+1} · лад ${selected.f}${compact?'':' · '+intervals[(pitch-root+12)%12]}`:'Нажми на лад, чтобы услышать ноту'}{!compact&&<small>Палитра для сравнения на слух</small>}</div>
  </section>;

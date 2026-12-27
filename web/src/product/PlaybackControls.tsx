@@ -19,11 +19,11 @@ type Props={
   playing:boolean;position:number;duration:number;onToggle:()=>void;
   onSeek?:(seconds:number)=>void;disabled?:boolean;
   loop?:boolean;onLoop?:()=>void;
-  speed?:number;onSpeed?:(speed:number)=>void;
+  speed?:number;onSpeed?:(speed:number)=>void; speeds?:number[];
 };
 
 /** Shared transport with a real, keyboard accessible progress control. */
-export function PlaybackControls({playing,position,duration,onToggle,onSeek,disabled=false,loop,onLoop,speed,onSpeed}:Props) {
+export function PlaybackControls({playing,position,duration,onToggle,onSeek,disabled=false,loop,onLoop,speed,onSpeed,speeds=[.5,.75,1,1.25,1.5,2]}:Props) {
   const length=Number.isFinite(duration)&&duration>0?duration:0;
   const current=Math.min(length,Math.max(0,Number.isFinite(position)?position:0));
   const style={'--played':`${length?current/length*100:0}%`} as CSSProperties;
@@ -40,7 +40,7 @@ export function PlaybackControls({playing,position,duration,onToggle,onSeek,disa
       aria-pressed={!!loop} onClick={onLoop} disabled={disabled}><PlaybackIcon name="repeat"/></button>}
     {onSpeed&&<select className="transport-speed" aria-label="Скорость воспроизведения" value={speed??1}
       onChange={e=>onSpeed(Number(e.target.value))} disabled={disabled}>
-      {[.5,.75,1,1.25,1.5,2].map(n=><option key={n} value={n}>{n}×</option>)}
+      {speeds.map(n=><option key={n} value={n}>{n}×</option>)}
     </select>}
   </div>;
 }

@@ -1,0 +1,79 @@
+.ear-stage-intro {max-width:780px;margin-bottom:22px}
+.ear-stage-intro h1 {font-size:clamp(32px,3.8vw,54px);letter-spacing:-.055em}
+.ear-lesson {max-width:780px;min-width:0;color:var(--ink)}
+.ear-directions,.ear-lesson-fragments,.ear-parts,.ear-label-switch,.ear-actions {
+ display:flex;align-items:center;gap:8px;flex-wrap:wrap
+}
+.ear-directions button,.ear-lesson-fragments button,.ear-parts button,.ear-label-switch button,
+.ear-actions button,.ear-next-hint,.ear-lesson-finish>button:not(.start-button) {
+ border:1px solid #514338;background:transparent;color:var(--dim);border-radius:8px;
+ padding:8px 12px;font:inherit;font-size:14px;cursor:pointer
+}
+.ear-directions button[aria-current=page],.ear-lesson-fragments button[aria-current=step],
+.ear-parts button[aria-pressed=true],.ear-label-switch button[aria-pressed=true] {
+ background:#49352a;border-color:#76543e;color:var(--coral)
+}
+.ear-lesson-fragments {margin-top:12px}
+.ear-lesson-heading {display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:26px 0 4px}
+.ear-lesson-heading h2 {margin:0;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.045em}
+.ear-lesson-heading>span {color:var(--faint);font-size:13px;white-space:nowrap}
+.ear-lesson-player {position:sticky;top:8px;z-index:5;background:#211e1a;border:1px solid #40372e;
+ border-radius:12px;padding:4px 14px;box-shadow:0 4px 12px #0002}
+.ear-lesson-player .fragment-audio-player {margin:0;padding:7px 0}
+.ear-lesson-task,.ear-guidance-block,.ear-lesson-finish {border-top:1px solid var(--line2);margin-top:24px;padding-top:22px}
+.ear-lesson-task p,.ear-guidance-block>p,.ear-lesson-finish p {
+ max-width:65ch;color:var(--dim);font-size:16px;line-height:1.6;margin:0 0 14px
+}
+.ear-next-hint {color:var(--coral);border-color:#76543e}
+.ear-guidance-block {scroll-margin-top:155px}
+.ear-guidance-block h3 {font-size:clamp(20px,2vw,27px);letter-spacing:-.035em;margin:8px 0 10px}
+.ear-guidance-block .ear-hint-action {margin-top:12px;font-size:14px;color:var(--dim)}
+.ear-part-context {display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0;color:var(--faint);font-size:13px}
+.ear-part-context button {border:0;background:transparent;color:var(--coral);cursor:pointer;font:inherit;padding:4px 0}
+.ear-theory {margin:14px 0;padding:7px 12px;border-left:2px solid #796147;color:var(--dim);font-size:13px}
+.ear-theory summary {cursor:pointer;color:var(--coral)}
+.ear-theory p {max-width:65ch;line-height:1.55}
+.ear-lesson-finish {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ear-lesson-finish label {display:flex;align-items:center;gap:8px;width:100%;color:var(--dim)}
+.ear-lesson-finish input {accent-color:var(--coral)}
+.ear-lesson-finish .start-button:disabled {opacity:.5}
+.ear-done {color:var(--mint)!important}
+.ear-board-toolbar,.ear-label-switch {display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.ear-board-toolbar {margin:10px 0}
+.ear-label-switch button,.ear-parts button,.ear-actions button {font-size:12px;padding:6px 9px}
+.ear-label-switch button:disabled {opacity:.4;cursor:default}
+.ear-actions {margin:9px 0}
+.ear-hand-motion,.ear-rhythm {margin:12px 0}
+.ear-hand-motion h4,.ear-board-toolbar-wrap strong {font-size:14px}
+.ear-hand-motion small,.ear-rhythm small {color:var(--dim)}
+.ear-hand-scroll {overflow-x:auto;margin:8px 0}
+.ear-hand-timeline,.ear-hand-slot {display:flex;align-items:stretch}
+.ear-hand-slot {min-width:0}
+.ear-hand-slot button {min-width:25px;border:1px solid #675344;border-radius:4px;background:#3e3027;
+ color:var(--coral);padding:3px 1px;cursor:pointer;display:grid;place-items:center}
+.ear-hand-slot button[aria-pressed=true] {border-color:var(--coral);background:#634432}
+.ear-hand-slot small {font-size:10px}
+.ear-hand-strings {display:grid;gap:2px;margin:10px 0;max-width:440px}
+.ear-hand-string {display:grid;grid-template-columns:65px 1fr 100px;align-items:center;gap:8px;
+ padding:3px 8px;border:1px solid #514338;border-radius:4px;color:var(--dim);font-size:12px}
+.ear-hand-string i {font-style:normal;text-align:center;background:linear-gradient(transparent 46%,#82776b 47%,#82776b 53%,transparent 54%)}
+.ear-hand-string.sounding {background:#354838;color:#b8e3c3}
+.ear-hand-string.open {background:#304654;color:#bbdcec}
+.ear-hand-string.muted,.ear-hand-string.ghost {background:#514034;color:#f2bd92}
+.ear-hand-string.unused {opacity:.65}
+.ear-beat {position:absolute;top:2px;font-size:10px;color:var(--dim);border-left:1px solid #645344;padding-left:3px;height:40px}
+.ear-rhythm-track {height:44px;position:relative;margin:8px 0;background:#30271f;border-radius:5px;overflow:hidden}
+.ear-rhythm-track i {position:absolute;top:26px;height:6px;border-radius:3px;background:var(--coral)}
+.ear-rhythm-grid {display:grid;align-items:center;gap:3px;width:max-content;min-width:100%;font-size:12px}
+.ear-rhythm-grid>span,.ear-rhythm-grid>button {text-align:center;min-height:25px;padding:3px}
+.ear-rhythm-grid>button {border:1px solid #675344;border-radius:4px;background:#3e3027;color:var(--coral);cursor:pointer}
+.ear-rhythm-grid>button[aria-pressed=true] {border-color:var(--coral);background:#634432}
+@media(max-width:650px) {
+ .ear-lesson-player {top:4px;padding:3px 8px}
+ .ear-guidance-block {scroll-margin-top:165px}
+ .ear-lesson-heading {margin-top:20px}
+ .ear-directions {gap:5px}
+ .ear-directions button {padding:7px 9px;font-size:13px}
+ .ear-lesson-task,.ear-guidance-block,.ear-lesson-finish {margin-top:18px;padding-top:16px}
+ .ear-lesson-task p,.ear-guidance-block>p {font-size:15px}
+}

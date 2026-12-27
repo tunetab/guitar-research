@@ -1,0 +1,20 @@
+.ear-board{border:1px solid #394650;border-radius:12px;padding:.7rem;background:#202a33;color:#e5edf2}
+.ear-board-scroll,.ear-notation{overflow:auto}
+.ear-board-grid{display:grid;width:max-content;min-width:100%;align-items:center}
+.ear-string{display:contents}
+.ear-fret-number,.ear-string-label{font-size:.75rem;color:#bac7cf}
+.ear-fret-number{text-align:center;padding:.3rem}
+.ear-string-label{white-space:nowrap}
+.ear-fret{height:2.55rem;border:0;border-right:1px solid #807a70;border-radius:0;padding:0;background:linear-gradient(transparent 48%,#89969c 49%,#89969c 52%,transparent 53%),#39332e;color:#eef6f5;cursor:pointer}
+.ear-fret.ear-nut{border-right:4px solid #b4b1a5}
+.ear-fret span{display:inline-flex;align-items:center;justify-content:center;min-width:1.75rem;height:1.75rem;border-radius:50%;font-size:.8rem;font-weight:700}
+.ear-marked span{background:var(--ear-mark,#96d8b5);color:#142c21}
+.ear-active span{outline:2px solid #f4ae75;outline-offset:2px}
+.ear-fret:focus-visible{outline:2px solid #f4ae75;outline-offset:-2px}
+.ear-board-legend{display:flex;flex-wrap:wrap;gap:.8rem;padding:.6rem 0 0;font-size:.8rem}
+.ear-board-legend span{display:flex;align-items:center;gap:.3rem}
+.ear-board-legend i{width:.75rem;height:.75rem;border-radius:50%;background:#96d8b5}
+.ear-notation svg{display:block;min-width:150px;max-height:180px;width:100%}
+.ear-notation small{display:block;font-size:.75rem}
+/* A search region is a range to explore. Only marked cells identify exact pitches. */
+.ear-fret.ear-region{background:linear-gradient(transparent 48%,#89969c 49%,#89969c 52%,transparent 53%),linear-gradient(135deg,#45545a 25%,#3b474b 25%,#3b474b 50%,#45545a 50%,#45545a 75%,#3b474b 75%);background-size:auto,12px 12px;box-shadow:inset 0 2px var(--ear-region-color,#819ca8),inset 0 -2px var(--ear-region-color,#819ca8)}

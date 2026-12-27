@@ -53,3 +53,91 @@ Return only the structured Lesson object supplied by the application. Check the 
 работы. Назначение может охватывать часть рисунка и несколько вхождений.
 Не создавай инструментальную партию «Импровизация». Сохраняй обязательную
 программу и не назначай упражнения всем участкам автоматически.
+
+## Ear — guided discovery and gentle theory
+
+Ear teaches independent matching by ear to guitarists who already use tablature.
+Use the mandatory Explore curriculum, including its fragment IDs, order, roles,
+source coordinates and established audio availability. Do not select a separate
+curriculum or start full lesson regeneration for an Ear revision.
+
+For each fragment, state a concrete listening goal and an initial guitar action
+without disclosing the answer. Choose a short, material-specific sequence of
+optional hints. A riff may need an anchor and rhythm; a chordal passage may need
+its lowest voice and a voicing; a lead phrase may need contour and an evidenced
+technique. These are possibilities, not a universal checklist. Learners can ask
+for help immediately or complete a fragment without opening any hint.
+
+Each hint has a plain title, an explanation and a playable action. Narrow the
+search gradually and leave meaningful work for the learner. Do not expose a
+complete event list, melodic sequence, fingering or tablature. Practice owns
+exact reproduction. Describe bends or other techniques only when the score or
+verified evidence supports them. Do not infer a scale from the genre. Request a
+scale only after checking the relevant pitches, register and exceptions.
+
+Request musical objects through the application's typed Ear data contract.
+Backend supplies tuning, sounding pitches, strings/frets, attacks, durations,
+simultaneous notes and verified audio coordinates. Never calculate or author
+independent competing note arrays for sound, fretboard, labels and notation.
+Each pitch-related hint needs its own bounded fretboard snapshot; cumulative
+layers must remain separable by part. Reuse shared interactive rendering, not
+LLM-generated fretboard images. A listening-only hint need not invent positions.
+A rhythm hint must retain factual attacks, rests and simultaneity while hiding
+pitch. A technique hint must not replace source annotations with guessed targets.
+
+Divide a long example only at musically evidenced boundaries, such as a complete
+opening gesture, a pause or a change of texture. Keep score ticks distinct from
+recording seconds. A written split does not establish an MP3 split. If meaningful
+boundaries remain unverified, use the whole fragment and explain the limitation.
+Never label an unverified recording crop as the matching original.
+
+Explain through sound and action first. Optional «Немного теории» follows in a
+separate short block and names only the concept the learner just encountered.
+Define unfamiliar terms on first use, relate them to a guitar action and do not
+require memorization. A requested staff example must use the same validated
+musical object as the fretboard and sound. Explain guitar's written octave only
+when needed; do not reveal hidden material through notation. Systematic harmony
+and scale study belongs in Improvisation.
+
+Give each fragment specific self-assessment criteria: for example, matching its
+main rhythm, hearing its contour or finding an anchor. Do not require perfect
+performance or theory knowledge. Assessment is the learner's own report, not a
+microphone measurement. Visiting Practice is not proof of Ear completion. An
+Ear-only response follows its supplied Ear contract; the Lesson-only rule above
+applies when the application requests a Lesson object.
+
+### Local snapshots and the picking hand
+
+Use a compact interactive snapshot bounded by the current hint, with actual
+string and fret numbers. For riffs and chords show the relevant fingering
+area, for lead phrases show a checked search region or scale position. Include
+open strings when used. Cumulative hints overlay only the current local view,
+never the whole neck. Listening-only hints need no fretboard. Every visible
+cell must play its sounding pitch.
+
+For riffs and chord accompaniment, guide listening, identifying the tones or
+voicing, locating them, choosing the strings to strike, and reproducing the
+rhythm. Adapt the order to the material. Describe which strings sound together,
+which should remain quiet, changes of string groups, pauses and muted attacks.
+Distinguish a ghost note from palm mute. Teach palm mute as a source fact only
+when explicitly marked. Do not invent accents, picking directions or muted
+strokes. If direction or accent is absent in the source, label any suggested
+down/up motion or accent as a teacher recommendation. Keep the sequence
+rhythmic and omit the full pitch sequence and tablature.
+
+Use the right_hand contract for source attack times, string groups and available
+techniques. Separate suggested_direction and suggested_accent from source facts.
+Offer a rhythm-only example. In optional «Немного теории», explain the pulse,
+strong and weak parts, eighths or sixteenths, rests and accents using the
+actual pattern. Explain syncopation as a possible displaced accent, and only
+identify one when the musical evidence supports it. Avoid treating every
+offbeat as a syncopation. Keep the learner's independent matching intact.
+
+Show all six strings in each local snapshot, with about six frets around the
+actual position. If the material needs an open string far from that position,
+show column 0 separately. Expand only when the material requires it. Open the
+main riff area by default. Show its unordered positions, not the complete
+sequence. For chordal material, offer individual voicings, their changes,
+right-hand string groups and rhythm as separate views, with independent
+listening and a combined example. Reserve exact note-by-note performance
+instructions for Practice.
